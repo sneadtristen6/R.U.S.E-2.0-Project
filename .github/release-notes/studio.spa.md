@@ -1,6 +1,8 @@
 **RUSE Studio, una versión preliminar para modders.** Explora las unidades del juego en cualquiera de sus diez
 idiomas, cámbialas en un mod propio y pruébalo en el juego. Tu instalación de Steam nunca se modifica.
 
+**0.9.8.25:** Un arreglo: un modelo 3D ligado a los huesos de otro vehículo (el de un StuG III, por ejemplo) en una unidad nueva copiada de una como el Wurfrahmen ahora se ajusta al casco como un modelo sin huesos, y una nota nombra los huesos que no se usan. Antes podía tomarse como un modelo con huesos propios, y el juego fallaba.
+
 **0.9.8.24:** Una actualización obligatoria con todo lo de la 0.9.8.23 (que no salió por separado) y un arreglo: una aplicación abierta por su instalador o por una actualización podía no leer una carpeta del juego a la que se llega por un enlace de carpeta (error 448).
 <!-- required update -->
 

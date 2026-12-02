@@ -1,6 +1,8 @@
 **RUSE Launcher 0.4, dla graczy.** Znajduje R.U.S.E. przez Steam, a **Graj** buduje zmodowaną kopię gry z twoimi
 modami i ją uruchamia. Twoja instalacja Steam nigdy nie jest zmieniana.
 
+**0.4.8.25:** W Launcherze nic się nie zmienia: wychodzi razem ze Studiem 0.9.8.25, którego poprawkę dla importowanych modeli pojazdów zawiera.
+
 **0.4.8.24:** Poprawka: aplikacja otwarta przez swój instalator lub przez aktualizację mogła nie odczytać folderu gry, do którego prowadzi dowiązanie folderu (błąd 448).
 
 - **„nie dało się odczytać ani zapisać (błąd 448)”:** instalator nie przekazuje już mechanizmu Redirection Guard systemu Windows aplikacji, którą otwiera; blokował on folder gry, do którego prowadzi dowiązanie folderu (biblioteka Steam przeniesiona na inny dysk za pomocą dowiązania). Jeśli nadal to widzisz, **Rozwiązywanie problemów** o tym mówi, a **Otwórz aplikację ponownie** otwiera aplikację w zwykły sposób.

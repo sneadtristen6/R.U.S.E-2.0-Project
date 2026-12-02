@@ -1,6 +1,8 @@
 **RUSE Studio, a preview for modders.** Browse the game's units in any of its ten languages, change them in a mod of
 your own, and test it in the game. Your Steam install is never changed.
 
+**0.9.8.25:** A fix: a 3D model rigged to another vehicle's bones (a StuG III's, say) on a new unit copied from one like the Wurfrahmen is now fitted to the hull like a model with no bones, and a note names the bones not used. Before, it could be taken as a model with bones of its own, and the game crashed.
+
 **0.9.8.24:** A required update with everything in 0.9.8.23 (it wasn't released on its own) and one fix: an app opened by its installer or by an update could fail to read a game folder reached through a folder link (error 448).
 <!-- required update -->
 

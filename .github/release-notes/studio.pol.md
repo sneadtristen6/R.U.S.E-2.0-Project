@@ -1,6 +1,8 @@
 **RUSE Studio, wersja zapoznawcza dla modderów.** Przeglądaj jednostki gry w dowolnym z jej dziesięciu języków,
 zmieniaj je we własnym modzie i testuj go w grze. Twoja instalacja Steam nigdy nie jest zmieniana.
 
+**0.9.8.25:** Poprawka: model 3D powiązany z kośćmi innego pojazdu (na przykład StuG III) na nowej jednostce skopiowanej z jednostki takiej jak Wurfrahmen jest teraz dopasowywany do kadłuba jak model bez kości, a notatka wymienia nieużyte kości. Wcześniej mógł zostać wzięty za model z własnymi kośćmi i gra się zawieszała.
+
 **0.9.8.24:** Aktualizacja obowiązkowa ze wszystkim z wersji 0.9.8.23 (która nie wyszła osobno) i jedną poprawką: aplikacja otwarta przez swój instalator lub przez aktualizację mogła nie odczytać folderu gry, do którego prowadzi dowiązanie folderu (błąd 448).
 <!-- required update -->
 

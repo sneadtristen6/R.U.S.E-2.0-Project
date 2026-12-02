@@ -1,6 +1,8 @@
 **RUSE Studio, ukázková verze pro moddery.** Procházejte jednotky hry v kterémkoli z jejích deseti jazyků, měňte je ve
 vlastním módu a vyzkoušejte ho ve hře. Vaše instalace Steamu se nikdy nemění.
 
+**0.9.8.25:** Oprava: 3D model napojený na kosti jiného vozidla (například StuG III) na nové jednotce zkopírované z jednotky jako Wurfrahmen se teď usadí na korbu jako model bez kostí a poznámka pojmenuje nepoužité kosti. Dříve mohl být vzat jako model s vlastními kostmi a hra padala.
+
 **0.9.8.24:** Povinná aktualizace se vším z verze 0.9.8.23 (ta samostatně nevyšla) a jednou opravou: aplikace otevřená svým instalátorem nebo aktualizací nemusela přečíst složku hry, ke které vede odkaz na složku (chyba 448).
 <!-- required update -->
 

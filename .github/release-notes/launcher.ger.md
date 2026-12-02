@@ -1,6 +1,8 @@
 **RUSE Launcher 0.4, für Spieler.** Er findet R.U.S.E. über Steam, und **Spielen** baut eine gemoddete Kopie des
 Spiels mit deinen Mods und startet sie. Deine Steam-Installation wird nie verändert.
 
+**0.4.8.25:** Im Launcher ändert sich nichts: Er erscheint mit Studio 0.9.8.25, dessen Korrektur für importierte Fahrzeugmodelle er mitbringt.
+
 **0.4.8.24:** Eine Korrektur: Eine App, die ihr Installer oder ein Update geöffnet hatte, konnte einen Spielordner, der über eine Ordnerverknüpfung erreicht wird, nicht lesen (Fehler 448).
 
 - **„konnte nicht gelesen oder geschrieben werden (Fehler 448)“:** Der Installer gibt den Redirection Guard von Windows nicht mehr an die App weiter, die er öffnet; er blockierte einen Spielordner, der über eine Ordnerverknüpfung erreicht wird (eine Steam-Bibliothek, mit einer Verknüpfung auf ein anderes Laufwerk verschoben). Siehst du es noch, sagt die **Fehlersuche** es, und **App neu öffnen** öffnet die App auf dem normalen Weg.

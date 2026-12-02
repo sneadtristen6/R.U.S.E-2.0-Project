@@ -1,6 +1,8 @@
 **RUSE Studio, eine Vorschau für Modder.** Durchsuche die Einheiten des Spiels in jeder seiner zehn Sprachen, ändere
 sie in einem eigenen Mod und teste ihn im Spiel. Deine Steam-Installation wird nie verändert.
 
+**0.9.8.25:** Eine Korrektur: Ein 3D-Modell, das an die Knochen eines anderen Fahrzeugs gebunden ist (etwa eines StuG III), auf einer neuen Einheit, die von einer Einheit wie dem Wurfrahmen kopiert wurde, wird jetzt wie ein Modell ohne Knochen an die Wanne angepasst, und ein Hinweis nennt die nicht genutzten Knochen. Vorher konnte es als Modell mit eigenen Knochen genommen werden, und das Spiel stürzte ab.
+
 **0.9.8.24:** Ein Pflicht-Update mit allem aus 0.9.8.23 (das nicht allein erschienen ist) und einer Korrektur: Eine App, die ihr Installer oder ein Update geöffnet hatte, konnte einen Spielordner, der über eine Ordnerverknüpfung erreicht wird, nicht lesen (Fehler 448).
 <!-- required update -->
 

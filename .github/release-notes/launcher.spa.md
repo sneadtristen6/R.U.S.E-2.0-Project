@@ -1,6 +1,8 @@
 **RUSE Launcher 0.4, para jugadores.** Encuentra R.U.S.E. a través de Steam, y **Jugar** construye una copia del juego
 con tus mods y la inicia. Tu instalación de Steam nunca se modifica.
 
+**0.4.8.25:** Nada cambia en el Launcher: sale con el Studio 0.9.8.25, cuyo arreglo para modelos de vehículos importados lleva.
+
 **0.4.8.24:** Un arreglo: una aplicación abierta por su instalador o por una actualización podía no leer una carpeta del juego a la que se llega por un enlace de carpeta (error 448).
 
 - **«no se pudo leer ni escribir (error 448)»:** el instalador ya no pasa el Redirection Guard de Windows a la aplicación que abre, que bloqueaba una carpeta del juego a la que se llega por un enlace de carpeta (una biblioteca de Steam movida a otro disco con un enlace). Si aún lo ves, **Solucionar problemas** lo dice, y **Volver a abrir la aplicación** la abre de la forma normal.

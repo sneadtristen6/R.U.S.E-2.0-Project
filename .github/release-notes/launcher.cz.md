@@ -1,6 +1,8 @@
 **RUSE Launcher 0.4, pro hráče.** Najde R.U.S.E. přes Steam a **Hrát** sestaví upravenou kopii hry s vašimi módy a
 spustí ji. Vaše instalace Steamu se nikdy nemění.
 
+**0.4.8.25:** V Launcheru se nic nemění: vychází se Studiem 0.9.8.25 a nese jeho opravu pro importované modely vozidel.
+
 **0.4.8.24:** Oprava: aplikace otevřená svým instalátorem nebo aktualizací nemusela přečíst složku hry, ke které vede odkaz na složku (chyba 448).
 
 - **„nešlo přečíst ani zapsat (chyba 448)“:** instalátor už nepředává ochranu Redirection Guard systému Windows aplikaci, kterou otevře; blokovala složku hry, ke které vede odkaz na složku (knihovnu Steamu přesunutou odkazem na jiný disk). Pokud to stále vidíte, **Řešení potíží** to řekne a **Otevřít aplikaci znovu** aplikaci otevře normální cestou.

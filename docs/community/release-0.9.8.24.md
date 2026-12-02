@@ -1,6 +1,7 @@
 ---
 title: "Studio 0.9.8.24 and Launcher 0.4.8.24: bug fixes, crash codes and a stronger anti-cheat"
 category: Announcements
+skip: never posted; 0.9.8.25, out after it, has its own announcement, which covers it
 order: 29
 ---
 **RUSE Studio 0.9.8.24** and **RUSE Launcher 0.4.8.24** are out:

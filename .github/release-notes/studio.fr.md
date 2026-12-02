@@ -1,6 +1,8 @@
 **RUSE Studio, un aperçu pour les moddeurs.** Parcourez les unités du jeu dans n'importe laquelle de ses dix langues,
 modifiez-les dans un mod à vous et testez-le en jeu. Votre installation Steam n'est jamais modifiée.
 
+**0.9.8.25:** Une correction : un modèle 3D lié aux os d'un autre véhicule (celui d'un StuG III, par exemple) sur une nouvelle unité copiée d'une unité comme le Wurfrahmen est maintenant ajusté à la caisse comme un modèle sans os, et une note nomme les os non utilisés. Avant, il pouvait être pris pour un modèle avec ses propres os, et le jeu plantait.
+
 **0.9.8.24:** Une mise à jour obligatoire avec tout ce qu'apportait la 0.9.8.23 (qui n'est pas sortie seule) et une correction : une application ouverte par son installateur ou par une mise à jour pouvait ne pas lire un dossier du jeu atteint par un lien de dossier (erreur 448).
 <!-- required update -->
 
