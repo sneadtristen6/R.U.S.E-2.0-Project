@@ -1183,6 +1183,26 @@ class BodyPictureOfAnotherKind(unittest.TestCase):
         report = self.imported(zz_win(), self.rigged)    # a Sherman's: fitted as a model with no bones, as before
         self.assertFalse(report.get("rigged"))
 
+    @staticmethod
+    def rigged_elsewhere(_path, blades=False, skin=False):
+        """A model file rigged to another vehicle's bones: the chassis and a StuG III's right axle, which this unit
+        hasn't (FL-128: a modder's StuG on a unit copied from the Wurfrahmen, 2026-12-02)."""
+        pts = [(0.1, 0.2, 0.3), (0.4, 0.2, 0.3), (0.1, 0.5, 0.3)]
+        weights = [[("chassis", 255)], [("essieu_d", 255)], [("chassis", 128), ("essieu_d", 127)]]
+        return modelin.Model([modelin.Mesh("tank", pts, [(0, 1, 2)], [(0.25, 0.5), (0.75, 0.5), (0.25, 1.0)], [-1],
+                                           [(0.0, 0.0, 1.0)] * 3, skin=weights if skin else [], draw=0)], [], "tank.glb")
+
+    def test_a_model_rigged_to_another_vehicle_s_bones_is_fitted_to_its_hull(self):
+        """Before: refused ("its bones aren't ...'s: essieu_d"), and the Studio then took the file as a model on bones
+        of its own, a creature's way (his "two bones are called axe_canon_01", then a game that crashed). Now it is
+        fitted to the hull as a model with no bones is, its own bones not used, and the report says so."""
+        report = self.imported(self.zz, self.rigged_elsewhere)
+        self.assertFalse(report.get("rigged"))
+        self.assertEqual(report["like"], TANK)
+        self.assertEqual([n for n in report.get("notes") or [] if "essieu_d" in n],
+                         [f"its bones aren't {TANK}'s (essieu_d): fitted to the hull as a model with no bones, its own "
+                          "bones not used"])
+
     def test_a_body_material_naming_its_combined_picture_second(self):
         """No game material names two pictures, but one naming a CombinedDSCTexture after another picture is still a
         CombinedDSCTexture body, as it was before 2026-11-11: its new pictures named after its first picture, and a

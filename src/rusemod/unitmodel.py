@@ -152,11 +152,25 @@ def import_model(game: Path, source_model: str, model_file: Path, out: Path, siz
                 rigged = model
             elif refused is not None:
                 raise UnitModelError(f"{refused}. A model for this unit has to be rigged to its bones: open the unit in Blender from the Studio, change it there, and bring it back.") from None
+        not_its_bones = ""
         if rigged is not None:
-            src = find_source(zz, source_model, rigged=True)
-            wrong = sorted(used - set(src.skeleton.names))
-            if wrong:
-                raise UnitModelError(f"its bones aren't {src.model}'s: {', '.join(wrong[:6])}") from None
+            on_bones = find_source(zz, source_model, rigged=True)
+            wrong = sorted(used - set(on_bones.skeleton.names))
+            if wrong and refused is None:
+                # (FL-128, a modder's StuG III on a unit copied from the Wurfrahmen, 2026-12-02: the StuG's axles and
+                # front wheel lifts, essieu_d/_g and roue_elev_d1/_g1, aren't the half-track's bones) a file rigged to
+                # another vehicle's bones is fitted to this unit's hull as a model with no bones is, as on a tank: its
+                # own bones aren't used. Before, it was refused here, and the Studio then took it as a model on bones
+                # of its own (ruse_studio.animmodel_calls: a creature's way), which refused it for two bones of one
+                # name, and took it once he merged them: a vehicle on bones of its own (his game then crashed)
+                not_its_bones = (f"its bones aren't {on_bones.model}'s ({', '.join(wrong[:6])}): fitted to the hull as "
+                                 "a model with no bones, its own bones not used")
+                rigged = None
+            elif wrong:
+                raise UnitModelError(f"its bones aren't {on_bones.model}'s: {', '.join(wrong[:6])}") from None
+            else:
+                src = on_bones
+        if rigged is not None:
             also = []
             for other in others or []:
                 try:
@@ -186,6 +200,8 @@ def import_model(game: Path, source_model: str, model_file: Path, out: Path, siz
     prep = prepare(read_model(model_file, blades=keep_propellers), look, like, size=size, side=side)
     if own_turret and not can_move:     # said, not dropped: it has no turret bone to move, so it's fitted as before
         prep.report["notes"] = list(prep.report.get("notes") or []) + [f"{src.model} has no {TURRET} bone to move"]
+    if not_its_bones:                   # said, not dropped (FL-128)
+        prep.report["notes"] = list(prep.report.get("notes") or []) + [not_its_bones]
     # (the unit's own place: the game's selection ring is a circle on the unit with no place of its own, TGfxDescriptorCircle "halo_unite": Radius and how it shows, no offset)
     prep.report["stands"] = [0.0, 0.0, float(src.like["ground"]), float(src.like["length"])]
     write_glb(prep, out, src.model)

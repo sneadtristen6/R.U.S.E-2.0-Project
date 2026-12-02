@@ -372,7 +372,8 @@ class AnimModelCalls:
             cause = oserror_of(exc)
             if cause is not None:   # (a file it couldn't read or write: in words, never Python's own)
                 raise file_error(cause, target, Path(file)) from cause
-            raise StudioError(f"{Path(file).name}: {exc}") from None
+            said = str(exc)         # (rusemod.rig names the file itself: once, not "stugIII1.glb: stugIII1.glb:", FL-128)
+            raise StudioError(said if said.startswith(f"{Path(file).name}:") else f"{Path(file).name}: {said}") from None
 
     def _record_more(self, address: str, report: dict, file: Path, clips: dict, before: dict, refit: bool = False,
                      carried: dict | None = None, lost: bool = False) -> dict:
