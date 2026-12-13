@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem (privately)
+    url: https://github.com/sneadtristen6/R.U.S.E-2.0-Project/security/advisories/new
+    about: A mod or file that can harm a player's PC, an update that installs although it doesn't match, a leaked key. Only the maintainers see it.
+  - name: Discord
+    url: https://discord.gg/h54t5baNsC
+    about: Talk with the community and the makers, ask quick questions, show your mods.
+  - name: Questions and help (Discussions)
+    url: https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions
+    about: How do I...? Questions, ideas and mods to show.
+  - name: Field manual (wiki)
+    url: https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki
+    about: How the Studio and the Launcher work, step by step.
