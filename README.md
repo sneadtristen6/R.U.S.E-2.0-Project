@@ -48,10 +48,16 @@
 Both apps are at **version 1.0**. It isn't our full grand release yet: much of 1.0 is work behind the scenes, and it is
 the base we build on from here.
 
-**RUSE Depot, our own mod manager.** Every modded copy is built by RUSE Depot, the mod system inside both apps. Mod
-files end in `.rdepot`. Older `.rmod` mods still work: the Launcher remakes them when you add them, and your own file
-is never changed. If a mod holds a change the manager can't make, **Play** stops, names the mod and the change in
-plain words, and offers **Play without this mod**.
+**RUSE Depot, the rebuilt mod manager.** Studio and Launcher use Depot to build their modded copies. In six sample
+mod sets, the game-data build went from 12.0–13.4 seconds to 8.1–8.4 seconds, about a third less time. First Play
+can take longer while Launcher sets up the separate game copy. Mods use `.rdepot`, and Launcher still imports
+older `.rmod` files while preserving the originals. If a mod contains a change Depot can't make, **Play** names the
+mod and the change and offers **Play without this mod**.
+
+Parts of Depot are written in Lean, which lets us prove specific rules in our own code. We compared selected map
+grids and terrain height output byte for byte with the game's files. That work helps the map importer build a map
+from separate terrain, water, roads and scenery data that agree when Studio exports it. The goal is an accurate
+starting map you can edit in Studio. More of the importer is still in development.
 
 **Two plays in the Launcher.** **Vanilla** is the untouched game, with nothing of ours in it. **R.U.S.E. 2.0** is our
 official vanilla: the game with Conquest Mode and our own start screen. Your own mod sets show our start screen only
@@ -252,9 +258,8 @@ Patreon's shop: they don't renew, and refunds follow Patreon's rules.
 - **Conquest Mode beyond alpha:** a better computer opponent, more maps and more players.
 - **Towns you draw:** lay out the streets, mark blocks as homes, shops or industry, and the Studio fills them with
   the game's own buildings.
-- **A real place as a map:** the map importer. It already builds part of Utah Beach into a map that opens in the
-  game, but the beach, the water and the ground up close aren't right yet, and it isn't fully working in the Studio.
-  We'd rather wait until a real place looks and plays like a real R.U.S.E. map than put out something half done.
+- **A real place as a map:** the importer prototype can build part of Utah Beach into a map that opens in the game.
+  We're working toward an editable Studio import with terrain, water, roads and scenery that still fit together after edits.
 - **Generated mountains and our own high-resolution ground textures**, and Map Paint's field brush, which turns whole
   fields into wheat, ploughed earth or a green crop the way the game's own maps paint them.
 

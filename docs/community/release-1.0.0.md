@@ -12,13 +12,16 @@ This release is still early. It is not our full release, but the core of both ap
 we are starting from 1.0.
 
 **RUSE Depot, our new mod manager**
-The mod manager has been rewritten from the ground up as our own. It builds your modded game in about a third less
-time than before.
+We rebuilt the mod manager from the ground up for Studio and Launcher. Across six sample mod sets, building the
+modded game data took 8.1–8.4 seconds with Depot, down from 12.0–13.4 seconds. That's about a third less time for
+that step. On first Play the Launcher also sets up a separate copy of the game.
 
-**Built with Lean**
-Key parts of RUSE Depot are written in Lean. Lean is a programming language that checks its own work: every rule
-written in it has to be proven correct before the program will even build, the same way a maths proof has to hold.
-The parts we built in Lean are checked byte for byte against the game's own files.
+**Groundwork for the map importer**
+Parts of Depot are written in Lean. We used it to prove specific rules about our own map code and compared selected
+map grids and terrain height output byte for byte with the game's files. The importer will bring terrain, water,
+roads and scenery into Studio as editable parts of one map. If you move a road, the road, its crossing and where
+units can move need to agree when the map goes back into the game. Checking the rules those parts share gives us a
+way to catch mistakes before they spread across a map. The importer is still in development.
 
 **Conquest Mode (Alpha)**
 A new War mode in the R.U.S.E. 2.0 play. Hold more of the three zones than your enemy to drain their tickets, with
