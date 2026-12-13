@@ -59,9 +59,8 @@ grids and terrain height output byte for byte with the game's files. That work h
 from separate terrain, water, roads and scenery data that agree when Studio exports it. The goal is an accurate
 starting map you can edit in Studio. More of the importer is still in development.
 
-**Two plays in the Launcher.** **Vanilla** is the untouched game, with nothing of ours in it. **R.U.S.E. 2.0** is our
-official vanilla: the game with Conquest Mode and our own start screen. Your own mod sets show our start screen only
-when you turn it on in Settings.
+**Two plays in the Launcher.** **Vanilla** is the original game. **R.U.S.E. 2.0** includes Conquest Mode and uses our
+start screen by default. Turn it off under **Settings → The game's title**. Custom mod sets have their own switch there.
 
 **Conquest Mode (alpha).** A new War mode in the R.U.S.E. 2.0 play. Hold more of the three zones than your enemy to
 drain their tickets; every unit lost drains them too. 1945 units, $300 to start. For now it is on one map,

@@ -32,8 +32,8 @@ A new War mode in the R.U.S.E. 2.0 play. Hold more of the three zones than your 
   Blitzkrieg, for one, goes for the zones quickly.
 
 **The R.U.S.E. 2.0 Play**
-Our official vanilla: Conquest Mode and our own start screen, always on there. The Vanilla play stays the untouched
-game.
+This play includes Conquest Mode and uses our start screen by default. You can turn it off under **Settings → The game's
+title**. The Vanilla play uses the original game and its original intro.
 
 **Your Mods**
 Mod files now end in .rdepot. Older .rmod mods still work: the Launcher remakes them when you add them, and your own
