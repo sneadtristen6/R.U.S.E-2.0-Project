@@ -350,6 +350,8 @@ below and in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 It's early, and there's much more to come. Thank you to everyone below, without whom none of it would have started.
 
+### Prolutions early modding research and mods helped pave the way to what R.U.S.E 2.0 is today.
+
 ### DomesticNukes: RUSE Guard's idea, the toughest testing and the map maker's groundwork
 
 - **RUSE Guard was DomesticNukes' idea, and the name is his**, with his first design. sneadtristen6 and Claude built it into the apps and online; he and sneadtristen6 are its review team.
