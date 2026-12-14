@@ -12,7 +12,7 @@
 
 <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.2.2/RUSE-Launcher-Setup-1.0.2.2.exe"><img src=".github/page/download-launcher.svg" height="36" alt="RUSE Launcher をダウンロード"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.2.2/RUSE-Studio-Setup-1.0.2.2.exe"><img src=".github/page/download-studio.svg" height="36" alt="RUSE Studio をダウンロード"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.3/RUSE-Studio-Setup-1.0.2.3.exe"><img src=".github/page/download-studio.svg" height="36" alt="RUSE Studio をダウンロード"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="Patreon で支援する"></a>
 
@@ -34,7 +34,7 @@
 > 5. **プレイ**を押します。
 >
 > 各手順と、うまくいかないときの対処：**[インストールとプレイ](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/インストールとプレイ)**。
-> モッドを作るなら、同じように [Studio のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.2.2/RUSE-Studio-Setup-1.0.2.2.exe)
+> モッドを作るなら、同じように [Studio のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.3/RUSE-Studio-Setup-1.0.2.3.exe)
 > から **RUSE Studio** を入手してください。
 
 ## R.U.S.E. 2.0 とは

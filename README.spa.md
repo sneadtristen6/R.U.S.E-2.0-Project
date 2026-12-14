@@ -12,7 +12,7 @@
 
 <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.2.2/RUSE-Launcher-Setup-1.0.2.2.exe"><img src=".github/page/download-launcher.svg" height="36" alt="Descargar RUSE Launcher"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.2.2/RUSE-Studio-Setup-1.0.2.2.exe"><img src=".github/page/download-studio.svg" height="36" alt="Descargar RUSE Studio"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.3/RUSE-Studio-Setup-1.0.2.3.exe"><img src=".github/page/download-studio.svg" height="36" alt="Descargar RUSE Studio"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="Apoyar en Patreon"></a>
 
@@ -35,7 +35,7 @@
 >
 > Cada paso, y qué hacer si algo sale mal: **[Instalar y jugar](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Instalar-y-jugar)**.
 > Para hacer mods, consigue **RUSE Studio** del mismo modo en las
-> [versiones del Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.2.2/RUSE-Studio-Setup-1.0.2.2.exe).
+> [versiones del Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.3/RUSE-Studio-Setup-1.0.2.3.exe).
 
 ## Qué es R.U.S.E. 2.0
 

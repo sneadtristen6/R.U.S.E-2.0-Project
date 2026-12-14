@@ -12,7 +12,7 @@
 
 <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.2.2/RUSE-Launcher-Setup-1.0.2.2.exe"><img src=".github/page/download-launcher.svg" height="36" alt="下载 RUSE Launcher"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.2.2/RUSE-Studio-Setup-1.0.2.2.exe"><img src=".github/page/download-studio.svg" height="36" alt="下载 RUSE Studio"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.3/RUSE-Studio-Setup-1.0.2.3.exe"><img src=".github/page/download-studio.svg" height="36" alt="下载 RUSE Studio"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="在 Patreon 上支持"></a>
 
@@ -34,7 +34,7 @@
 > 5. 按**开始游戏**。
 >
 > 每一步,以及出问题时怎么办:**[安装与游玩](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/安装与游玩)**。
-> 想制作模组,用同样的方法从 [Studio 发布页](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.2.2/RUSE-Studio-Setup-1.0.2.2.exe)
+> 想制作模组,用同样的方法从 [Studio 发布页](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.3/RUSE-Studio-Setup-1.0.2.3.exe)
 > 获取 **RUSE Studio**。
 
 ## R.U.S.E. 2.0 是什么
