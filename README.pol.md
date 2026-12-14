@@ -10,9 +10,9 @@
 
 <img src="docs/images/ruse-2-0-brand.png" alt="R.U.S.E. 2.0: szczegółowa mapa strategiczna z rzeką, mostem, drogami i znacznikami jednostek" width="640">
 
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Launcher-Setup-1.0.0.exe"><img src=".github/page/download-launcher.svg" height="36" alt="Pobierz RUSE Launcher"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Launcher-Setup-1.0.1.exe"><img src=".github/page/download-launcher.svg" height="36" alt="Pobierz RUSE Launcher"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Studio-Setup-1.0.0.exe"><img src=".github/page/download-studio.svg" height="36" alt="Pobierz RUSE Studio"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Studio-Setup-1.0.1.exe"><img src=".github/page/download-studio.svg" height="36" alt="Pobierz RUSE Studio"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="Wesprzyj na Patreonie"></a>
 
@@ -25,7 +25,7 @@
 
 > [!TIP]
 > **Instalacja i gra (5 minut):**
-> 1. Otwórz [wydania Launchera](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Launcher-Setup-1.0.0.exe), weź
+> 1. Otwórz [wydania Launchera](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Launcher-Setup-1.0.1.exe), weź
 >    najnowsze (oznaczone **Latest**) i w **Assets** kliknij `RUSE-Launcher-Setup-<version>.exe`.
 > 2. Uruchom go. Jeśli Windows pokaże „System Windows ochronił ten komputer”: **Więcej informacji**, potem **Uruchom mimo to**.
 > 3. Otwórz **RUSE Launcher**: sam znajdzie R.U.S.E. przez Steama.
@@ -35,7 +35,7 @@
 >
 > Każdy krok i co zrobić, gdy coś pójdzie nie tak: **[Instalacja i gra](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Instalacja-i-gra)**.
 > Aby tworzyć mody, pobierz **RUSE Studio** w ten sam sposób z
-> [wydań Studia](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Studio-Setup-1.0.0.exe).
+> [wydań Studia](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Studio-Setup-1.0.1.exe).
 
 ## Czym jest R.U.S.E. 2.0
 

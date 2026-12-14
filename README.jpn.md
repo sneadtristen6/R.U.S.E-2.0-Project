@@ -10,9 +10,9 @@
 
 <img src="docs/images/ruse-2-0-brand.png" alt="R.U.S.E. 2.0：川、橋、道路、部隊マーカーのある詳細な戦略マップ" width="640">
 
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Launcher-Setup-1.0.0.exe"><img src=".github/page/download-launcher.svg" height="36" alt="RUSE Launcher をダウンロード"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Launcher-Setup-1.0.1.exe"><img src=".github/page/download-launcher.svg" height="36" alt="RUSE Launcher をダウンロード"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Studio-Setup-1.0.0.exe"><img src=".github/page/download-studio.svg" height="36" alt="RUSE Studio をダウンロード"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Studio-Setup-1.0.1.exe"><img src=".github/page/download-studio.svg" height="36" alt="RUSE Studio をダウンロード"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="Patreon で支援する"></a>
 
@@ -25,7 +25,7 @@
 
 > [!TIP]
 > **インストールして遊ぶ（5分）：**
-> 1. [Launcher のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Launcher-Setup-1.0.0.exe)を開き、最新のもの
+> 1. [Launcher のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Launcher-Setup-1.0.1.exe)を開き、最新のもの
 >    （**Latest** の印）を選び、**Assets** の `RUSE-Launcher-Setup-<version>.exe` をクリックします。
 > 2. 実行します。Windows が「Windows によって PC が保護されました」と表示したら、**詳細情報**、次に**実行**を押します。
 > 3. **RUSE Launcher** を開きます。Steam から R.U.S.E. を自動で見つけます。
@@ -34,7 +34,7 @@
 > 5. **プレイ**を押します。
 >
 > 各手順と、うまくいかないときの対処：**[インストールとプレイ](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/インストールとプレイ)**。
-> モッドを作るなら、同じように [Studio のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Studio-Setup-1.0.0.exe)
+> モッドを作るなら、同じように [Studio のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Studio-Setup-1.0.1.exe)
 > から **RUSE Studio** を入手してください。
 
 ## R.U.S.E. 2.0 とは

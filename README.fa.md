@@ -10,9 +10,9 @@
 
 <img src="docs/images/ruse-2-0-brand.png" alt="R.U.S.E. 2.0: یک نقشهٔ راهبردی پرجزئیات با رودخانه، پل، جاده‌ها و نشانه‌های یگان‌ها" width="640">
 
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Launcher-Setup-1.0.0.exe"><img src=".github/page/download-launcher.svg" height="36" alt="دانلود RUSE Launcher"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Launcher-Setup-1.0.1.exe"><img src=".github/page/download-launcher.svg" height="36" alt="دانلود RUSE Launcher"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Studio-Setup-1.0.0.exe"><img src=".github/page/download-studio.svg" height="36" alt="دانلود RUSE Studio"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Studio-Setup-1.0.1.exe"><img src=".github/page/download-studio.svg" height="36" alt="دانلود RUSE Studio"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="حمایت در Patreon"></a>
 
@@ -27,7 +27,7 @@
 
 > [!TIP]
 > **نصب و بازی (۵ دقیقه):**
-> 1. [انتشارهای Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Launcher-Setup-1.0.0.exe) را باز کنید، تازه‌ترین
+> 1. [انتشارهای Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Launcher-Setup-1.0.1.exe) را باز کنید، تازه‌ترین
 >    (با نشان **Latest**) را بردارید و زیر **Assets** روی `RUSE-Launcher-Setup-<version>.exe` کلیک کنید.
 > 2. آن را اجرا کنید. اگر ویندوز گفت «Windows از رایانهٔ شما محافظت کرد»: **اطلاعات بیشتر**، سپس **در هر صورت اجرا شود**.
 > 3. **RUSE Launcher** را باز کنید: خودش R.U.S.E. را از طریق Steam پیدا می‌کند.
@@ -37,7 +37,7 @@
 >
 > همهٔ گام‌ها، و اینکه اگر مشکلی پیش آمد چه کنید: **[نصب و بازی](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/نصب-و-بازی)**.
 > برای ساختن ماد، **RUSE Studio** را به همین شکل از
-> [انتشارهای Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Studio-Setup-1.0.0.exe) بگیرید.
+> [انتشارهای Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Studio-Setup-1.0.1.exe) بگیرید.
 
 ## R.U.S.E. 2.0 چیست
 

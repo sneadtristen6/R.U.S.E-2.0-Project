@@ -10,9 +10,9 @@
 
 <img src="docs/images/ruse-2-0-brand.png" alt="R.U.S.E. 2.0:一张有河流、桥梁、道路和部队标记的详细战略地图" width="640">
 
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Launcher-Setup-1.0.0.exe"><img src=".github/page/download-launcher.svg" height="36" alt="下载 RUSE Launcher"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Launcher-Setup-1.0.1.exe"><img src=".github/page/download-launcher.svg" height="36" alt="下载 RUSE Launcher"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Studio-Setup-1.0.0.exe"><img src=".github/page/download-studio.svg" height="36" alt="下载 RUSE Studio"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Studio-Setup-1.0.1.exe"><img src=".github/page/download-studio.svg" height="36" alt="下载 RUSE Studio"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="在 Patreon 上支持"></a>
 
@@ -25,7 +25,7 @@
 
 > [!TIP]
 > **安装与游玩(5 分钟):**
-> 1. 打开 [Launcher 发布页](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Launcher-Setup-1.0.0.exe),选择最新的一个
+> 1. 打开 [Launcher 发布页](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Launcher-Setup-1.0.1.exe),选择最新的一个
 >    (标有 **Latest**),在 **Assets** 下点击 `RUSE-Launcher-Setup-<version>.exe`。
 > 2. 运行它。如果 Windows 显示“Windows 已保护你的电脑”:点**更多信息**,再点**仍要运行**。
 > 3. 打开 **RUSE Launcher**:它会通过 Steam 自动找到 R.U.S.E.。
@@ -34,7 +34,7 @@
 > 5. 按**开始游戏**。
 >
 > 每一步,以及出问题时怎么办:**[安装与游玩](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/安装与游玩)**。
-> 想制作模组,用同样的方法从 [Studio 发布页](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.0/RUSE-Studio-Setup-1.0.0.exe)
+> 想制作模组,用同样的方法从 [Studio 发布页](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/v1.0.1/RUSE-Studio-Setup-1.0.1.exe)
 > 获取 **RUSE Studio**。
 
 ## R.U.S.E. 2.0 是什么
