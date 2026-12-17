@@ -30,7 +30,7 @@
 > 2. Ejecútalo. Si Windows dice "Windows protegió su PC": **Más información** y luego **Ejecutar de todas formas**.
 > 3. Abre **RUSE Launcher**: encuentra R.U.S.E. solo, a través de Steam.
 > 4. Elige cómo jugar: **Vanilla** para el juego intacto, **R.U.S.E. 2.0** para el juego con el modo Conquista, o un
->    conjunto de mods tuyo (**Mods compatibles** lista mods para marcar e instalar).
+>    conjunto de mods tuyo (marca los mods que quieras en **Todos los mods** y luego **Añadir a un conjunto de mods**).
 > 5. Pulsa **Jugar**.
 >
 > Cada paso, y qué hacer si algo sale mal: **[Instalar y jugar](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Instalar-y-jugar)**.
@@ -55,7 +55,7 @@ puede hacer, **Jugar** se detiene, nombra el mod y el cambio con palabras sencil
 
 **Dos formas de jugar en el Launcher.** **Vanilla** es el juego intacto, sin nada nuestro. **R.U.S.E. 2.0** es nuestra
 vanilla oficial: el juego con el modo Conquista y nuestra propia pantalla de inicio. Tus conjuntos de mods muestran
-nuestra pantalla de inicio solo si la activas en los Ajustes.
+nuestra pantalla de inicio solo si la activas en los Ajustes (el engranaje, arriba a la derecha).
 
 **Modo Conquista (alfa).** Un modo de guerra nuevo en R.U.S.E. 2.0. Controla más de las tres zonas que el enemigo para
 vaciar sus tickets; cada unidad perdida también los vacía. Unidades de 1945, 300 $ al empezar. Por ahora está en un
@@ -63,7 +63,7 @@ mapa, BATALLAS > Face-to-Face, uno contra uno, y funciona en multijugador cuando
 versión. Está en alfa: el juego del rival controlado por el ordenador todavía está en desarrollo y puede ser un problema
 en algunas partidas (Blitzkrieg, por ejemplo, va rápido a por las zonas).
 
-**Juego limpio integrado.** RUSE Guard, nuestro antitrampas: un juego construido con trampas o herramientas de prueba solo juega en multijugador y cooperativo con jugadores que tienen la misma versión, y los jugadores comparan códigos de partida para saber que tienen el mismo juego.
+**Juego limpio integrado.** RUSE Guard, nuestro antitrampas: un juego construido con trampas o herramientas de prueba solo juega en multijugador y cooperativo con jugadores que tienen la misma versión, y los jugadores comparan su **Comprobación multijugador** para saber que tienen el mismo juego.
 
 **Tu copia del juego.** Las aplicaciones solo funcionan con una copia de R.U.S.E. que poseas, y construyen en tu PC una copia aparte con mods. En algunos casos pueden cambiarse datos del juego, pero eso ocurre en tu copia del juego: esa copia con mods. Los mods cambian sus datos y algunos sus scripts; nuestras aplicaciones añaden los scripts de RUSE Guard y algunas pequeñas protecciones propias; y R.U.S.E. 2.0 y algunos conjuntos de mods también necesitan un pequeño parche del archivo del programa de esa copia. Tu instalación de Steam se queda como está, salvo que pidas al Launcher o al Studio que la restauren desde su copia de seguridad limpia.
 
@@ -134,7 +134,7 @@ las reglas de Patreon.
 
 ### Las reglas del juego
 
-- **IA y ajustes de los jugadores:** dinero e ingresos iniciales, suministro, cartas de engaño y cada valor de los jugadores del ordenador, explicado.
+- **Reglas de batalla:** dinero e ingresos iniciales, suministro, cartas de engaño y cada valor de los jugadores del ordenador, explicado.
 - **172 reglas de juego más** en 16 grupos, y **cada valor y archivo** de los datos del juego, cambiados en tu mod.
 
 ### Sonido y animación: RUSE Decoy
@@ -146,8 +146,8 @@ las reglas de Patreon.
 
 - **Un botón:** elige cómo jugar o un conjunto de mods y pulsa **Jugar**; el Launcher construye una copia aparte con mods y la inicia.
 - **R.U.S.E. 2.0 en oro:** R.U.S.E. 2.0 se abre con nuestra pantalla de inicio, una escena de batalla. Tus conjuntos de
-  mods la muestran solo si la activas en los Ajustes; Vanilla nunca.
-- **Mods de la comunidad:** una lista de mods compatibles para marcar, cada uno comprobado, los mods `.rmod` antiguos
+  mods la muestran solo si la activas en los Ajustes (el engranaje, arriba a la derecha); Vanilla nunca.
+- **Mods de la comunidad:** cada mod de nuestra lista es una fila en **Todos los mods**, para marcar en un conjunto de mods, cada uno comprobado, los mods `.rmod` antiguos
   rehechos al añadirlos, órdenes de carga para importar y compartir, y un solucionador de problemas.
 - **Se actualiza solo**, en once idiomas.
 

@@ -30,7 +30,7 @@
 > 2. Spusťte ho. Pokud Windows napíše „Systém Windows ochránil váš počítač“: **Další informace**, pak **Přesto spustit**.
 > 3. Otevřete **RUSE Launcher**: sám najde R.U.S.E. přes Steam.
 > 4. Vyberte, co hrát: **Vanilla** je nedotčená hra, **R.U.S.E. 2.0** je hra s režimem Dobývání, nebo vlastní sada modů
->    (**Podporované mody** je seznam modů k zaškrtnutí a instalaci).
+>    (zaškrtněte módy ve **Všechny módy**, pak **Přidat do sady módů**).
 > 5. Stiskněte **Hrát**.
 >
 > Každý krok a co dělat, když se něco pokazí: **[Instalace a hraní](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Instalace-a-hraní)**.
@@ -55,7 +55,7 @@ pojmenuje mod a změnu a nabídne **Hrát bez tohoto modu**.
 
 **Dvě hry v Launcheru.** **Vanilla** je nedotčená hra, bez ničeho našeho. **R.U.S.E. 2.0** je naše oficiální vanilla:
 hra s režimem Dobývání a naší vlastní úvodní obrazovkou. Vaše sady modů ukazují naši úvodní obrazovku jen tehdy, když ji
-zapnete v Nastavení.
+zapnete v Nastavení (ozubené kolo vpravo nahoře).
 
 **Režim Dobývání (alfa).** Nový válečný režim v R.U.S.E. 2.0. Držte více ze tří zón než nepřítel a vyčerpejte jeho
 body; každá ztracená jednotka je také snižuje. Jednotky z roku 1945, 300 $ na začátek. Zatím na jedné mapě, BITVY >
@@ -63,7 +63,7 @@ Face-to-Face, jeden proti jednomu, a funguje v multiplayeru, když mají všichn
 hra počítačového soupeře je stále rozpracovaná a v některých zápasech může dělat potíže (Blitzkrieg například rychle
 míří na zóny).
 
-**Férová hra v základu.** RUSE Guard, náš anticheat: hra sestavená s cheaty nebo testovacími nástroji hraje v multiplayeru a kooperaci jen s hráči, kteří mají stejné sestavení, a hráči si porovnávají kódy připojení, aby věděli, že mají stejnou hru.
+**Férová hra v základu.** RUSE Guard, náš anticheat: hra sestavená s cheaty nebo testovacími nástroji hraje v multiplayeru a kooperaci jen s hráči, kteří mají stejné sestavení, a hráči si porovnávají svou **Kontrolu pro hru více hráčů**, aby věděli, že mají stejnou hru.
 
 **Vaše kopie hry.** Aplikace fungují jen s kopií R.U.S.E., kterou vlastníte, a postaví z ní na vašem PC samostatnou kopii s mody. V některých případech mohou být herní data změněna, ale to se děje ve vaší kopii hry: v té kopii s mody. Mody mění její data a některé i její skripty; naše aplikace přidávají skripty RUSE Guard a pár drobných vlastních ochran; a R.U.S.E. 2.0 a některé sady modů potřebují i malou úpravu programového souboru té kopie. Vaše instalace ze Steamu zůstává, jak je, pokud Launcher nebo Studio nepožádáte o obnovení z její čisté zálohy.
 
@@ -134,7 +134,7 @@ pravidly Patreonu.
 
 ### Pravidla hry
 
-- **AI a nastavení hráčů:** počáteční peníze a příjem, zásobování, karty lstí a každá hodnota počítačových hráčů, vysvětlená.
+- **Pravidla bitvy:** počáteční peníze a příjem, zásobování, karty lstí a každá hodnota počítačových hráčů, vysvětlená.
 - **172 dalších herních pravidel** v 16 skupinách a **každá hodnota a každý soubor** herních dat, změněné ve vašem modu.
 
 ### Zvuk a animace: RUSE Decoy
@@ -146,8 +146,8 @@ pravidly Patreonu.
 
 - **Jedno tlačítko:** vyberte, co hrát, nebo sadu modů a stiskněte **Hrát**; Launcher postaví samostatnou kopii s mody a spustí ji.
 - **R.U.S.E. 2.0 ve zlatě:** R.U.S.E. 2.0 se otevírá naší úvodní obrazovkou, bitevní scénou. Vaše sady modů ji ukazují
-  jen tehdy, když ji zapnete v Nastavení; Vanilla nikdy.
-- **Komunitní mody:** seznam podporovaných modů k zaškrtnutí, každý zkontrolovaný, starší mody `.rmod` při přidání
+  jen tehdy, když ji zapnete v Nastavení (ozubené kolo vpravo nahoře); Vanilla nikdy.
+- **Komunitní mody:** každý mód z našeho seznamu je řádek ve **Všechny módy**, k zaškrtnutí do sady módů, každý zkontrolovaný, starší mody `.rmod` při přidání
   vytvořené znovu, pořadí načítání k importu a sdílení, a nástroj na řešení potíží.
 - **Aktualizuje se sám**, v jedenácti jazycích.
 

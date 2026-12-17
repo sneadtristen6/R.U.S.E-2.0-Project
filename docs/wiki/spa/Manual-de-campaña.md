@@ -7,7 +7,7 @@ descargas, consulta la [página del proyecto](https://github.com/sneadtristen6/R
 
 - **Para jugar con mods:** [[Instalar y jugar|Instalar-y-jugar]]. Descarga **RUSE-Launcher-Setup** de las
   [versiones del launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.4), ejecútalo, abre
-  **RUSE Launcher**, haz clic en **Mods compatibles**, marca un mod y pulsa **Instalar**, ponlo en un conjunto de mods
+  **RUSE Launcher**, marca los mods que quieras en **Todos los mods**, pulsa **Añadir a un conjunto de mods**
   y luego **Jugar**. Cinco minutos.
 - **Para crear mods:** instala **RUSE Studio** (desde su [página de versión](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.5)) y luego sigue [[Tu primer mod|Tu-primer-mod]].
 - **¿Atascado?** [[Cuando algo sale mal|Cuando-algo-sale-mal]], o pregunta en el
@@ -16,8 +16,8 @@ descargas, consulta la [página del proyecto](https://github.com/sneadtristen6/R
   antes de que R.U.S.E. estuviera en Steam, o una copia que las aplicaciones no pudieron confirmar: consulta
   [[Cuando algo sale mal|Cuando-algo-sale-mal]].
 - **Tu idioma:** las dos aplicaciones y este manual están en once idiomas: English, Français, Deutsch, Italiano,
-  Español, Polski, Русский, Čeština, 日本語, 简体中文 y فارسی (persa). Cada aplicación tiene un botón de idioma arriba
-  a la derecha; los demás idiomas del manual están en la primera línea de la barra lateral.
+  Español, Polski, Русский, Čeština, 日本語, 简体中文 y فارسی (persa). En cada aplicación, el engranaje de arriba
+  a la derecha contiene **Idioma**; los demás idiomas del manual están en la primera línea de la barra lateral.
 
 > [!WARNING]
 > **Todavía con fallos, úsalo bajo tu propio criterio:** las texturas de Map Paint y los dos mapas en blanco (Terreno

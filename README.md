@@ -29,7 +29,7 @@
 > 2. Run it. If Windows says "Windows protected your PC": **More info**, then **Run anyway**.
 > 3. Open **RUSE Launcher**: it finds R.U.S.E. through Steam by itself.
 > 4. Pick a play: **Vanilla** for the untouched game, **R.U.S.E. 2.0** for the game with Conquest Mode, or a mod set
->    of your own (**Supported mods** lists mods to tick and install).
+>    of your own (tick the mods you want in **All mods**, then **Add these to a mod set**).
 > 5. Press **Play**.
 >
 > Every step, with what to do when something goes wrong: **[Install and play](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Install-and-Play)**.
@@ -62,7 +62,7 @@ from separate terrain, water, roads and scenery data that agree when Studio expo
 starting map you can edit in Studio. More of the importer is still in development.
 
 **Two plays in the Launcher.** **Vanilla** is the original game. **R.U.S.E. 2.0** includes Conquest Mode and uses our
-start screen by default. Turn it off under **Settings → The game's title**. Custom mod sets have their own switch there.
+start screen by default. Turn it off behind the gear (top right), under **The game's title**. Custom mod sets have their own switch there.
 
 **Conquest Mode (alpha).** A new War mode in the R.U.S.E. 2.0 play. Hold more of the three zones than your enemy to
 drain their tickets; every unit lost drains them too. 1945 units, $300 to start. For now it is on one map,
@@ -70,7 +70,7 @@ BATTLES > Face-to-Face, one against one, and it works in multiplayer when every 
 alpha: the computer opponent's play is a work in progress and may be a problem in some matches (Blitzkrieg, for one,
 goes for the zones quickly).
 
-**Fair play built in.** RUSE Guard, our anti-cheat: a game built with cheats or test tools plays multiplayer and co-op only with players who have the same build, and players compare join codes to know they run the same game.
+**Fair play built in.** RUSE Guard, our anti-cheat: a game built with cheats or test tools plays multiplayer and co-op only with players who have the same build, and players compare their **Multiplayer check** to know they run the same game.
 
 **Your copy of the game.** The apps work only with a copy of R.U.S.E. you own, and build a separate modded copy of it on your PC. In some instances, game data may be changed, but that is with your copy of the game: that modded copy. Mods change its data and some change its scripts; our apps add RUSE Guard's scripts and a few small guards of their own to its game scripts; and the R.U.S.E. 2.0 play and a few mod sets also need a small patch to that copy's program file. Your Steam install stays as it is, unless you ask the Launcher or the Studio to restore it from its clean backup.
 
@@ -166,7 +166,7 @@ Patreon's shop: they don't renew, and refunds follow Patreon's rules.
 
 ### The game's rules
 
-- **AI and player settings:** starting money and income, supply, the ruse cards each side starts with, and every value of the computer players, each explained.
+- **Battle rules:** starting money and income, supply, the ruse cards each side starts with, and every value of the computer players, each explained.
 - **172 more game rules** in 16 groups, and **every value and file** of the game's data, changed in your mod.
 
 ### Sound and animation: RUSE Decoy
@@ -180,10 +180,10 @@ Patreon's shop: they don't renew, and refunds follow Patreon's rules.
 
 - **One press:** pick a play or a mod set and press **Play**; the Launcher builds a separate modded copy and starts it.
 - **R.U.S.E. 2.0 in gold:** the R.U.S.E. 2.0 play opens on our start screen, a battle scene, and its menus and loading
-  screens say R.U.S.E. 2.0 in gold. Your own mod sets show it only when you turn it on in Settings; Vanilla never does.
-- **Community mods:** a list of supported mods to tick, each checked before it goes into your library, older `.rmod`
-  mods remade when you add them, load orders you can import and share, and a troubleshooter that finds what stops
-  Play and fixes it.
+  screens say R.U.S.E. 2.0 in gold. Your own mod sets show it only when you turn it on behind the gear; Vanilla never does.
+- **Community mods:** every mod on our list is a row in **All mods**, ticked into a mod set and checked before it's
+  installed; older `.rmod` mods remade when you add them, load orders you can import and share, and a
+  troubleshooter that finds what stops Play and fixes it.
 - **Updates itself**, in eleven languages: the game's ten, and Persian.
 
 ## See it in the game
@@ -228,8 +228,8 @@ Patreon's shop: they don't renew, and refunds follow Patreon's rules.
       <sub><b>Every map in 3D.</b> Blitz with its zones and towns; the tools run along the bottom.</sub>
     </td>
     <td width="50%" valign="top">
-      <img src="docs/images/studio-era-units.jpg" alt="RUSE Studio: the Units tab on the Modern era, a modern tank's page with its model and its maker credited" width="400"><br>
-      <sub><b>Units from other eras</b>, each model's maker credited.</sub>
+      <img src="docs/images/studio-units-wall.jpg" alt="RUSE Studio 1.0.2.5: the Units wall, Ground picked, each unit a card with its picture, name, line and price, and the sections Home, Units, Nations, Maps, RUSE Decoy, Battle rules and Game data across the top" width="400"><br>
+      <sub><b>The Units wall.</b> Every unit as a card; a card opens it in five tabs.</sub>
     </td>
   </tr>
   <tr>
@@ -244,12 +244,22 @@ Patreon's shop: they don't renew, and refunds follow Patreon's rules.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/images/launcher-library-play.jpg" alt="RUSE Launcher: the mod library beside the Vanilla page, with the three steps to play with mods and the Play button" width="400"><br>
-      <sub><b>RUSE Launcher:</b> your mods, three steps, and Play.</sub>
+      <img src="docs/images/launcher-one-screen.jpg" alt="RUSE Launcher 1.0.2.4: one screen, a mod set picked at the top beside Play and Multiplayer check, its three mods in order on the left, the same three ticked in All mods on the right" width="400"><br>
+      <sub><b>RUSE Launcher:</b> one screen. Pick a mod set, tick its mods, press Play.</sub>
     </td>
     <td width="50%" valign="top">
       <img src="docs/images/launcher-steam-signin.jpg" alt="RUSE Launcher: Sign in through Steam, which confirms on Steam's own page that you own R.U.S.E." width="400"><br>
       <sub><b>Sign in through Steam.</b> It confirms you own R.U.S.E.; we never see your password.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/images/studio-home.jpg" alt="RUSE Studio 1.0.2.5: Home, with Continue, Start (New mod, Open a mod folder, Edit an installed mod, Just look around) and New in this version" width="400"><br>
+      <sub><b>The Studio's Home.</b> Continue your mod, start one, see what's new.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/images/launcher-add-to-set.jpg" alt="RUSE Launcher 1.0.2.4: Vanilla picked, three mods ticked in All mods and the gold Add these 3 to a mod set button" width="400"><br>
+      <sub><b>Add these to a mod set.</b> Tick mods on Vanilla, then make a set of them.</sub>
     </td>
   </tr>
 </table>
@@ -341,7 +351,7 @@ the code. Side by side since September 2026, they built:
 - **Two apps in eleven languages** (the game's ten, and Persian), the Studio for modders and the Launcher for players,
   that leave the game's own folder alone unless you ask either app to restore it from its clean backup, with a check
   that stops a mod that would break the game before it starts.
-- **RUSE Guard, our anti-cheat, built and switched on:** the lock that lets a game modded with cheats play only with players who have the same build, the check for known cheat tools in multiplayer and co-op matches, the watcher in every modded game (it says on screen when a match sees a spawn order or a sudden jump in a side's money), join codes, the server and its review screen, and the agreement every player sees.
+- **RUSE Guard, our anti-cheat, built and switched on:** the lock that lets a game modded with cheats play only with players who have the same build, the check for known cheat tools in multiplayer and co-op matches, the watcher in every modded game (it says on screen when a match sees a spawn order or a sudden jump in a side's money), the Multiplayer check (join codes), the server and its review screen, and the agreement every player sees.
 - **Owned copies only:** the check that the game is a copy you own, unlock codes for owners Steam can't confirm, and Sign in through Steam.
 - **Bug Watch:** opt-in crash and bug reports, so problems get fixed sooner.
 - **Big mods:** mod sets past 4 GB and build lists sorted into groups.

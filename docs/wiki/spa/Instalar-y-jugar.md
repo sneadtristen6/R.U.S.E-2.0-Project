@@ -3,7 +3,7 @@
 > **Para:** jugadores · **Necesitas:** R.U.S.E. de Steam, instalado · **Tiempo:** 5 minutos
 
 **La versión corta:** descarga **RUSE-Launcher-Setup** de la página de versiones, ejecútalo, abre **RUSE Launcher**,
-haz clic en **Mods compatibles**, marca un mod y pulsa **Instalar**, ponlo en un conjunto de mods y luego **Jugar**.
+marca los mods que quieras en **Todos los mods**, pulsa **Añadir a un conjunto de mods** y luego **Jugar**.
 Cada paso de abajo dice exactamente dónde hacer clic.
 
 Solo necesitas **RUSE Launcher** para jugar con mods. **RUSE Studio** sirve para crearlos (consulta el final de esta
@@ -28,7 +28,7 @@ Los demás archivos de ahí (`RUSE-Launcher-notes.json`, *Source code*) no hacen
    cambios a mano sí pueden, y cada juego con mods se construye a partir de esos archivos. La copia se hace la primera
    vez que se abre la aplicación (unos minutos, más o menos el mismo espacio en disco que el juego).
 4. Inicia **RUSE Launcher** (menú Inicio, o el acceso directo del escritorio). La primera vez, **Elige tu idioma**:
-   cualquiera de once, los diez del juego y el persa (فارسی); el botón de idioma de arriba lo cambia cuando quieras.
+   cualquiera de once, los diez del juego y el persa (فارسی); **Idioma**, lo primero tras el engranaje de arriba a la derecha, lo cambia cuando quieras; cada ruta de **Ajustes** de abajo empieza en ese engranaje.
    Encuentra R.U.S.E. por sí solo a través de Steam.
    Si dice que no puede: **Ajustes > Carpeta del juego > Elegir carpeta…** y elige la carpeta que contiene `RUSE.exe`
    (normalmente `C:\Program Files (x86)\Steam\steamapps\common\R.U.S.E`).
@@ -44,8 +44,9 @@ Los demás archivos de ahí (`RUSE-Launcher-notes.json`, *Source code*) no hacen
 
 ## Paso 3: Consigue mods
 
-**De nuestra lista (lo más fácil):** haz clic en **Mods compatibles**, marca los mods que quieras y pulsa **Instalar**.
-Cada archivo se descarga y se comprueba con la lista antes de entrar en tu biblioteca.
+**De nuestra lista (lo más fácil):** cada mod de nuestra lista es una fila en **Todos los mods**. Marca los que quieras y
+pulsa **Añadir a un conjunto de mods**; con uno de tus conjuntos elegido arriba, la marca basta para meter un mod en él.
+Un mod que aún no está en tu PC se descarga primero y se comprueba con la lista.
 
 **De un archivo que alguien compartió:** haz clic en **Añadir un archivo de mod…** y elige el archivo, o arrástralo a
 la ventana. El Launcher admite:
@@ -63,8 +64,8 @@ Una descarga que llega cortada o pierde la conexión se intenta una vez más, y 
 
 ## Paso 4: Elige a qué jugar
 
-1. Un **conjunto de mods** son los mods con los que juegas juntos, en orden. Haz clic en **Nuevo conjunto de mods…**,
-   añade los mods y ponlos en orden (cuando dos mods cambian lo mismo, gana el de más abajo).
+1. Un **conjunto de mods** son los mods con los que juegas juntos, en orden. Haz clic en **Nuevo conjunto de mods…** (en la lista de arriba),
+   marca sus mods en **Todos los mods** y ponlos en orden a la izquierda (cuando dos mods cambian lo mismo, gana el de más abajo).
 2. Si dos mods no se pueden jugar juntos, el Launcher dice cuáles y por qué, antes de que juegues.
 
 ## Paso 5: Juega

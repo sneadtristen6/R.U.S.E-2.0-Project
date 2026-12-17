@@ -103,7 +103,7 @@ wycina, by sektor pozostał jednym kawałkiem, nie były jeszcze testowane w grz
 Wybierz skład zaopatrzenia, by dać mu więcej ciężarówek (więcej ciężarówek, więcej pieniędzy w nim), albo użyj **Każdy
 skład tutaj**: pomnóż ciężarówki każdego składu (**razy ich ciężarówki**) albo daj wszystkim tę samą liczbę
 (**ciężarówek każdy**), potem **Zastosuj**. **Wróć do tych z gry** to cofa. Aby zmienić wszystkie mapy naraz, użyj
-**Składy na mapach** w **Ustawienia SI i graczy** ([[Ekonomia, SI i nie tylko|Ekonomia-SI-i-nie-tylko]]). Składy z więcej niż
+**Składy na mapach** w **Zasady bitwy** ([[Ekonomia, SI i nie tylko|Ekonomia-SI-i-nie-tylko]]). Składy z więcej niż
 1000 ciężarówek wymagają Launchera 0.4.8.4 lub nowszego.
 
 ## Własna misja

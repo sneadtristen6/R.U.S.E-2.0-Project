@@ -26,7 +26,7 @@ release notes when the fix ships, unless you'd rather not be named.
 
 - the Launcher and the Studio, with RUSE Depot, the mod manager inside them;
 - the installers and the apps' updater;
-- the Supported mods list ([Ruse-Mods](https://github.com/sneadtristen6/Ruse-Mods)) and how the Launcher downloads
+- the mod list ([Ruse-Mods](https://github.com/sneadtristen6/Ruse-Mods)), the Launcher's **All mods**, and how the Launcher downloads
   and installs mods;
 - our online services: the RUSE Guard server, the Bug Watch server and the Steam sign-in server;
 - a way past RUSE Guard's lock on cheat and test copies, or past the check that the game is a copy you own;
@@ -66,7 +66,7 @@ Someone cheating in a match isn't a security problem in our apps: tell us on the
   browser, or something slipped into the release build's own inputs on GitHub before it was signed. The apps install for
   your Windows user and need no admin rights. If an update's download fails three times, the app stops trying by itself
   and points to that release's page on GitHub; a required update still keeps Play waiting.
-- **Mods from the list are checked.** A mod downloaded from the Supported mods list is installed only if its size and
+- **Mods from the list are checked.** A mod downloaded from our list (the Launcher's **All mods**) is installed only if its size and
   SHA-256 match the list's entry. Anything else is deleted and refused, so a changed or cut-off file never installs.
 - **What the apps connect to:** GitHub (updates and their notes, the mod list and the mod downloads, the game patches,
   the era units' models and some motion files), any other site the mod list names for a mod, Poly Haven, ambientCG and
@@ -80,7 +80,7 @@ Someone cheating in a match isn't a security problem in our apps: tell us on the
   three.js, which ships inside the Studio: nothing is fetched for them.
 - **This page** holds no code of the apps and none of the game's files.
 - **Mods that change the game's scripts:** scripts run inside the game and can do anything it can. They're marked, and
-  Play waits until you tick "I trust this author" for each one. Install them only from authors you trust.
+  the Launcher names each one under **Play** and waits until you press "I trust this mod". Install them only from authors you trust.
 
 ## Fair play: RUSE Guard (on since Launcher 0.4.8.10 and Studio 0.9.8.10)
 
@@ -102,9 +102,9 @@ rules:
    its report, with RUSE Guard's line saying a cheat copy was stopped, to the game's maker. The Launcher that started
    the game sends us only that line, as a short note under your username. In co-op and ranked matches it only gives up
    the match. Honest copies are never stopped.
-3. **You choose before scripts run.** Mods that change the game's scripts are marked, and Play waits until you tick
-   "I trust this author" for each one.
-4. **Same code, same game.** Each modded copy whose mods change how the game plays gets a join code that stands for its
+3. **You choose before scripts run.** Mods that change the game's scripts are marked, and the Launcher names each
+   one under **Play** and waits until you press "I trust this mod".
+4. **Same code, same game.** Each modded copy whose mods change how the game plays gets a join code (the Launcher's **Multiplayer check**) that stands for its
    game version, its mods with their versions, and what they change in how the game plays. You compare codes with the
    people you play with; we don't receive them today.
 5. **The program check.** During a multiplayer or co-op match started from the Launcher, RUSE Guard looks every 30

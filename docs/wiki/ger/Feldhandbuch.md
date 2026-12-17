@@ -7,8 +7,8 @@ Downloads findest du auf der [Projektseite](https://github.com/sneadtristen6/R.U
 
 - **Um Mods zu spielen:** [[Installieren und spielen|Installieren-und-spielen]]. Lade **RUSE-Launcher-Setup** von den
   [Launcher-Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.4) herunter, führe es aus,
-  öffne **RUSE Launcher**, klicke auf **Unterstützte Mods**, hake einen Mod an und drücke **Installieren**, leg ihn in
-  ein Mod-Set, dann **Spielen**. Fünf Minuten.
+  öffne **RUSE Launcher**, hake die gewünschten Mods in **Alle Mods** an, drücke **Zu einem Mod-Set hinzufügen**,
+  dann **Spielen**. Fünf Minuten.
 - **Um Mods zu erstellen:** installiere **RUSE Studio** (von seiner [Release-Seite](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.5)), dann [[Die erste Mod|Die-erste-Mod]].
 - **Steckst du fest?** [[Wenn etwas schiefgeht|Wenn-etwas-schiefgeht]], oder frag auf dem
   [Discord](https://discord.gg/h54t5baNsC).
@@ -16,8 +16,8 @@ Downloads findest du auf der [Projektseite](https://github.com/sneadtristen6/R.U
   Karton aus der Zeit, bevor R.U.S.E. auf Steam war, oder eine Kopie, die die Apps nicht bestätigen konnten: siehe
   [[Wenn etwas schiefgeht|Wenn-etwas-schiefgeht]].
 - **Deine Sprache:** beide Apps und dieses Handbuch gibt es in elf Sprachen: English, Français, Deutsch, Italiano,
-  Español, Polski, Русский, Čeština, 日本語, 简体中文 und فارسی (Persisch). Jede App hat oben rechts eine
-  Sprachschaltfläche; die anderen Sprachen des Handbuchs stehen in der obersten Zeile der Seitenleiste.
+  Español, Polski, Русский, Čeština, 日本語, 简体中文 und فارسی (Persisch). In jeder App steckt **Sprache** im Zahnrad oben
+  rechts; die anderen Sprachen des Handbuchs stehen in der obersten Zeile der Seitenleiste.
 
 > [!WARNING]
 > **Noch fehlerhaft, Nutzung auf eigene Verantwortung:** die Texturen von Map Paint und beide leeren Karten (Leeres

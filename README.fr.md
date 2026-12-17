@@ -30,7 +30,7 @@
 > 2. Lancez-le. Si Windows affiche « Windows a protégé votre ordinateur » : **Informations complémentaires**, puis **Exécuter quand même**.
 > 3. Ouvrez **RUSE Launcher** : il trouve R.U.S.E. tout seul grâce à Steam.
 > 4. Choisissez une partie : **Vanilla** pour le jeu intact, **R.U.S.E. 2.0** pour le jeu avec le mode Conquête, ou un
->    ensemble de mods à vous (**Mods pris en charge** liste des mods à cocher et installer).
+>    ensemble de mods à vous (cochez les mods voulus dans **Tous les mods**, puis **Ajouter à un ensemble de mods**).
 > 5. Appuyez sur **Jouer**.
 >
 > Chaque étape, et que faire si quelque chose ne va pas : **[Installer et jouer](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Installer-et-jouer)**.
@@ -56,7 +56,7 @@ mots simples, et propose **Jouer sans ce mod**.
 
 **Deux parties dans le Launcher.** **Vanilla** est le jeu intact, sans rien de nous. **R.U.S.E. 2.0** est notre vanilla
 officielle : le jeu avec le mode Conquête et notre propre écran de démarrage. Vos propres ensembles de mods n'affichent
-notre écran de démarrage que si vous l'activez dans les Paramètres.
+notre écran de démarrage que si vous l'activez dans les Réglages (l'engrenage, en haut à droite).
 
 **Mode Conquête (alpha).** Un nouveau mode de guerre dans la partie R.U.S.E. 2.0. Tenez plus de zones que l'ennemi,
 sur trois, pour vider ses tickets ; chaque unité perdue les vide aussi. Unités de 1945, 300 $ au départ. Pour l'instant,
@@ -64,7 +64,7 @@ il est sur une carte, BATAILLES > Face-à-Face, en un contre un, et il fonctionn
 ont la même version. Il est en alpha : le jeu de l'adversaire contrôlé par l'ordinateur est en cours de travail et
 peut poser problème dans certaines parties (Blitzkrieg, par exemple, va vite vers les zones).
 
-**Le fair-play intégré.** RUSE Guard, notre anti-triche : un jeu construit avec des triches ou des outils de test ne joue en multijoueur et en coopération qu'avec des joueurs qui ont la même version, et les joueurs comparent leurs codes de partie pour savoir qu'ils ont le même jeu.
+**Le fair-play intégré.** RUSE Guard, notre anti-triche : un jeu construit avec des triches ou des outils de test ne joue en multijoueur et en coopération qu'avec des joueurs qui ont la même version, et les joueurs comparent leur **Vérification multijoueur** pour savoir qu'ils ont le même jeu.
 
 **Votre copie du jeu.** Les applications ne fonctionnent qu'avec une copie de R.U.S.E. que vous possédez, et construisent une copie moddée séparée sur votre PC. Dans certains cas, des données du jeu peuvent être modifiées, mais c'est dans votre copie du jeu : cette copie moddée. Les mods changent ses données et certains ses scripts ; nos applications ajoutent les scripts de RUSE Guard et quelques petites protections à elles ; et la partie R.U.S.E. 2.0 et quelques ensembles de mods ont aussi besoin d'un petit correctif du fichier programme de cette copie. Votre installation Steam reste telle quelle, sauf si vous demandez au Launcher ou au Studio de la restaurer depuis sa sauvegarde propre.
 
@@ -137,7 +137,7 @@ les remboursements suivent les règles de Patreon.
 
 ### Les règles du jeu
 
-- **IA et réglages des joueurs :** argent et revenus de départ, ravitaillement, cartes de ruse, et chaque valeur des joueurs de l'ordinateur, expliquée.
+- **Règles de bataille :** argent et revenus de départ, ravitaillement, cartes de ruse, et chaque valeur des joueurs de l'ordinateur, expliquée.
 - **172 règles de jeu de plus** en 16 groupes, et **chaque valeur et chaque fichier** des données du jeu, changés dans votre mod.
 
 ### Son et animation : RUSE Decoy
@@ -149,8 +149,8 @@ les remboursements suivent les règles de Patreon.
 
 - **Un clic :** choisissez une partie ou un ensemble de mods et appuyez sur **Jouer** ; le Launcher construit une copie moddée séparée et la lance.
 - **R.U.S.E. 2.0 en or :** la partie R.U.S.E. 2.0 s'ouvre sur notre écran de démarrage, une scène de bataille. Vos
-  propres ensembles de mods ne l'affichent que si vous l'activez dans les Paramètres ; Vanilla jamais.
-- **Mods de la communauté :** une liste de mods pris en charge à cocher, chacun vérifié, les anciens mods `.rmod`
+  propres ensembles de mods ne l'affichent que si vous l'activez dans les Réglages (l'engrenage, en haut à droite) ; Vanilla jamais.
+- **Mods de la communauté :** chaque mod de notre liste est une ligne de **Tous les mods**, à cocher dans un ensemble de mods, chacun vérifié, les anciens mods `.rmod`
   refaits quand vous les ajoutez, des ordres de chargement à importer et partager, et un dépanneur.
 - **Se met à jour tout seul**, en onze langues.
 

@@ -52,6 +52,10 @@ Where things stand, and what's next. Tested-in-game features are marked ✅. Lat
 - ✅ **The Generic Horse**, one horse unit for every nation (Studio 0.9.8.20)
 - **A squad soldier by soldier**, **one Open in Blender**, and **animations** for one unit or the units you pick
   (Studio 0.9.8.20)
+- **A new look for both apps:** the Launcher on one screen (the mod set, **Play** and **Multiplayer check** at the
+  top, **All mods** with a tick box on every row, **Add these to a mod set**) and the Studio's sections across the
+  top (Home, Units, Nations, Maps, RUSE Decoy, Battle rules, Game data), each app with **Help** and the gear at the
+  right (Launcher 1.0.2.4, Studio 1.0.2.5)
 
 ### Next
 
@@ -66,7 +70,7 @@ Where things stand, and what's next. Tested-in-game features are marked ✅. Lat
 ### On hold
 
 - **Navy maps:** a land unit sent to an island it can't reach crashes the game, and map data alone can't fix that.
-- **China as a nation of its own:** on the back burner for now. (The Nations tab can already put China in another
-  nation's place.)
+- **China as a nation of its own:** on the back burner for now. (The Studio's Nations section can already put China in
+  another nation's place.)
 
 Tell us what matters most to you in 💡 Ideas.

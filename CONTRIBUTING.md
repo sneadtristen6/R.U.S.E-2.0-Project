@@ -33,7 +33,7 @@ Come and talk on the project's [Discord](https://discord.gg/h54t5baNsC), or post
 ## Make mods
 
 Mods, maps and add-ons you make with the apps are yours to share. [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md) says
-everything a mod can do, file by file, and the Launcher's **Supported mods** list takes new mods with their maker's
+everything a mod can do, file by file, and our mod list, the Launcher's **All mods**, takes new mods with their maker's
 name.
 
 ## Work on the apps themselves

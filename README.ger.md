@@ -31,7 +31,7 @@
 > 2. Starte sie. Meldet Windows „Der Computer wurde durch Windows geschützt“: **Weitere Informationen**, dann **Trotzdem ausführen**.
 > 3. Öffne **RUSE Launcher**: Er findet R.U.S.E. über Steam von selbst.
 > 4. Wähle, was du spielst: **Vanilla** für das unveränderte Spiel, **R.U.S.E. 2.0** für das Spiel mit dem
->    Eroberungsmodus, oder ein eigenes Mod-Set (**Unterstützte Mods** listet Mods zum Ankreuzen und Installieren).
+>    Eroberungsmodus, oder ein eigenes Mod-Set (hake die gewünschten Mods in **Alle Mods** an, dann **Zu einem Mod-Set hinzufügen**).
 > 5. Drücke **Spielen**.
 >
 > Jeder Schritt, und was tun, wenn etwas schiefgeht: **[Installieren und spielen](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Installieren-und-spielen)**.
@@ -56,7 +56,7 @@ kann, hält **Spielen** an, nennt die Mod und die Änderung in einfachen Worten 
 
 **Zwei Spielarten im Launcher.** **Vanilla** ist das unveränderte Spiel, ohne etwas von uns. **R.U.S.E. 2.0** ist unser
 offizielles Vanilla: das Spiel mit dem Eroberungsmodus und unserem eigenen Startbildschirm. Deine eigenen Mod-Sets
-zeigen unseren Startbildschirm nur, wenn du ihn in den Einstellungen einschaltest.
+zeigen unseren Startbildschirm nur, wenn du ihn in den Einstellungen (Zahnrad, oben rechts) einschaltest.
 
 **Eroberungsmodus (Alpha).** Ein neuer Kriegsmodus in R.U.S.E. 2.0. Halte mehr der drei Zonen als dein Gegner, um seine
 Tickets zu leeren; jede verlorene Einheit leert sie auch. Einheiten von 1945, 300 $ zum Start. Vorerst auf einer Karte,
@@ -64,7 +64,7 @@ SCHLACHTEN > Face-to-Face, einer gegen einen, und im Mehrspieler, wenn alle Spie
 Alpha: Das Spiel des Computergegners ist noch in Arbeit und kann in manchen Partien ein Problem sein (Blitzkrieg geht
 zum Beispiel schnell auf die Zonen los).
 
-**Fairplay eingebaut.** RUSE Guard, unser Anti-Cheat: Ein Spiel, das mit Cheats oder Testwerkzeugen gebaut wurde, spielt im Mehrspieler und Koop nur mit Spielern, die denselben Build haben, und Spieler vergleichen Beitrittscodes, um zu wissen, dass sie dasselbe Spiel haben.
+**Fairplay eingebaut.** RUSE Guard, unser Anti-Cheat: Ein Spiel, das mit Cheats oder Testwerkzeugen gebaut wurde, spielt im Mehrspieler und Koop nur mit Spielern, die denselben Build haben, und Spieler vergleichen ihre **Mehrspieler-Prüfung**, um zu wissen, dass sie dasselbe Spiel haben.
 
 **Deine Kopie des Spiels.** Die Apps funktionieren nur mit einer Kopie von R.U.S.E., die dir gehört, und bauen auf deinem PC eine eigene gemoddete Kopie davon. In manchen Fällen können Spieldaten verändert werden, aber das geschieht in deiner Kopie des Spiels: dieser gemoddeten Kopie. Mods ändern ihre Daten und manche ihre Skripte; unsere Apps fügen die Skripte von RUSE Guard und ein paar kleine eigene Schutzmaßnahmen hinzu; und R.U.S.E. 2.0 sowie einige Mod-Sets brauchen außerdem einen kleinen Patch der Programmdatei dieser Kopie. Deine Steam-Installation bleibt, wie sie ist, außer du bittest den Launcher oder das Studio, sie aus ihrer sauberen Sicherung wiederherzustellen.
 
@@ -136,7 +136,7 @@ nicht, und Erstattungen folgen Patreons Regeln.
 
 ### Die Regeln des Spiels
 
-- **KI- und Spielereinstellungen:** Startgeld und Einkommen, Nachschub, Täuschungskarten und jeder Wert der Computergegner, erklärt.
+- **Schlachtregeln:** Startgeld und Einkommen, Nachschub, Täuschungskarten und jeder Wert der Computergegner, erklärt.
 - **172 weitere Spielregeln** in 16 Gruppen und **jeder Wert und jede Datei** der Spieldaten, in deiner Mod geändert.
 
 ### Ton und Animation: RUSE Decoy
@@ -148,8 +148,8 @@ nicht, und Erstattungen folgen Patreons Regeln.
 
 - **Ein Klick:** Wähle, was du spielst, oder ein Mod-Set und drücke **Spielen**; der Launcher baut eine eigene gemoddete Kopie und startet sie.
 - **R.U.S.E. 2.0 in Gold:** R.U.S.E. 2.0 öffnet mit unserem Startbildschirm, einer Schlachtszene. Deine eigenen Mod-Sets
-  zeigen ihn nur, wenn du ihn in den Einstellungen einschaltest; Vanilla nie.
-- **Community-Mods:** eine Liste unterstützter Mods zum Ankreuzen, jede geprüft, ältere `.rmod`-Mods beim Hinzufügen neu
+  zeigen ihn nur, wenn du ihn in den Einstellungen (Zahnrad, oben rechts) einschaltest; Vanilla nie.
+- **Community-Mods:** jeder Mod unserer Liste ist eine Zeile in **Alle Mods**, in ein Mod-Set anzukreuzen, jeder geprüft, ältere `.rmod`-Mods beim Hinzufügen neu
   gemacht, Ladereihenfolgen zum Importieren und Teilen, und eine Fehlersuche.
 - **Aktualisiert sich selbst**, in elf Sprachen.
 

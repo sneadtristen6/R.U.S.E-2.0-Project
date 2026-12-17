@@ -7,7 +7,7 @@ Guide passo passo per **RUSE Launcher** e **RUSE Studio**. Per sapere cos'è il 
 
 - **Per giocare con le mod:** [[Installare e giocare|Installare-e-giocare]]. Scarica **RUSE-Launcher-Setup** dalle
   [release del launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.4), avvialo, apri **RUSE
-  Launcher**, clicca su **Mod supportate**, spunta una mod e premi **Installa**, mettila in un set di mod, poi **Gioca**. Cinque minuti.
+  Launcher**, spunta le mod che vuoi in **Tutte le mod**, premi **Aggiungi a un set di mod**, poi **Gioca**. Cinque minuti.
 - **Per creare mod:** installa **RUSE Studio** (dalla sua [pagina di release](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.5)), poi [[La tua prima mod|La-tua-prima-mod]].
 - **Bloccato?** [[Quando qualcosa va storto|Quando-qualcosa-va-storto]], oppure chiedi sul
   [Discord](https://discord.gg/h54t5baNsC).
@@ -15,8 +15,8 @@ Guide passo passo per **RUSE Launcher** e **RUSE Studio**. Per sapere cos'è il 
   di prima che R.U.S.E. arrivasse su Steam, o una copia che le app non sono riuscite a confermare: vedi
   [[Quando qualcosa va storto|Quando-qualcosa-va-storto]].
 - **La tua lingua:** entrambe le app e questo manuale sono in undici lingue: English, Français, Deutsch, Italiano,
-  Español, Polski, Русский, Čeština, 日本語, 简体中文 e فارسی (persiano). Ogni app ha un pulsante della lingua in alto a
-  destra; le altre lingue del manuale sono nella prima riga della barra laterale.
+  Español, Polski, Русский, Čeština, 日本語, 简体中文 e فارسی (persiano). In ogni app, l'ingranaggio in alto a
+  destra contiene **Lingua**; le altre lingue del manuale sono nella prima riga della barra laterale.
 
 > [!WARNING]
 > **Ancora con bug, usali a tua discrezione:** le texture di Map Paint ed entrambe le mappe vuote (Terreno vuoto e Oceano

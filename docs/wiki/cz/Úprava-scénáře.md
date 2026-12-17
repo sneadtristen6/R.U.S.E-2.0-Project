@@ -103,7 +103,7 @@ prořízne, aby sektor zůstal v jednom kuse, zatím nebyly ve hře vyzkoušené
 Vyberte zásobovací sklad a dejte mu víc náklaďáků (víc náklaďáků, víc peněz v něm), nebo použijte **Všechny sklady
 tady**: vynásobte náklaďáky každého skladu (**krát jejich náklaďáky**) nebo jim všem dejte stejný počet (**náklaďáků
 každý**), pak **Použít**. **Zpět na ty ze hry** to vrátí. Chcete-li změnit všechny mapy najednou, použijte **Sklady na
-mapách** v **Nastavení počítače a hráčů** ([[Ekonomika, AI a další|Ekonomika-AI-a-další]]). Sklady s více než 1 000
+mapách** v **Pravidla bitvy** ([[Ekonomika, AI a další|Ekonomika-AI-a-další]]). Sklady s více než 1 000
 náklaďáky potřebují Launcher 0.4.8.4 nebo novější.
 
 ## Vlastní mise

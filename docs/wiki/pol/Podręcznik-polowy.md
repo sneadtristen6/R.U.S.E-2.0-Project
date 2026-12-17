@@ -7,15 +7,15 @@ Instrukcje krok po kroku do **RUSE Launcher** i **RUSE Studio**. Czym jest proje
 
 - **Aby grać z modami:** [[Instalacja i gra|Instalacja-i-gra]]. Pobierz **RUSE-Launcher-Setup** z
   [wydań launchera](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.4), uruchom go, otwórz **RUSE
-  Launcher**, kliknij **Obsługiwane mody**, zaznacz mod i naciśnij **Zainstaluj**, dodaj go do zestawu modów, potem **Graj**. Pięć minut.
+  Launcher**, zaznacz mody w **Wszystkie mody**, naciśnij **Dodaj do zestawu modów**, potem **Graj**. Pięć minut.
 - **Aby tworzyć mody:** zainstaluj **RUSE Studio** (ze [strony jego wydania](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.5)), potem [[Twój pierwszy mod|Twój-pierwszy-mod]].
 - **Utknąłeś?** [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]] albo zapytaj na
   [Discordzie](https://discord.gg/h54t5baNsC).
 - **Twoja kopia:** obie aplikacje działają tylko z kopią R.U.S.E., którą masz na Steamie. Kopia pudełkowa sprzed
   pojawienia się R.U.S.E. na Steamie albo kopia, której aplikacje nie mogły potwierdzić: zobacz [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]].
 - **Twój język:** obie aplikacje i ten podręcznik są w jedenastu językach: English, Français, Deutsch, Italiano,
-  Español, Polski, Русский, Čeština, 日本語, 简体中文 i فارسی (perski). Każda aplikacja ma przycisk języka w prawym
-  górnym rogu; inne języki podręcznika są w górnym wierszu paska bocznego.
+  Español, Polski, Русский, Čeština, 日本語, 简体中文 i فارسی (perski). W każdej aplikacji koło zębate w prawym
+  górnym rogu zawiera **Język**; inne języki podręcznika są w górnym wierszu paska bocznego.
 
 > [!WARNING]
 > **Wciąż z błędami, używasz na własną odpowiedzialność:** tekstury Map Paint oraz obie puste mapy (Pusty teren i Pusty

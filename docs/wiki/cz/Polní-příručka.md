@@ -7,14 +7,14 @@ Návody krok za krokem pro **RUSE Launcher** a **RUSE Studio**. Co je to za proj
 
 - **Chcete hrát mody:** [[Instalace a hraní|Instalace-a-hraní]]. Stáhněte **RUSE-Launcher-Setup** z
   [vydání launcheru](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.4), spusťte ho, otevřete **RUSE
-  Launcher**, klikněte na **Podporované módy**, zaškrtněte mod a stiskněte **Nainstalovat**, vložte ho do sady módů a pak **Hrát**. Pět minut.
+  Launcher**, zaškrtněte módy ve **Všechny módy**, stiskněte **Přidat do sady módů** a pak **Hrát**. Pět minut.
 - **Chcete dělat mody:** nainstalujte **RUSE Studio** (ze [stránky jeho vydání](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.5)), pak [[Váš první mod|Váš-první-mod]].
 - **Nevíte si rady?** [[Když se něco pokazí|Když-se-něco-pokazí]], nebo se zeptejte na
   [Discordu](https://discord.gg/h54t5baNsC).
 - **Vaše kopie:** obě aplikace fungují jen s kopií R.U.S.E., kterou vlastníte na Steamu. Krabicová kopie z doby, kdy
   R.U.S.E. ještě nebyl na Steamu, nebo kopie, kterou aplikace nedokázaly ověřit: viz [[Když se něco pokazí|Když-se-něco-pokazí]].
 - **Váš jazyk:** obě aplikace i tato příručka jsou v jedenácti jazycích: English, Français, Deutsch, Italiano,
-  Español, Polski, Русский, Čeština, 日本語, 简体中文 a فارسی (perština). Každá aplikace má tlačítko jazyka vpravo
+  Español, Polski, Русский, Čeština, 日本語, 简体中文 a فارسی (perština). V každé aplikaci je **Jazyk** v ozubeném kole vpravo
   nahoře; ostatní jazyky příručky jsou na horním řádku postranního panelu.
 
 > [!WARNING]

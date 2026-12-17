@@ -105,7 +105,7 @@ che lo Studio taglia perché un settore resti un pezzo unico non sono ancora sta
 Scegli un deposito di rifornimento per dargli più camion (più camion, più denaro dentro), oppure usa **Tutti i depositi
 qui**: moltiplica i camion di ogni deposito (**volte i loro camion**) o dai a tutti lo stesso numero (**camion ciascuno**),
 poi **Applica**. **Torna a quelli del gioco** lo annulla. Per cambiare tutte le mappe in una volta, usa **Depositi sulle
-mappe** in **Impostazioni IA e giocatori** ([[Economia, IA e altro|Economia-IA-e-altro]]). I depositi con più di 1.000
+mappe** in **Regole di battaglia** ([[Economia, IA e altro|Economia-IA-e-altro]]). I depositi con più di 1.000
 camion richiedono il Launcher 0.4.8.4 o più recente.
 
 ## Una missione tutta sua

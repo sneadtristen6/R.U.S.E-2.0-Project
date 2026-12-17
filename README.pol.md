@@ -30,7 +30,7 @@
 > 2. Uruchom go. Jeśli Windows pokaże „System Windows ochronił ten komputer”: **Więcej informacji**, potem **Uruchom mimo to**.
 > 3. Otwórz **RUSE Launcher**: sam znajdzie R.U.S.E. przez Steama.
 > 4. Wybierz, w co grasz: **Vanilla** to nienaruszona gra, **R.U.S.E. 2.0** to gra z trybem Podboju, albo własny zestaw
->    modów (**Wspierane mody** to lista modów do zaznaczenia i instalacji).
+>    modów (zaznacz mody w **Wszystkie mody**, potem **Dodaj do zestawu modów**).
 > 5. Naciśnij **Graj**.
 >
 > Każdy krok i co zrobić, gdy coś pójdzie nie tak: **[Instalacja i gra](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Instalacja-i-gra)**.
@@ -55,7 +55,7 @@ zatrzymuje, podaje mod i zmianę prostymi słowami i proponuje **Graj bez tego m
 
 **Dwa sposoby gry w Launcherze.** **Vanilla** to nienaruszona gra, bez niczego od nas. **R.U.S.E. 2.0** to nasza oficjalna
 vanilla: gra z trybem Podboju i naszym własnym ekranem startowym. Twoje zestawy modów pokazują nasz ekran startowy tylko
-wtedy, gdy włączysz go w Ustawieniach.
+wtedy, gdy włączysz go w Ustawieniach (koło zębate, u góry po prawej).
 
 **Tryb Podboju (alfa).** Nowy tryb wojny w R.U.S.E. 2.0. Trzymaj więcej z trzech stref niż wróg, aby wyczerpać jego
 punkty; każda utracona jednostka też je zmniejsza. Jednostki z 1945 roku, 300 $ na start. Na razie na jednej mapie,
@@ -63,7 +63,7 @@ BITWY > Face-to-Face, jeden na jednego, i działa w trybie wieloosobowym, gdy ws
 fazie alfa: gra przeciwnika sterowanego przez komputer jest wciąż w pracy i w niektórych meczach może sprawiać kłopot
 (Blitzkrieg na przykład szybko rusza na strefy).
 
-**Uczciwa gra wbudowana.** RUSE Guard, nasz system antycheatowy: gra zbudowana z cheatami lub narzędziami testowymi gra w trybie wieloosobowym i kooperacji tylko z graczami, którzy mają tę samą wersję, a gracze porównują kody dołączenia, by wiedzieć, że mają tę samą grę.
+**Uczciwa gra wbudowana.** RUSE Guard, nasz system antycheatowy: gra zbudowana z cheatami lub narzędziami testowymi gra w trybie wieloosobowym i kooperacji tylko z graczami, którzy mają tę samą wersję, a gracze porównują swoje **Sprawdzenie trybu wieloosobowego**, by wiedzieć, że mają tę samą grę.
 
 **Twoja kopia gry.** Aplikacje działają tylko z kopią R.U.S.E., którą posiadasz, i budują na twoim PC osobną kopię z modami. W niektórych przypadkach dane gry mogą zostać zmienione, ale dzieje się to w twojej kopii gry: tej kopii z modami. Mody zmieniają jej dane, a niektóre jej skrypty; nasze aplikacje dodają skrypty RUSE Guard i kilka własnych drobnych zabezpieczeń; a R.U.S.E. 2.0 i niektóre zestawy modów potrzebują też małej poprawki pliku programu tej kopii. Twoja instalacja ze Steama zostaje taka, jaka jest, chyba że poprosisz Launcher lub Studio o przywrócenie jej z czystej kopii zapasowej.
 
@@ -134,7 +134,7 @@ według zasad Patreona.
 
 ### Zasady gry
 
-- **SI i ustawienia graczy:** pieniądze i dochód na start, zaopatrzenie, karty podstępów i każda wartość graczy komputerowych, wyjaśniona.
+- **Zasady bitwy:** pieniądze i dochód na start, zaopatrzenie, karty podstępów i każda wartość graczy komputerowych, wyjaśniona.
 - **172 kolejne zasady gry** w 16 grupach i **każda wartość i każdy plik** danych gry, zmienione w twoim modzie.
 
 ### Dźwięk i animacja: RUSE Decoy
@@ -146,8 +146,8 @@ według zasad Patreona.
 
 - **Jeden przycisk:** wybierz, w co grasz, albo zestaw modów i naciśnij **Graj**; Launcher buduje osobną kopię z modami i ją uruchamia.
 - **R.U.S.E. 2.0 w złocie:** R.U.S.E. 2.0 otwiera się naszym ekranem startowym, sceną bitwy. Twoje zestawy modów
-  pokazują go tylko wtedy, gdy włączysz go w Ustawieniach; Vanilla nigdy.
-- **Mody społeczności:** lista wspieranych modów do zaznaczenia, każdy sprawdzony, starsze mody `.rmod` tworzone na nowo
+  pokazują go tylko wtedy, gdy włączysz go w Ustawieniach (koło zębate, u góry po prawej); Vanilla nigdy.
+- **Mody społeczności:** każdy mod z naszej listy to wiersz w **Wszystkie mody**, do zaznaczenia w zestawie modów, każdy sprawdzony, starsze mody `.rmod` tworzone na nowo
   przy dodawaniu, kolejności ładowania do importu i udostępniania, i narzędzie do rozwiązywania problemów.
 - **Sam się aktualizuje**, w jedenastu językach.
 

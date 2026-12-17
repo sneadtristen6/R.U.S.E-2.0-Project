@@ -7,15 +7,15 @@ Step-by-step guides for **RUSE Launcher** and **RUSE Studio**. For what the proj
 
 - **To play mods:** [[Install and play|Install-and-Play]]. Download **RUSE-Launcher-Setup** from the
   [launcher releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.4), run it, open **RUSE
-  Launcher**, click **Supported mods**, tick a mod and press **Install**, put it in a mod set, then **Play**. Five minutes.
+  Launcher**, tick the mods you want in **All mods**, press **Add these to a mod set**, then **Play**. Five minutes.
 - **To make mods:** install **RUSE Studio** (from its [release page](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.5)), then [[Your first mod|Your-First-Mod]].
 - **Stuck?** [[When something goes wrong|When-Something-Goes-Wrong]], or ask on the
   [Discord](https://discord.gg/h54t5baNsC).
 - **Your copy:** both apps work only with a copy of R.U.S.E. you own on Steam. A boxed copy from before R.U.S.E. was
   on Steam, or a copy the apps couldn't confirm: see [[When something goes wrong|When-Something-Goes-Wrong]].
 - **Your language:** both apps and this manual are in eleven languages: English, Français, Deutsch, Italiano,
-  Español, Polski, Русский, Čeština, 日本語, 简体中文 and فارسی (Persian). Each app has a language button at the top
-  right; the manual's other languages are on the top line of the sidebar.
+  Español, Polski, Русский, Čeština, 日本語, 简体中文 and فارسی (Persian). In each app, the gear at the top
+  right holds **Language**; the manual's other languages are on the top line of the sidebar.
 
 > [!WARNING]
 > **Still buggy, use at your own discretion:** Map Paint's textures, and both blank maps (Blank Terrain and Blank

@@ -30,7 +30,7 @@
 > 2. Avvialo. Se Windows dice "Windows ha protetto il PC": **Ulteriori informazioni**, poi **Esegui comunque**.
 > 3. Apri **RUSE Launcher**: trova R.U.S.E. da solo tramite Steam.
 > 4. Scegli come giocare: **Vanilla** per il gioco intatto, **R.U.S.E. 2.0** per il gioco con la modalità Conquista, o
->    un tuo set di mod (**Mod supportate** elenca mod da spuntare e installare).
+>    un tuo set di mod (spunta le mod che vuoi in **Tutte le mod**, poi **Aggiungi a un set di mod**).
 > 5. Premi **Gioca**.
 >
 > Ogni passo, e cosa fare se qualcosa va storto: **[Installare e giocare](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Installare-e-giocare)**.
@@ -55,7 +55,7 @@ ferma, nomina la mod e la modifica in parole semplici, e offre **Gioca senza que
 
 **Due modi di giocare nel Launcher.** **Vanilla** è il gioco intatto, senza niente di nostro. **R.U.S.E. 2.0** è la nostra
 vanilla ufficiale: il gioco con la modalità Conquista e la nostra schermata iniziale. I tuoi set di mod mostrano la
-nostra schermata iniziale solo se la attivi nelle Impostazioni.
+nostra schermata iniziale solo se la attivi nelle Impostazioni (l'ingranaggio, in alto a destra).
 
 **Modalità Conquista (alpha).** Una nuova modalità di guerra in R.U.S.E. 2.0. Tieni più zone del nemico, su tre, per
 svuotare i suoi ticket; anche ogni unità persa li svuota. Unità del 1945, 300 $ all'inizio. Per ora è su una mappa,
@@ -63,7 +63,7 @@ BATTAGLIE > Face-to-Face, uno contro uno, e funziona in multigiocatore quando tu
 in alpha: il gioco dell'avversario controllato dal computer è ancora in lavorazione e può essere un problema in alcune
 partite (Blitzkrieg, per esempio, va subito verso le zone).
 
-**Fair play integrato.** RUSE Guard, il nostro anti-cheat: un gioco costruito con trucchi o strumenti di prova gioca in multigiocatore e cooperativa solo con giocatori che hanno la stessa build, e i giocatori confrontano i codici di partita per sapere che hanno lo stesso gioco.
+**Fair play integrato.** RUSE Guard, il nostro anti-cheat: un gioco costruito con trucchi o strumenti di prova gioca in multigiocatore e cooperativa solo con giocatori che hanno la stessa build, e i giocatori confrontano il loro **Controllo multigiocatore** per sapere che hanno lo stesso gioco.
 
 **La tua copia del gioco.** Le app funzionano solo con una copia di R.U.S.E. che possiedi, e ne costruiscono sul tuo PC una copia separata con le mod. In alcuni casi i dati del gioco possono essere cambiati, ma questo avviene nella tua copia del gioco: quella copia con le mod. Le mod cambiano i suoi dati e alcune i suoi script; le nostre app aggiungono gli script di RUSE Guard e alcune piccole protezioni proprie; e R.U.S.E. 2.0 e alcuni set di mod hanno anche bisogno di una piccola patch del file del programma di quella copia. La tua installazione Steam resta com'è, a meno che tu non chieda al Launcher o allo Studio di ripristinarla dal suo backup pulito.
 
@@ -134,7 +134,7 @@ seguono le regole di Patreon.
 
 ### Le regole del gioco
 
-- **IA e impostazioni dei giocatori:** soldi e rendite iniziali, rifornimenti, carte inganno e ogni valore dei giocatori del computer, spiegato.
+- **Regole di battaglia:** soldi e rendite iniziali, rifornimenti, carte inganno e ogni valore dei giocatori del computer, spiegato.
 - **172 regole di gioco in più** in 16 gruppi, e **ogni valore e file** dei dati del gioco, cambiati nella tua mod.
 
 ### Suono e animazione: RUSE Decoy
@@ -146,8 +146,8 @@ seguono le regole di Patreon.
 
 - **Un tasto:** scegli come giocare o un set di mod e premi **Gioca**; il Launcher costruisce una copia separata con le mod e la avvia.
 - **R.U.S.E. 2.0 in oro:** R.U.S.E. 2.0 si apre con la nostra schermata iniziale, una scena di battaglia. I tuoi set di
-  mod la mostrano solo se la attivi nelle Impostazioni; Vanilla mai.
-- **Mod della comunità:** un elenco di mod supportate da spuntare, ognuna controllata, le mod `.rmod` più vecchie rifatte
+  mod la mostrano solo se la attivi nelle Impostazioni (l'ingranaggio, in alto a destra); Vanilla mai.
+- **Mod della comunità:** ogni mod del nostro elenco è una riga in **Tutte le mod**, da spuntare in un set di mod, ognuna controllata, le mod `.rmod` più vecchie rifatte
   quando le aggiungi, ordini di caricamento da importare e condividere, e uno strumento di risoluzione dei problemi.
 - **Si aggiorna da solo**, in undici lingue.
 

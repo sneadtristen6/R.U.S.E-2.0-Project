@@ -48,14 +48,16 @@ code.
 
 ## The words the apps use
 
-- **Unit mod** (Units tab, top menu): where a user's unit changes are saved. Folder:
+- **Your mod** (in the bar under the Studio's sections, at the right; called Unit mod before Studio 1.0.2.5): where
+  a user's unit changes are saved. Folder:
   `Documents\RUSE 2.0\Mods\<name>` (older Studios: `%LOCALAPPDATA%\RUSE Mod Platform\mods\<name>`, moved to Documents
   on the first start).
-- **Map changes** (Maps tab, top menu): where changes to the game's maps are saved, apart from the unit mod: changes
+- **Map changes** (the same place, on the **Maps** section): where changes to the game's maps are saved, apart from the unit mod: changes
   to the game's own maps, and the new maps made with Duplicate map. Folder: `Documents\RUSE 2.0\Maps\<name>`.
-- **Show this mod's folder**, **Delete a mod…** (the top menu): open the folder of the one being edited; delete mods
+- **Show this mod's folder**, **Delete a mod…** (on the Studio's **Home**): open the folder of the one being edited; delete mods
   and map changes made in the Studio (to the Recycle Bin, the Launcher's copy too when ticked; a folder opened from
-  elsewhere is only taken off the list). **Settings → Where your files are** lists and opens every folder.
+  elsewhere is only taken off the list). **Where your files are**, behind the gear (top right), lists and opens every
+  folder.
 - **Duplicate map** (Maps tab, under the open map's name; Studio 0.9.4): makes a **new map**, a full copy of the map
   open with a name of its own, listed in the game's BATTLES next to the original. Everything changed on the copy is
   the copy's alone. Seen in the game: 101 new maps at once, each listed and playing its own ground. Since Studio 0.9.5
@@ -101,9 +103,9 @@ code.
   over the test's log. If the cause isn't in the mod, **Troubleshoot** checks the PC. **Copy report** copies the log
   for a bug report.
 - **"Where are my mods?"** The Studio's: `Documents\RUSE 2.0` (`Mods`, `Maps`, `Exports`, `Backups`); the Launcher's
-  installed mods: `%LOCALAPPDATA%\RUSE Mod Platform\library`. The Studio's Settings, **Where your files are**, opens
-  each. Never inside the game's folder.
-- **"How do I share a mod?"** The top menu's **Export** makes one `.rdepot` file; **Share your mod** explains where to post it.
+  installed mods: `%LOCALAPPDATA%\RUSE Mod Platform\library`. The Studio's gear (top right), **Where your files are**,
+  opens each. Never inside the game's folder.
+- **"How do I share a mod?"** **Export** (always in sight, beside **Test in game**) makes one `.rdepot` file; **Share** explains where to post it.
   The Launcher adds such a file (drag it in).
 - **"Something I placed can't be seen from far."** Since Studio 0.9.3 everything a mod places is drawn out to the far
   distance. On an older version, update.
@@ -113,26 +115,26 @@ code.
   (a copy of a similar one: a tank for a tank), then **Import model…** on its page with a .3ds or .glb from Blender or
   any 3D tool. Seen in the game: an M1 Abrams (the M1 Abrams mod in Ruse-Mods). Step by step: the wiki's Import a
   model page. Early: tracks and wheels don't turn yet.
-- **"Are there modern tanks, WWI units, other eras?"** Yes, since Studio 0.9.8.2: the **Units** tab's eras (WWI, WWII+,
-  Cold War, Modern) hold 366 units, each another maker's free 3D model, credited. Pick an era, it downloads; **Add to my
+- **"Are there modern tanks, WWI units, other eras?"** Yes, since Studio 0.9.8.2: the **Units** section's eras (under **More**:
+  WWI, WWII+, Cold War, Modern) hold 366 units, each another maker's free 3D model, credited. Pick an era, it downloads; **Add to my
   mod** makes one a new unit at its real size, behind research, with its own card. Seen in the game: they load at once,
   their cards, research and a chain, their sizes. Not tried: towed guns. Step by step: the wiki's Units from other eras
   page.
-- **"Can I make a nation into another, like China?"** Since Studio 0.9.8.1 the **Nations** tab gives one of the game's
+- **"Can I make a nation into another, like China?"** Since Studio 0.9.8.1 the **Nations** section gives one of the game's
   seven nations a new name and flag (China in Italy's place); the game keeps seven nations. Seen in the game: the name
   in the lobby, the flag in a match.
-- **"Can I change the music or what units say?"** Since Studio 0.9.8.1: the **Music** tab, and a unit's **Voice**
-  section. Seen in the game: replaced songs, new songs, voice lines.
+- **"Can I change the music or what units say?"** Since Studio 0.9.8.1: **RUSE Decoy**'s **Music**, and a unit's
+  voice lines (RUSE Decoy's **Units**). Seen in the game: replaced songs, new songs, voice lines.
 - **"Does it run on Linux or the Steam Deck?"** Through Proton, from Launcher 0.4.8.2 and Studio 0.9.8.2 the apps open
   in the web browser when their own window can't (WebView2 doesn't start under Proton). Not tried on Linux yet.
 - **"What's coming?"** [docs/community/roadmap.md](../docs/community/roadmap.md). Music and voice lines are in the
-  Studio's Music tab; unit and building sounds are not in the apps yet.
+  Studio's **RUSE Decoy**; unit and building sounds are not in the apps yet.
 - **"Is there an anti-cheat?"** Yes: RUSE Guard, on in every modded copy since Launcher 0.4.8.10 and Studio 0.9.8.10. A
   game modded with cheats or test tools plays multiplayer and co-op only with players who have the same build, and
-  players compare join codes. Its lock and its program check act only in multiplayer and co-op matches; its watcher, in
+  players compare their **Multiplayer check**. Its lock and its program check act only in multiplayer and co-op matches; its watcher, in
   every modded copy, also shows on-screen notices in skirmish against the computer. Its rules and what it collects:
   [SECURITY.md](../SECURITY.md) and the terms and privacy notice ([PRIVACY.md](../PRIVACY.md)).
-- **"How do I report a bug?"** The apps' **Report a problem** button, or
+- **"How do I report a bug?"** **Report a problem**, under the apps' **Help** (top right), or
   [Discussions → Bug reports](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions). Check
   [issue #15](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/issues/15) first.
 

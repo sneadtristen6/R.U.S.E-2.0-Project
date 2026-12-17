@@ -2,8 +2,8 @@
 
 > **For:** players · **You need:** R.U.S.E. on Steam, installed · **Takes:** 5 minutes
 
-**The short version:** download **RUSE-Launcher-Setup** from the releases page, run it, open **RUSE Launcher**, click
-**Supported mods**, tick a mod and press **Install**, put it in a mod set, then **Play**. Each step below says exactly
+**The short version:** download **RUSE-Launcher-Setup** from the releases page, run it, open **RUSE Launcher**, tick
+the mods you want in **All mods**, press **Add these to a mod set**, then **Play**. Each step below says exactly
 where to click.
 
 You only need **RUSE Launcher** to play mods. **RUSE Studio** is for making them (see the end of this page).
@@ -27,7 +27,7 @@ The other files there (`RUSE-Launcher-notes.json`, *Source code*) aren't needed.
    game is built from those files. The copy is made the first time the app starts (a few minutes, about as much disk
    space as the game).
 4. Start **RUSE Launcher** (Start menu, or the desktop shortcut). The first time, **Choose your language**: any of
-   eleven, the game's ten and Persian (فارسی); the language button at the top changes it any time. It finds R.U.S.E.
+   eleven, the game's ten and Persian (فارسی); **Language**, first behind the gear at the top right, changes it any time; every **Settings** step below starts at that gear. It finds R.U.S.E.
    by itself through Steam. If it says it can't: **Settings > Game folder > Choose folder…** and pick the folder that
    holds `RUSE.exe` (usually `C:\Program Files (x86)\Steam\steamapps\common\R.U.S.E`).
 
@@ -41,8 +41,9 @@ The other files there (`RUSE-Launcher-notes.json`, *Source code*) aren't needed.
 
 ## Step 3: Get mods
 
-**From our list (easiest):** click **Supported mods**, tick the mods you want and press **Install**. Each file is
-downloaded and checked against the list before it goes into your library.
+**From our list (easiest):** every mod on our list is a row in **All mods**. Tick the ones you want and press **Add these
+to a mod set**; with one of your mod sets picked at the top, the tick itself puts a mod in it. A mod not on your PC
+yet is downloaded first and checked against the list.
 
 **From a file someone shared:** click **Add a mod file…** and pick the file, or drag it onto the window. The Launcher
 takes:
@@ -60,8 +61,8 @@ A download that comes cut off or loses its connection is tried once more, and on
 
 ## Step 4: Pick what to play
 
-1. A **mod set** is the mods you play together, in order. Click **New mod set…**, add the mods and put them in order
-   (when two mods change the same thing, the lower one wins).
+1. A **mod set** is the mods you play together, in order. Click **New mod set…** (in the list at the top), tick its mods in **All mods** and put
+   them in order on the left (when two mods change the same thing, the lower one wins).
 2. If two mods can't be played together, the Launcher says which and why, before you play.
 
 ## Step 5: Play

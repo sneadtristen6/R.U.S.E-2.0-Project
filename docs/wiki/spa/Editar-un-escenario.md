@@ -108,7 +108,7 @@ líneas finas que corta el Studio para que un sector siga siendo de una sola pie
 Elige un depósito de suministros para darle más camiones (más camiones, más dinero en él), o usa **Todos los depósitos
 de aquí**: multiplica los camiones de cada depósito (**veces sus camiones**) o dales a todos el mismo número
 (**camiones cada uno**) y luego **Aplicar**. **Volver a los del juego** lo deshace. Para cambiar todos los mapas a la
-vez, usa **Depósitos en los mapas** de **Ajustes de la IA y de los jugadores**
+vez, usa **Depósitos en los mapas** de **Reglas de batalla**
 ([[Economía, IA y más|Economía-IA-y-más]]). Los depósitos con más de 1.000 camiones necesitan el Launcher 0.4.8.4 o
 más reciente.
 

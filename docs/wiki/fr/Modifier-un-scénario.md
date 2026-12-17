@@ -106,7 +106,7 @@ lignes que le Studio découpe pour qu'un secteur reste d'un seul tenant n'ont pa
 Choisissez un dépôt de ravitaillement pour lui donner plus de camions (plus de camions, plus d'argent dedans), ou
 utilisez **Tous les dépôts ici** : multipliez les camions de chaque dépôt (**fois leurs camions**) ou donnez-leur à tous
 le même nombre (**camions chacun**), puis **Appliquer**. **Revenir à ceux du jeu** l'annule. Pour changer toutes les
-cartes d'un coup, utilisez **Dépôts sur les cartes** dans **Réglages de l'IA et des joueurs**
+cartes d'un coup, utilisez **Dépôts sur les cartes** dans **Règles de bataille**
 ([[Économie, IA et plus|Économie-IA-et-plus]]). Les dépôts avec plus de 1 000 camions demandent le Launcher 0.4.8.4 ou
 plus récent.
 

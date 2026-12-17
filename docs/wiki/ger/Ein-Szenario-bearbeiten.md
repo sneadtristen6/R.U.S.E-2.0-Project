@@ -109,7 +109,7 @@ ausprobiert.
 Wähle ein Versorgungsdepot, um ihm mehr Lastwagen zu geben (mehr Lastwagen, mehr Geld darin), oder nutze **Jedes Depot
 hier**: multipliziere die Lastwagen jedes Depots (**mal ihre Lastwagen**) oder gib allen dieselbe Zahl (**Lastwagen je
 Depot**), dann **Anwenden**. **Zurück zum Spiel-Original** macht es rückgängig. Um jede Karte auf einmal zu ändern, nutze
-**Depots auf den Karten** in den **KI- und Spielereinstellungen**
+**Depots auf den Karten** in den **Schlachtregeln**
 ([[Wirtschaft, KI und mehr|Wirtschaft-KI-und-mehr]]). Depots mit mehr als 1.000 Lastwagen brauchen Launcher 0.4.8.4 oder
 neuer.
 
