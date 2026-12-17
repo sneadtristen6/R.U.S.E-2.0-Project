@@ -10,9 +10,9 @@
 
 <img src="docs/images/ruse-2-0-brand.png" alt="Visuel de R.U.S.E. 2.0 : une carte de stratégie détaillée avec une rivière, un pont, des routes et des marqueurs d'unités" width="640">
 
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe"><img src=".github/page/download-launcher.svg" height="36" alt="Télécharger RUSE Launcher"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe"><img src=".github/page/download-launcher.svg" height="36" alt="Télécharger RUSE Launcher"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe"><img src=".github/page/download-studio.svg" height="36" alt="Télécharger RUSE Studio"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe"><img src=".github/page/download-studio.svg" height="36" alt="Télécharger RUSE Studio"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="Soutenir sur Patreon"></a>
 
@@ -25,7 +25,7 @@
 
 > [!TIP]
 > **Installer et jouer (5 minutes) :**
-> 1. Ouvrez les [versions du Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe),
+> 1. Ouvrez les [versions du Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe),
 >    prenez la plus récente (marquée **Latest**) et, sous **Assets**, cliquez sur `RUSE-Launcher-Setup-<version>.exe`.
 > 2. Lancez-le. Si Windows affiche « Windows a protégé votre ordinateur » : **Informations complémentaires**, puis **Exécuter quand même**.
 > 3. Ouvrez **RUSE Launcher** : il trouve R.U.S.E. tout seul grâce à Steam.
@@ -35,7 +35,7 @@
 >
 > Chaque étape, et que faire si quelque chose ne va pas : **[Installer et jouer](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Installer-et-jouer)**.
 > Pour créer des mods, prenez **RUSE Studio** de la même façon dans les
-> [versions du Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe).
+> [versions du Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe).
 
 ## Ce qu'est R.U.S.E. 2.0
 
@@ -45,7 +45,7 @@
 - **RUSE Studio, pour les moddeurs.** Modifiez n'importe quelle unité, créez-en de nouvelles avec leurs propres modèles
   3D, construisez des cartes à partir d'une feuille blanche ou remodelez celles du jeu, puis appuyez sur **Tester en jeu**.
 
-Les deux applications sont en **version 1.0**. Ce n'est pas encore notre grande version complète : une grande part de
+Les deux applications sont en **version 1.0** (Launcher 1.0.2.4, Studio 1.0.2.5). Ce n'est pas encore notre grande version complète : une grande part de
 la 1.0 est du travail en coulisses, et c'est la base sur laquelle nous construisons désormais.
 
 **RUSE Depot, notre propre gestionnaire de mods.** Chaque copie moddée est construite par RUSE Depot, le système de
@@ -203,7 +203,7 @@ un ticket sur Discord ou GitHub, et nous vous enverrons un code de déblocage.
 [Discord](https://discord.gg/h54t5baNsC) ou par e-mail (sneadtristen6@gmail.com) ; l'autorisation de travailler sur les
 applications est donnée par écrit. Rapports de bugs et idées sont bienvenus à tout moment : [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**Launcher** pour les joueurs (latest: 1.0.0) &middot; **Studio** pour les moddeurs (latest: 1.0.0) &middot;
+**Launcher** pour les joueurs (latest: 1.0.2.4) &middot; **Studio** pour les moddeurs (latest: 1.0.2.5) &middot;
 **[Manuel (wiki)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot;
 **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[Code de conduite](CODE_OF_CONDUCT.md)** &middot;
 [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md)

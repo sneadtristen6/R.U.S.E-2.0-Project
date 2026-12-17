@@ -10,9 +10,9 @@
 
 <img src="docs/images/ruse-2-0-brand.png" alt="R.U.S.E. 2.0:一张有河流、桥梁、道路和部队标记的详细战略地图" width="640">
 
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe"><img src=".github/page/download-launcher.svg" height="36" alt="下载 RUSE Launcher"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe"><img src=".github/page/download-launcher.svg" height="36" alt="下载 RUSE Launcher"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe"><img src=".github/page/download-studio.svg" height="36" alt="下载 RUSE Studio"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe"><img src=".github/page/download-studio.svg" height="36" alt="下载 RUSE Studio"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="在 Patreon 上支持"></a>
 
@@ -25,7 +25,7 @@
 
 > [!TIP]
 > **安装与游玩(5 分钟):**
-> 1. 打开 [Launcher 发布页](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe),选择最新的一个
+> 1. 打开 [Launcher 发布页](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe),选择最新的一个
 >    (标有 **Latest**),在 **Assets** 下点击 `RUSE-Launcher-Setup-<version>.exe`。
 > 2. 运行它。如果 Windows 显示“Windows 已保护你的电脑”:点**更多信息**,再点**仍要运行**。
 > 3. 打开 **RUSE Launcher**:它会通过 Steam 自动找到 R.U.S.E.。
@@ -34,7 +34,7 @@
 > 5. 按**开始游戏**。
 >
 > 每一步,以及出问题时怎么办:**[安装与游玩](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/安装与游玩)**。
-> 想制作模组,用同样的方法从 [Studio 发布页](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe)
+> 想制作模组,用同样的方法从 [Studio 发布页](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe)
 > 获取 **RUSE Studio**。
 
 ## R.U.S.E. 2.0 是什么
@@ -45,7 +45,7 @@
 - **RUSE Studio,给模组作者。** 修改任何部队,用自己的 3D 模型做新部队,从白纸开始建地图或改造游戏自带的地图,
   然后按**在游戏中测试**。
 
-两个应用都是 **1.0 版**。这还不是我们完整的大版本:1.0 的很多内容是幕后的工作,也是我们今后继续建设的基础。
+两个应用都是 **1.0 版**(Launcher 1.0.2.4, Studio 1.0.2.5)。这还不是我们完整的大版本:1.0 的很多内容是幕后的工作,也是我们今后继续建设的基础。
 
 **RUSE Depot,我们自己的模组管理器。** 每个模组副本都由 RUSE Depot 构建,它是两个应用里的模组系统。模组文件以
 `.rdepot` 结尾。较早的 `.rmod` 模组仍然能用:你添加时 Launcher 会重新制作它们,你自己的文件永远不会被改动。如果某个
@@ -184,7 +184,7 @@ R.U.S.E. 2.0 是我的第一个模组项目,用业余时间制作。它是免费
 (sneadtristen6@gmail.com)联系 sneadtristen6;参与应用工作的许可以书面形式给出。随时欢迎报告错误和提出想法:
 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
-**Launcher** 给玩家(latest: 1.0.0) &middot; **Studio** 给模组作者(latest: 1.0.0) &middot;
+**Launcher** 给玩家(latest: 1.0.2.4) &middot; **Studio** 给模组作者(latest: 1.0.2.5) &middot;
 **[手册(wiki)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot;
 **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[行为准则](CODE_OF_CONDUCT.md)** &middot;
 [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md)

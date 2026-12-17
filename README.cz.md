@@ -10,9 +10,9 @@
 
 <img src="docs/images/ruse-2-0-brand.png" alt="R.U.S.E. 2.0: podrobná strategická mapa s řekou, mostem, cestami a značkami jednotek" width="640">
 
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe"><img src=".github/page/download-launcher.svg" height="36" alt="Stáhnout RUSE Launcher"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe"><img src=".github/page/download-launcher.svg" height="36" alt="Stáhnout RUSE Launcher"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe"><img src=".github/page/download-studio.svg" height="36" alt="Stáhnout RUSE Studio"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe"><img src=".github/page/download-studio.svg" height="36" alt="Stáhnout RUSE Studio"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="Podpořit na Patreonu"></a>
 
@@ -25,7 +25,7 @@
 
 > [!TIP]
 > **Instalace a hraní (5 minut):**
-> 1. Otevřete [vydání Launcheru](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe), vezměte
+> 1. Otevřete [vydání Launcheru](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe), vezměte
 >    nejnovější (označené **Latest**) a v **Assets** klikněte na `RUSE-Launcher-Setup-<version>.exe`.
 > 2. Spusťte ho. Pokud Windows napíše „Systém Windows ochránil váš počítač“: **Další informace**, pak **Přesto spustit**.
 > 3. Otevřete **RUSE Launcher**: sám najde R.U.S.E. přes Steam.
@@ -35,7 +35,7 @@
 >
 > Každý krok a co dělat, když se něco pokazí: **[Instalace a hraní](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Instalace-a-hraní)**.
 > Chcete-li tvořit mody, získejte **RUSE Studio** stejně z
-> [vydání Studia](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe).
+> [vydání Studia](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe).
 
 ## Co je R.U.S.E. 2.0
 
@@ -45,7 +45,7 @@
 - **RUSE Studio, pro moddery.** Změňte jakoukoli jednotku, vytvořte nové s vlastními 3D modely, stavějte mapy od
   čistého listu nebo předělávejte mapy hry, a pak stiskněte **Vyzkoušet ve hře**.
 
-Obě aplikace jsou ve **verzi 1.0**. To ještě není naše velké plné vydání: velká část 1.0 je práce v zákulisí, a je to
+Obě aplikace jsou ve **verzi 1.0** (Launcher 1.0.2.4, Studio 1.0.2.5). To ještě není naše velké plné vydání: velká část 1.0 je práce v zákulisí, a je to
 základ, na kterém odsud stavíme.
 
 **RUSE Depot, náš vlastní správce modů.** Každou kopii s mody staví RUSE Depot, systém modů v obou aplikacích. Soubory
@@ -197,7 +197,7 @@ Okno aplikace vám dá kód: otevřete tiket na Discordu nebo GitHubu a pošleme
 [Discordu](https://discord.gg/h54t5baNsC) nebo e-mailem (sneadtristen6@gmail.com); svolení pracovat na aplikacích se
 dává písemně. Hlášení chyb a nápady jsou vítány kdykoli: [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**Launcher** pro hráče (latest: 1.0.0) &middot; **Studio** pro moddery (latest: 1.0.0) &middot;
+**Launcher** pro hráče (latest: 1.0.2.4) &middot; **Studio** pro moddery (latest: 1.0.2.5) &middot;
 **[Příručka (wiki)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot;
 **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[Pravidla chování](CODE_OF_CONDUCT.md)** &middot;
 [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md)

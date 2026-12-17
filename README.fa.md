@@ -10,9 +10,9 @@
 
 <img src="docs/images/ruse-2-0-brand.png" alt="R.U.S.E. 2.0: یک نقشهٔ راهبردی پرجزئیات با رودخانه، پل، جاده‌ها و نشانه‌های یگان‌ها" width="640">
 
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe"><img src=".github/page/download-launcher.svg" height="36" alt="دانلود RUSE Launcher"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe"><img src=".github/page/download-launcher.svg" height="36" alt="دانلود RUSE Launcher"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe"><img src=".github/page/download-studio.svg" height="36" alt="دانلود RUSE Studio"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe"><img src=".github/page/download-studio.svg" height="36" alt="دانلود RUSE Studio"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="حمایت در Patreon"></a>
 
@@ -27,7 +27,7 @@
 
 > [!TIP]
 > **نصب و بازی (۵ دقیقه):**
-> 1. [انتشارهای Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe) را باز کنید، تازه‌ترین
+> 1. [انتشارهای Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe) را باز کنید، تازه‌ترین
 >    (با نشان **Latest**) را بردارید و زیر **Assets** روی `RUSE-Launcher-Setup-<version>.exe` کلیک کنید.
 > 2. آن را اجرا کنید. اگر ویندوز گفت «Windows از رایانهٔ شما محافظت کرد»: **اطلاعات بیشتر**، سپس **در هر صورت اجرا شود**.
 > 3. **RUSE Launcher** را باز کنید: خودش R.U.S.E. را از طریق Steam پیدا می‌کند.
@@ -37,7 +37,7 @@
 >
 > همهٔ گام‌ها، و اینکه اگر مشکلی پیش آمد چه کنید: **[نصب و بازی](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/نصب-و-بازی)**.
 > برای ساختن ماد، **RUSE Studio** را به همین شکل از
-> [انتشارهای Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe) بگیرید.
+> [انتشارهای Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe) بگیرید.
 
 ## R.U.S.E. 2.0 چیست
 
@@ -47,7 +47,7 @@
 - **RUSE Studio، برای سازندگان ماد.** هر یگانی را تغییر دهید، یگان‌های تازه با مدل‌های سه‌بعدی خودشان بسازید، نقشه‌ها را از
   یک برگهٔ سفید بسازید یا نقشه‌های خود بازی را دوباره شکل دهید، سپس **آزمایش در بازی** را بزنید.
 
-هر دو برنامه در **نسخهٔ 1.0** هستند. این هنوز انتشار بزرگ و کامل ما نیست: بخش زیادی از 1.0 کار پشت صحنه است، و پایه‌ای
+هر دو برنامه در **نسخهٔ 1.0** (Launcher 1.0.2.4, Studio 1.0.2.5) هستند. این هنوز انتشار بزرگ و کامل ما نیست: بخش زیادی از 1.0 کار پشت صحنه است، و پایه‌ای
 است که از اینجا به بعد روی آن می‌سازیم.
 
 **RUSE Depot، مدیر ماد خود ما.** هر نسخهٔ مادشده را RUSE Depot می‌سازد، سامانهٔ ماد درون هر دو برنامه. پرونده‌های ماد به
@@ -202,7 +202,7 @@ R.U.S.E. 2.0 نخستین پروژهٔ ماد من است که در وقت آز�
 [Discord](https://discord.gg/h54t5baNsC) یا با ایمیل (sneadtristen6@gmail.com) تماس بگیرید؛ اجازهٔ کار روی برنامه‌ها
 به صورت کتبی داده می‌شود. گزارش اشکال و ایده‌ها همیشه خوش‌آمدند: [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**Launcher** برای بازیکنان (latest: 1.0.0) &middot; **Studio** برای سازندگان ماد (latest: 1.0.0) &middot;
+**Launcher** برای بازیکنان (latest: 1.0.2.4) &middot; **Studio** برای سازندگان ماد (latest: 1.0.2.5) &middot;
 **[راهنما (ویکی)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot;
 **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[آیین رفتار](CODE_OF_CONDUCT.md)** &middot;
 [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md)

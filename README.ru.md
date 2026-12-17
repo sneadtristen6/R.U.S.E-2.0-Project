@@ -10,9 +10,9 @@
 
 <img src="docs/images/ruse-2-0-brand.png" alt="R.U.S.E. 2.0: подробная стратегическая карта с рекой, мостом, дорогами и метками отрядов" width="640">
 
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe"><img src=".github/page/download-launcher.svg" height="36" alt="Скачать RUSE Launcher"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe"><img src=".github/page/download-launcher.svg" height="36" alt="Скачать RUSE Launcher"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe"><img src=".github/page/download-studio.svg" height="36" alt="Скачать RUSE Studio"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe"><img src=".github/page/download-studio.svg" height="36" alt="Скачать RUSE Studio"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="Поддержать на Patreon"></a>
 
@@ -25,7 +25,7 @@
 
 > [!TIP]
 > **Установка и игра (5 минут):**
-> 1. Откройте [выпуски Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe), возьмите
+> 1. Откройте [выпуски Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe), возьмите
 >    самый новый (с пометкой **Latest**) и в разделе **Assets** нажмите `RUSE-Launcher-Setup-<version>.exe`.
 > 2. Запустите его. Если Windows пишет «Система Windows защитила ваш компьютер»: **Подробнее**, затем **Выполнить в любом случае**.
 > 3. Откройте **RUSE Launcher**: он сам найдёт R.U.S.E. через Steam.
@@ -35,7 +35,7 @@
 >
 > Каждый шаг и что делать, если что-то пошло не так: **[Установка и игра](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Установка-и-игра)**.
 > Чтобы делать моды, возьмите **RUSE Studio** так же, из
-> [выпусков Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe).
+> [выпусков Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe).
 
 ## Что такое R.U.S.E. 2.0
 
@@ -45,7 +45,7 @@
 - **RUSE Studio — для мододелов.** Меняйте любой отряд, создавайте новые со своими 3D-моделями, стройте карты с чистого
   листа или переделывайте карты игры, а потом нажмите **Проверить в игре**.
 
-Оба приложения — **версии 1.0**. Это ещё не наш большой полный выпуск: многое в 1.0 — работа за кадром, и это основа,
+Оба приложения — **версии 1.0** (Launcher 1.0.2.4, Studio 1.0.2.5). Это ещё не наш большой полный выпуск: многое в 1.0 — работа за кадром, и это основа,
 на которой мы строим дальше.
 
 **RUSE Depot — наш собственный менеджер модов.** Каждую копию с модами собирает RUSE Depot, система модов в обоих
@@ -197,7 +197,7 @@ Steam, пиратские копии и всё, что позволяет игр
 [Discord](https://discord.gg/h54t5baNsC) или по почте (sneadtristen6@gmail.com); разрешение работать над приложениями
 даётся письменно. Сообщения об ошибках и идеи всегда приветствуются: [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**Launcher** для игроков (latest: 1.0.0) &middot; **Studio** для мододелов (latest: 1.0.0) &middot;
+**Launcher** для игроков (latest: 1.0.2.4) &middot; **Studio** для мододелов (latest: 1.0.2.5) &middot;
 **[Руководство (вики)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot;
 **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[Правила поведения](CODE_OF_CONDUCT.md)** &middot;
 [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md)

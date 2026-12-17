@@ -6,10 +6,10 @@ descargas, consulta la [página del proyecto](https://github.com/sneadtristen6/R
 ## ¿Eres nuevo? Empieza aquí
 
 - **Para jugar con mods:** [[Instalar y jugar|Instalar-y-jugar]]. Descarga **RUSE-Launcher-Setup** de las
-  [versiones del launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/v1.0.0), ejecútalo, abre
+  [versiones del launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.4), ejecútalo, abre
   **RUSE Launcher**, haz clic en **Mods compatibles**, marca un mod y pulsa **Instalar**, ponlo en un conjunto de mods
   y luego **Jugar**. Cinco minutos.
-- **Para crear mods:** instala **RUSE Studio** (la misma página, al final) y luego sigue [[Tu primer mod|Tu-primer-mod]].
+- **Para crear mods:** instala **RUSE Studio** (desde su [página de versión](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.5)) y luego sigue [[Tu primer mod|Tu-primer-mod]].
 - **¿Atascado?** [[Cuando algo sale mal|Cuando-algo-sale-mal]], o pregunta en el
   [Discord](https://discord.gg/h54t5baNsC).
 - **Tu copia:** las dos aplicaciones funcionan solo con una copia de R.U.S.E. que tengas en Steam. Una copia en caja de

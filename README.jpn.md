@@ -10,9 +10,9 @@
 
 <img src="docs/images/ruse-2-0-brand.png" alt="R.U.S.E. 2.0：川、橋、道路、部隊マーカーのある詳細な戦略マップ" width="640">
 
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe"><img src=".github/page/download-launcher.svg" height="36" alt="RUSE Launcher をダウンロード"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe"><img src=".github/page/download-launcher.svg" height="36" alt="RUSE Launcher をダウンロード"></a>
 &nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe"><img src=".github/page/download-studio.svg" height="36" alt="RUSE Studio をダウンロード"></a>
+<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe"><img src=".github/page/download-studio.svg" height="36" alt="RUSE Studio をダウンロード"></a>
 &nbsp;&nbsp;
 <a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="Patreon で支援する"></a>
 
@@ -25,7 +25,7 @@
 
 > [!TIP]
 > **インストールして遊ぶ（5分）：**
-> 1. [Launcher のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.3/RUSE-Launcher-Setup-1.0.2.3.exe)を開き、最新のもの
+> 1. [Launcher のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe)を開き、最新のもの
 >    （**Latest** の印）を選び、**Assets** の `RUSE-Launcher-Setup-<version>.exe` をクリックします。
 > 2. 実行します。Windows が「Windows によって PC が保護されました」と表示したら、**詳細情報**、次に**実行**を押します。
 > 3. **RUSE Launcher** を開きます。Steam から R.U.S.E. を自動で見つけます。
@@ -34,7 +34,7 @@
 > 5. **プレイ**を押します。
 >
 > 各手順と、うまくいかないときの対処：**[インストールとプレイ](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/インストールとプレイ)**。
-> モッドを作るなら、同じように [Studio のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.4/RUSE-Studio-Setup-1.0.2.4.exe)
+> モッドを作るなら、同じように [Studio のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe)
 > から **RUSE Studio** を入手してください。
 
 ## R.U.S.E. 2.0 とは
@@ -45,7 +45,7 @@
 - **RUSE Studio（モッド制作者向け）。** どの部隊でも変更し、独自の 3D モデルで新しい部隊を作り、白紙からマップを
   作るかゲームのマップを作り変え、**ゲームでテスト**を押します。
 
-2つのアプリはどちらも**バージョン 1.0** です。まだ私たちの本格的な正式版ではありません。1.0 の多くは裏側の作業で、
+2つのアプリはどちらも**バージョン 1.0**（Launcher 1.0.2.4、Studio 1.0.2.5）です。まだ私たちの本格的な正式版ではありません。1.0 の多くは裏側の作業で、
 ここから先を積み上げる土台です。
 
 **RUSE Depot、私たち独自のモッドマネージャー。** モッドを入れたコピーはすべて、両アプリのモッドの仕組みである
@@ -195,7 +195,7 @@ Patreon のショップでの一回限りの支払いで、更新されること
 メール（sneadtristen6@gmail.com）で sneadtristen6 に連絡してください。アプリの作業の許可は書面で出します。
 バグ報告やアイデアはいつでも歓迎です：[CONTRIBUTING.md](CONTRIBUTING.md)。
 
-**Launcher**（プレイヤー向け、latest: 1.0.0） &middot; **Studio**（モッド制作者向け、latest: 1.0.0） &middot;
+**Launcher**（プレイヤー向け、latest: 1.0.2.4） &middot; **Studio**（モッド制作者向け、latest: 1.0.2.5） &middot;
 **[マニュアル（wiki）](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot;
 **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[行動規範](CODE_OF_CONDUCT.md)** &middot;
 [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md)
