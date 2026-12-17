@@ -153,7 +153,7 @@ Las actualizaciones están firmadas: una solo se instala si lleva nuestra firma 
 
 ## El juego se cierra
 
-Cuando un juego iniciado con **Jugar** o **Probar en el juego** se cierra por un fallo, la aplicación lo dice y da un **código del fallo** corto, con **Copiar código**. Envía el código y una captura a XUL en Discord (XUL6x3) o en GitHub ([[infórmalo|Informar-de-un-error]]), con lo que hiciste justo antes (qué mapa, qué orden, qué había en pantalla). Con **Bug Watch** activado, un fallo que conocemos también se explica: la unidad que el juego estaba creando y por qué. Los informes de fallos en mapas editados son lo que hizo sólidas las herramientas de mapas.
+Cuando un juego iniciado con **Jugar** o **Probar en el juego** se cierra por un fallo, la aplicación lo dice y da un **código del fallo** corto, con **Copiar código**. Envía el código y una captura en nuestro Discord o en GitHub ([[infórmalo|Informar-de-un-error]]), con lo que hiciste justo antes (qué mapa, qué orden, qué había en pantalla). Con **Bug Watch** activado, un fallo que conocemos también se explica: la unidad que el juego estaba creando y por qué. Los informes de fallos en mapas editados son lo que hizo sólidas las herramientas de mapas.
 
 - **Un mapa nuevo hacía fallar el juego al cargar** cuando la carpeta del juego tenía carpetas de revisión sobrantes (issue 25 de GitHub). Studio 0.9.8.23 y Launcher 0.4.8.23 construyen desde la más nueva: actualiza.
 

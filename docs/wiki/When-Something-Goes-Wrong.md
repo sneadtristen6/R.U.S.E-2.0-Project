@@ -139,7 +139,7 @@ Updates are signed: one installs only when it carries our signature and is exact
 
 ## The game crashes
 
-When a game started by **Play** or **Test in game** crashes, the app says so and gives a short **crash code**, with **Copy code**. Send the code and a screenshot to XUL on Discord (XUL6x3) or on GitHub ([[report it|Report-a-Bug]]), with what you did just before (which map, which order, what was on screen). With **Bug Watch** on, a crash we know is also explained: the unit the game was making and why. Crash reports on edited maps are how the map tools got solid.
+When a game started by **Play** or **Test in game** crashes, the app says so and gives a short **crash code**, with **Copy code**. Send the code and a screenshot to us on Discord or on GitHub ([[report it|Report-a-Bug]]), with what you did just before (which map, which order, what was on screen). With **Bug Watch** on, a crash we know is also explained: the unit the game was making and why. Crash reports on edited maps are how the map tools got solid.
 
 - **A new map crashed the game on load** when the game folder held leftover revision folders (GitHub issue 25). Studio 0.9.8.23 and Launcher 0.4.8.23 build from the newest: update.
 

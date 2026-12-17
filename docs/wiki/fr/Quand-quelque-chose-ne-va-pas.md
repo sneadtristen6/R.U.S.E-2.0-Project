@@ -154,7 +154,7 @@ Les mises à jour sont signées : une mise à jour ne s'installe que si elle por
 
 ## Le jeu plante
 
-Quand un jeu lancé par **Jouer** ou **Tester en jeu** plante, l'application le dit et donne un court **code de plantage**, avec **Copier le code**. Envoyez le code et une capture d'écran à XUL sur Discord (XUL6x3) ou sur GitHub ([[signalez-le|Signaler-un-bug]]), avec ce que vous faisiez juste avant (quelle carte, quel ordre, ce qu'il y avait à l'écran). Avec **Bug Watch** activé, un plantage que nous connaissons est aussi expliqué : l'unité que le jeu créait, et pourquoi. Les rapports de plantage sur des cartes modifiées sont ce qui a rendu les outils de carte solides.
+Quand un jeu lancé par **Jouer** ou **Tester en jeu** plante, l'application le dit et donne un court **code de plantage**, avec **Copier le code**. Envoyez le code et une capture d'écran sur notre Discord ou sur GitHub ([[signalez-le|Signaler-un-bug]]), avec ce que vous faisiez juste avant (quelle carte, quel ordre, ce qu'il y avait à l'écran). Avec **Bug Watch** activé, un plantage que nous connaissons est aussi expliqué : l'unité que le jeu créait, et pourquoi. Les rapports de plantage sur des cartes modifiées sont ce qui a rendu les outils de carte solides.
 
 - **Une nouvelle carte faisait planter le jeu au chargement** quand le dossier du jeu contenait d'anciens dossiers de révision (ticket GitHub 25). Studio 0.9.8.23 et Launcher 0.4.8.23 construisent à partir du plus récent : mettez à jour.
 

@@ -155,7 +155,7 @@ Updates sind signiert: Eines wird nur installiert, wenn es unsere Signatur träg
 
 ## Das Spiel stürzt ab
 
-Wenn ein mit **Spielen** oder **Im Spiel testen** gestartetes Spiel abstürzt, sagt die App das und gibt einen kurzen **Absturzcode**, mit **Code kopieren**. Schicke den Code und einen Screenshot an XUL auf Discord (XUL6x3) oder auf GitHub ([[melde es|Einen-Fehler-melden]]), mit dem, was du kurz vorher gemacht hast (welche Karte, welcher Befehl, was auf dem Bildschirm war). Mit **Bug Watch** an wird ein Absturz, den wir kennen, auch erklärt: die Einheit, die das Spiel gerade erzeugte, und warum. Absturzberichte auf bearbeiteten Karten haben die Karten-Werkzeuge stabil gemacht.
+Wenn ein mit **Spielen** oder **Im Spiel testen** gestartetes Spiel abstürzt, sagt die App das und gibt einen kurzen **Absturzcode**, mit **Code kopieren**. Schicke den Code und einen Screenshot an uns auf Discord oder auf GitHub ([[melde es|Einen-Fehler-melden]]), mit dem, was du kurz vorher gemacht hast (welche Karte, welcher Befehl, was auf dem Bildschirm war). Mit **Bug Watch** an wird ein Absturz, den wir kennen, auch erklärt: die Einheit, die das Spiel gerade erzeugte, und warum. Absturzberichte auf bearbeiteten Karten haben die Karten-Werkzeuge stabil gemacht.
 
 - **Eine neue Karte ließ das Spiel beim Laden abstürzen**, wenn der Spielordner übrig gebliebene Revisionsordner enthielt (GitHub-Issue 25). Studio 0.9.8.23 und Launcher 0.4.8.23 bauen aus dem neuesten: Aktualisiere.
 
