@@ -183,8 +183,9 @@ nicht, und Erstattungen folgen Patreons Regeln.
 
 ## Über das Projekt
 
-**Zum Namen:** R.U.S.E. 2.0 ist ein Platzhalter. Vor einer späteren Version fragen wir Eugen Systems, die Macher von
-R.U.S.E., und das Projekt bekommt einen Namen, mit dem sie einverstanden sind. Namensideen und konstruktive Kritik sind
+**Zum Namen:** R.U.S.E. 2.0 ist ein Platzhalter. Als das Projekt begann, haben wir Eugen Systems, den Machern von
+R.U.S.E., per E-Mail geschrieben und keine Antwort bekommen. Wenn sie es wünschen, bekommt das Projekt einen Namen,
+mit dem sie einverstanden sind. Namensideen und konstruktive Kritik sind
 willkommen in [der Namensdiskussion](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions/18).
 
 **Was auf dieser Seite ist.** Die Downloads der beiden Apps, diese Übersicht in elf Sprachen, das

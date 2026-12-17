@@ -170,8 +170,8 @@ R.U.S.E. 2.0 是我的第一个模组项目,用业余时间制作。它是免费
 
 ## 关于项目
 
-**关于名字:** R.U.S.E. 2.0 是暂定名。在之后的某个版本之前,我们会咨询 R.U.S.E. 的制作方 Eugen Systems,项目会采用
-他们同意的名字。欢迎在[名字讨论](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions/18)里提出名字和建设性意见。
+**关于名字:** R.U.S.E. 2.0 是暂定名。项目开始时,我们给 R.U.S.E. 的制作方 Eugen Systems 发过邮件,没有收到回复。
+如果他们提出要求,项目会采用他们同意的名字。欢迎在[名字讨论](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions/18)里提出名字和建设性意见。
 
 **这个页面上有什么。** 两个应用的下载、十一种语言的这份介绍、[手册(wiki)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)、
 模组格式指南、使用条款和隐私声明、致谢和第三方声明。应用的代码不公开。

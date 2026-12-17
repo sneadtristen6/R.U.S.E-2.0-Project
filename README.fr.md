@@ -184,8 +184,9 @@ les remboursements suivent les règles de Patreon.
 
 ## À propos du projet
 
-**À propos du nom :** R.U.S.E. 2.0 est un nom provisoire. Avant une version ultérieure, nous consulterons Eugen
-Systems, les créateurs de R.U.S.E., et le projet prendra un nom qui leur convient. Idées de nom et critiques
+**À propos du nom :** R.U.S.E. 2.0 est un nom provisoire. Nous avons écrit par e-mail à Eugen Systems, les créateurs de
+R.U.S.E., au début du projet, et n'avons pas eu de réponse. S'ils le demandent, le projet prendra un nom qui leur
+convient. Idées de nom et critiques
 constructives sont bienvenues dans [la discussion sur le nom](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions/18).
 
 **Ce qu'il y a sur cette page.** Les téléchargements des deux applications, cette présentation en onze langues, le

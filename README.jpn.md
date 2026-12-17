@@ -178,8 +178,8 @@ Patreon のショップでの一回限りの支払いで、更新されること
 
 ## プロジェクトについて
 
-**名前について：** R.U.S.E. 2.0 は仮の名前です。今後のバージョンより前に、R.U.S.E. の制作元 Eugen Systems に相談し、
-先方が了承する名前にします。名前の案や建設的な意見は[名前のディスカッション](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions/18)へどうぞ。
+**名前について：** R.U.S.E. 2.0 は仮の名前です。プロジェクトを始めたときに R.U.S.E. の制作元 Eugen Systems にメールを送りましたが、
+返事はありません。先方から求められれば、先方が了承する名前にします。名前の案や建設的な意見は[名前のディスカッション](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions/18)へどうぞ。
 
 **このページにあるもの。** 2つのアプリのダウンロード、11言語のこの紹介、
 [マニュアル（wiki）](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)、モッド形式のガイド、利用規約と

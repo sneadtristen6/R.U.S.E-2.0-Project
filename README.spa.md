@@ -180,8 +180,9 @@ las reglas de Patreon.
 
 ## Sobre el proyecto
 
-**Sobre el nombre:** R.U.S.E. 2.0 es un nombre provisional. Antes de una versión posterior consultaremos a Eugen
-Systems, los creadores de R.U.S.E., y el proyecto tomará un nombre con el que estén de acuerdo. Ideas de nombre y
+**Sobre el nombre:** R.U.S.E. 2.0 es un nombre provisional. Escribimos por correo electrónico a Eugen Systems, los creadores
+de R.U.S.E., cuando empezó el proyecto, y no hemos recibido respuesta. Si lo piden, el proyecto tomará un nombre
+con el que estén de acuerdo. Ideas de nombre y
 críticas constructivas son bienvenidas en [la discusión del nombre](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions/18).
 
 **Qué hay en esta página.** Las descargas de las dos aplicaciones, esta presentación en once idiomas, el

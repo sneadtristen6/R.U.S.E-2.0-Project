@@ -276,8 +276,8 @@ Patreon's shop: they don't renew, and refunds follow Patreon's rules.
 
 ## About the project
 
-**About the name:** R.U.S.E. 2.0 is a placeholder. Before a later version comes out, we'll consult Eugen Systems, the
-makers of R.U.S.E., and the project will take a name they're okay with. Name ideas and constructive criticism are
+**About the name:** R.U.S.E. 2.0 is a placeholder. We wrote to Eugen Systems, the makers of R.U.S.E., by e-mail when the
+project started and have had no reply. If they ask, the project will take a name they're okay with. Name ideas and constructive criticism are
 welcome in [the name discussion](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions/18).
 
 **What's on this page.** Downloads of the two apps, this overview in eleven languages, the

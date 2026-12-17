@@ -180,8 +180,8 @@ pravidly Patreonu.
 
 ## O projektu
 
-**O názvu:** R.U.S.E. 2.0 je dočasný název. Před některou pozdější verzí se poradíme s Eugen Systems, tvůrci R.U.S.E.,
-a projekt přijme název, se kterým budou souhlasit. Nápady na název a konstruktivní kritika jsou vítány v
+**O názvu:** R.U.S.E. 2.0 je dočasný název. Když projekt začínal, napsali jsme e-mail studiu Eugen Systems,
+tvůrcům R.U.S.E., a odpověď jsme nedostali. Pokud o to požádají, projekt přijme název, se kterým budou souhlasit. Nápady na název a konstruktivní kritika jsou vítány v
 [diskusi o názvu](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions/18).
 
 **Co je na této stránce.** Stažení obou aplikací, tento přehled v jedenácti jazycích,

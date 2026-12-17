@@ -180,8 +180,9 @@ według zasad Patreona.
 
 ## O projekcie
 
-**O nazwie:** R.U.S.E. 2.0 to nazwa tymczasowa. Przed późniejszą wersją skonsultujemy się z Eugen Systems, twórcami
-R.U.S.E., a projekt przyjmie nazwę, która będzie im odpowiadać. Pomysły na nazwę i konstruktywna krytyka są mile widziane
+**O nazwie:** R.U.S.E. 2.0 to nazwa tymczasowa. Gdy projekt się zaczynał, napisaliśmy e-mail do Eugen Systems,
+twórców R.U.S.E., i nie dostaliśmy odpowiedzi. Jeśli o to poproszą, projekt przyjmie nazwę, która będzie im
+odpowiadać. Pomysły na nazwę i konstruktywna krytyka są mile widziane
 w [dyskusji o nazwie](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions/18).
 
 **Co jest na tej stronie.** Pobieranie obu aplikacji, ten opis w jedenastu językach,
