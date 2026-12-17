@@ -1119,8 +1119,8 @@ and `cover` strokes over the same circles here; its Undo takes back both.
   strokes, in squares of 2 km, and shares them and the picture tiles out to worker programs (one per core but one;
   the same bytes as one program). A reshaped map is kept in the build cache (`rusemod.mapkeep`, named by its pack,
   the strokes, its water depth and the app's code), so the next build with the same strokes on it takes its ground
-  from there. Measured, all of Blitz Twin flattened: the mend about 7 minutes in 0.9.6, now 65 s with 7 workers; the
-  whole build 239 s the first time, 121 s the next (the map from the cache in 3 s).
+  from there. With a whole map flattened, the mend is several times quicker than in 0.9.6, and the next build
+  with the same strokes takes about half the time of the first, the map coming from the cache.
 - **The same on every PC.** Only arithmetic and square roots, which every PC rounds the same way, so two PCs build the
   same bytes. The reshaped map counts for multiplayer: its files are part of the fingerprint (§12).
 - **Load order:** when several mods reshape one map, their strokes run in load order, one mod's after another's.

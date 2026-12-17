@@ -50,8 +50,8 @@
 Both apps are at **version 1.0** (Launcher 1.0.2.4, Studio 1.0.2.5). It isn't our full grand release yet: much of 1.0 is work behind the scenes, and it is
 the base we build on from here.
 
-**RUSE Depot, the rebuilt mod manager.** Studio and Launcher use Depot to build their modded copies. In six sample
-mod sets, the game-data build went from 12.0–13.4 seconds to 8.1–8.4 seconds, about a third less time. First Play
+**RUSE Depot, the rebuilt mod manager.** Studio and Launcher use Depot to build their modded copies. In our sample
+mod sets, the game-data build takes about a third less time than before. First Play
 can take longer while Launcher sets up the separate game copy. Mods use `.rdepot`, and Launcher still imports
 older `.rmod` files while preserving the originals. If a mod contains a change Depot can't make, **Play** names the
 mod and the change and offers **Play without this mod**.
