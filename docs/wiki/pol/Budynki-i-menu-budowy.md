@@ -11,6 +11,10 @@ rzędem jednostek, które oferuje menu budowy tego budynku, w kolejności z gry.
 
 - **+** dodaje jednostkę do budynku: jedną z własnych jednostek nacji, kopię jednostki innej nacji albo
   [[jednostkę z innej epoki|Jednostki-z-innych-epok]]. Kopia trafia do twojego moda, nazwana tak, jak nazywa ją gra.
+- Budynek nie może trafić do menu budowy innej nacji (od Studio 1.0.2.5): jego wygląd, obrazek karty i działo
+  wczytują się tylko w meczach, w których któryś gracz ma nację, z której pochodzi. Studio to mówi i nie robi kopii;
+  zamiast tego skopiuj jeden z budynków tej nacji. **Graj** też zatrzymuje się na modzie, który ma taki budynek
+  (starszy mod `.rmod` dostaje zamiast tego ostrzeżenie).
 - **Przeciągnij** jednostkę wzdłuż jej wiersza, by zmienić jej miejsce w menu, albo na inny budynek, by budować ją
   tam.
 - **×** wyjmuje jednostkę z menu budowy. Jest ukryta, nie usunięta: jednostka nadal jest w plikach gry.

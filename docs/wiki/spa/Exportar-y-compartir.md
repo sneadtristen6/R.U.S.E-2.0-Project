@@ -39,7 +39,7 @@ instalan con un clic (a los jugadores nuevos se les ofrecen la primera vez que i
    captura de pantalla y lo que cambia (arrastra el `.rdepot` a la publicación), y se añade a la lista por ti.
 
 Un truco o una herramienta de prueba (unidades gratis, construcción instantánea...) recibe la etiqueta `"cheat"`: el
-launcher lo muestra en su propio grupo, «Trucos y herramientas de prueba (opcional)», y nunca lo marca ni lo descarga
+launcher lo muestra en su propio grupo, «Herramientas de prueba sin conexión (opcional)», y nunca lo marca ni lo descarga
 salvo que lo haga el jugador. Una versión nueva es un archivo nuevo con un número de versión nuevo: un archivo
 publicado nunca cambia.
 

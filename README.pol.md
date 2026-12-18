@@ -218,7 +218,7 @@ R.U.S.E. 2.0 budują sneadtristen6 i Claude, z pomocą i pracą osób poniżej.
   od września 2026, zbudowali RUSE Depot, tryb Podboju, import modeli 3D, Map Paint, nowe mapy, edytor map, jednostki,
   RUSE Guard, sprawdzanie posiadanych kopii, Bug Watch i obie aplikacje w jedenastu językach.
 - **DomesticNukes:** RUSE Guard to jego pomysł, a nazwa jest jego; spora część najtrudniejszych testów; podstawy edytora
-  map; a 36 modów społeczności z naszej listy wspieranych modów jest jego.
+  map; a 35 z 75 modów z naszej listy wspieranych modów jest jego.
 - **Twórcy modeli jednostek z innych epok**, na licencji CC0 lub CC BY, każdy wymieniony w Studiu, w podziękowaniach modów
   i w [wydaniu jednostek z epok](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/era-units).
 - **(Anonyme) Oozaru:** testy i wyszukiwanie błędów we wczesnych aplikacjach na jego własnej kampanii.

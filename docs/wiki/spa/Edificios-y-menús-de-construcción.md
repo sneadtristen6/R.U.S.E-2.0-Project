@@ -12,6 +12,10 @@ las unidades que ofrece su menú de construcción, en el orden del juego. Junto 
 
 - **+** añade una unidad a un edificio: una de la propia nación, una copia de la de otra nación, o una
   [[unidad de época|Unidades-de-otras-épocas]]. Una copia va a tu mod, con el nombre que le da el juego.
+- Un edificio no puede ir al menú de construcción de otra nación (desde el Studio 1.0.2.5): su aspecto, la imagen de
+  su carta y su cañón solo se cargan en partidas en las que un jugador tiene la nación de la que viene. El Studio lo
+  dice y no hace la copia; copia en su lugar uno de los edificios de esa nación. **Jugar** también se detiene con un
+  mod que tenga uno (un mod `.rmod` antiguo recibe un aviso en su lugar).
 - **Arrastra** una unidad por su fila para cambiar su puesto en el menú, o a otro edificio para construirla allí.
 - **×** saca una unidad del menú de construcción. Queda oculta, no borrada: la unidad sigue en los archivos del juego.
 - **Investigación…** y luego **Poner bajo esta** en la unidad tras la que viene: se investiga desde esa (en cualquiera

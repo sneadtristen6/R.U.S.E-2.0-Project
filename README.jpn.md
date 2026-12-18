@@ -215,7 +215,7 @@ R.U.S.E. 2.0 は sneadtristen6 と Claude が、下の方々の助けと作業�
   2026年9月から一緒に、RUSE Depot、征服モード、3D モデルの取り込み、Map Paint、新しいマップ、マップエディター、
   部隊、RUSE Guard、所有コピーの確認、Bug Watch、11言語の2つのアプリを作ってきました。
 - **DomesticNukes：** RUSE Guard は彼のアイデアで、名前も彼のものです。最も厳しいテストのかなりの部分、マップ
-  エディターの土台、そして対応モッド一覧にあるコミュニティモッド 36 本は彼のものです。
+  エディターの土台、そして対応モッド一覧の 75 本のうち 35 本は彼のものです。
 - **他の時代の部隊のモデル作者たち**（CC0 または CC BY）。それぞれ Studio、モッドのクレジット、
   [時代部隊のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/era-units)に名前があります。
 - **(Anonyme) Oozaru：** 自分のキャンペーンで初期のアプリをテストし、バグを探してくれました。

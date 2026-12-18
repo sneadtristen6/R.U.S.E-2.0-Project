@@ -369,7 +369,7 @@ It's early, and there's much more to come. Thank you to everyone below, without 
 - **RUSE Guard was DomesticNukes' idea, and the name is his**, with his first design. sneadtristen6 and Claude built it into the apps and online; he and sneadtristen6 are its review team.
 - **A good chunk of the toughest testing:** he pushes what we build to its limits. RUSE Guard's first multiplayer matches, where the lock was proven, an imported model that found an importer bug, and the bridges on Diplomats and Vesuvio.
 - **The map maker's groundwork:** the ground units walk on, where every building, tree and prop stands, and the recipe the terrain brushes follow; the water brushes (lakes and drained rivers) from his own pull request; the game's real 3D models in the Studio's map view; and his notes on unit flags and bridge floors, now in the build's checks.
-- **The community mods:** the 36 community-made mods on our list of supported mods are his.
+- **The community mods:** 35 of the 75 mods on our list of supported mods are his.
 
 ### The era units' model makers
 

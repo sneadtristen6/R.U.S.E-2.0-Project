@@ -11,6 +11,10 @@ units its build menu offers, in the game's order. Beside each nation's name, **K
 
 - **+** adds a unit to a building: one of the nation's own, a copy of another nation's, or an
   [[era unit|Units-From-Other-Eras]]. A copy goes into your mod, named as the game names it.
+- A building can't go into another nation's build menu (since Studio 1.0.2.5): its look, its card picture and its
+  gun load only in matches where a player has the nation it comes from. The Studio says so and makes no copy; copy
+  one of that nation's own buildings instead. **Play** also stops on a mod that has one (an older `.rmod` mod gets a
+  warning instead).
 - **Drag** a unit along its row to change its place in the menu, or onto another building to build it there.
 - **×** takes a unit out of the build menu. It's hidden, not deleted: the unit is still in the game's files.
 - **Research…** then **Put under this one** on the unit it comes after: it's researched from that one (in any of the

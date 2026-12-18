@@ -13,6 +13,10 @@ rangée des unités que propose son menu de construction, dans l'ordre du jeu. �
 
 - **+** ajoute une unité à un bâtiment : une unité de la nation elle-même, une copie de celle d'une autre nation, ou une
   [[unité d'époque|Unités-des-autres-époques]]. Une copie va dans votre mod, nommée comme le jeu la nomme.
+- Un bâtiment ne peut pas aller dans le menu de construction d'une autre nation (depuis le Studio 1.0.2.5) : son
+  aspect, l'image de sa carte et son canon ne se chargent que dans les parties où un joueur a la nation d'où il vient.
+  Le Studio le dit et ne fait pas la copie ; copiez plutôt un des bâtiments de cette nation. **Jouer** s'arrête aussi
+  sur un mod qui en a un (un ancien mod `.rmod` reçoit un avertissement à la place).
 - **Faites glisser** une unité le long de sa ligne pour changer sa place dans le menu, ou sur un autre bâtiment pour la
   construire là.
 - **×** retire une unité du menu de construction. Elle est cachée, pas supprimée : l'unité est toujours dans les

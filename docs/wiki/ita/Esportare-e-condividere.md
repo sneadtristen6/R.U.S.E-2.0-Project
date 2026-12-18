@@ -38,7 +38,7 @@ clic (ai nuovi giocatori vengono proposte al primo avvio del launcher):
    uno screenshot e cosa cambia (trascina il `.rdepot` nel post), e viene aggiunta all'elenco per te.
 
 Un trucco o uno strumento di prova (unità gratis, costruzione istantanea...) riceve l'etichetta `"cheat"`: il launcher lo
-mostra in un gruppo a parte, «Trucchi e strumenti di prova (facoltativi)», e non lo spunta né lo scarica mai se non lo fa il
+mostra in un gruppo a parte, «Strumenti di prova offline (facoltativi)», e non lo spunta né lo scarica mai se non lo fa il
 giocatore. Una nuova versione è un nuovo file con un nuovo numero di versione: un file pubblicato non cambia mai.
 
 Il formato esatto della voce:

@@ -41,7 +41,7 @@ installent en un clic (les nouveaux joueurs se les voient proposer au premier la
    vous.
 
 Une triche ou un outil de test (unités gratuites, construction instantanée...) reçoit l'étiquette `"cheat"` : le Launcher
-le montre dans son propre groupe, « Triches et outils de test (facultatif) », et ne le coche ni ne le télécharge jamais
+le montre dans son propre groupe, « Outils de test hors ligne (facultatif) », et ne le coche ni ne le télécharge jamais
 sauf si le joueur le fait. Une nouvelle version est un nouveau fichier avec un nouveau numéro de version : un fichier
 publié ne change jamais.
 

@@ -37,7 +37,7 @@ click (new players get them offered on the launcher's first start):
    screenshot and what it changes (drag the `.rdepot` into the post), and it's added to the list for you.
 
 A cheat or a test tool (free units, instant building...) gets the tag `"cheat"`: the launcher shows it in its own
-group, "Cheats and test tools (optional)", and never ticks or downloads it unless the player does. A new version is a
+group, "Offline test tools (optional)", and never ticks or downloads it unless the player does. A new version is a
 new file with a new version number: a published file never changes.
 
 The entry's exact format:

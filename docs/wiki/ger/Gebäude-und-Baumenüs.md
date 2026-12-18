@@ -11,6 +11,10 @@ Reihe der Einheiten, die ihr Baumenü anbietet, in der Reihenfolge des Spiels. N
 
 - **+** fügt einem Gebäude eine Einheit hinzu: eine der eigenen der Nation, die Kopie einer Einheit einer anderen Nation
   oder eine [[Epocheneinheit|Einheiten-aus-anderen-Epochen]]. Eine Kopie kommt in deinen Mod, so benannt wie im Spiel.
+- Ein Gebäude kann nicht ins Baumenü einer anderen Nation (seit Studio 1.0.2.5): Sein Aussehen, sein Kartenbild und
+  seine Kanone werden nur in Partien geladen, in denen ein Spieler die Nation hat, aus der es kommt. Das Studio sagt
+  es und macht keine Kopie; kopiere stattdessen eines der eigenen Gebäude dieser Nation. Auch **Spielen** hält bei
+  einem Mod an, der so eines hat (ein älterer `.rmod`-Mod bekommt stattdessen eine Warnung).
 - **Zieh** eine Einheit entlang ihrer Reihe, um ihren Platz im Menü zu ändern, oder auf ein anderes Gebäude, um sie dort
   bauen zu lassen.
 - **×** nimmt eine Einheit aus dem Baumenü. Sie ist ausgeblendet, nicht gelöscht: die Einheit ist weiterhin in den

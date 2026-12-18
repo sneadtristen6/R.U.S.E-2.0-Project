@@ -217,7 +217,7 @@ R.U.S.E. 2.0 staví sneadtristen6 a Claude, s pomocí a prací lidí níže.
   RUSE Depot, režim Dobývání, import 3D modelů, Map Paint, nové mapy, editor map, jednotky, RUSE Guard, kontrolu
   vlastněných kopií, Bug Watch a obě aplikace v jedenácti jazycích.
 - **DomesticNukes:** RUSE Guard byl jeho nápad a jméno je jeho; velká část nejtvrdšího testování; základy editoru map; a
-  36 komunitních modů na našem seznamu podporovaných modů je jeho.
+  35 ze 75 modů na našem seznamu podporovaných modů je jeho.
 - **Autoři modelů jednotek z jiných období** pod CC0 nebo CC BY, každý uveden ve Studiu, v poděkováních modů a ve
   [vydání dobových jednotek](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/era-units).
 - **(Anonyme) Oozaru:** testování a hledání chyb v raných aplikacích na své vlastní kampani.

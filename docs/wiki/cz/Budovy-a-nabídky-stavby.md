@@ -11,6 +11,10 @@ jednotek, které nabízí její nabídka stavby, v pořadí hry. Vedle názvu ka
 
 - **+** přidá jednotku do budovy: vlastní jednotku národa, kopii jednotky jiného národa, nebo
   [[jednotku éry|Jednotky-z-jiných-období]]. Kopie jde do vašeho modu, pojmenovaná tak, jak ji pojmenovává hra.
+- Budova nemůže jít do nabídky stavby jiného národa (od Studia 1.0.2.5): její vzhled, obrázek karty a dělo se
+  načtou jen v zápasech, kde některý hráč má národ, ze kterého pochází. Studio to řekne a kopii neudělá; zkopírujte
+  raději jednu z budov toho národa. **Hrát** se také zastaví na modu, který takovou budovu má (starší mod `.rmod`
+  dostane místo toho varování).
 - **Přetáhněte** jednotku po její řadě, abyste změnili její místo v nabídce, nebo na jinou budovu, aby se stavěla tam.
 - **×** vyjme jednotku z nabídky stavby. Je skrytá, ne smazaná: jednotka je dál v souborech hry.
 - **Výzkum…**, pak **Dát pod tuto** na jednotce, po které má přijít: zkoumá se z ní (v kterékoli z budov národa).

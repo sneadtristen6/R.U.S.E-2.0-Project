@@ -38,7 +38,7 @@ jedním kliknutím (noví hráči je dostanou nabídnuté při prvním spuštěn
    se snímkem obrazovky a tím, co mění (přetáhněte `.rdepot` do příspěvku), a do seznamu ho přidáme za vás.
 
 Cheat nebo testovací nástroj (jednotky zdarma, okamžitá stavba...) dostane štítek `"cheat"`: launcher ho ukáže ve
-vlastní skupině „Cheaty a testovací nástroje (volitelné)“ a nikdy ho nezaškrtne ani nestáhne, pokud to neudělá hráč.
+vlastní skupině „Offline testovací nástroje (volitelné)“ a nikdy ho nezaškrtne ani nestáhne, pokud to neudělá hráč.
 Nová verze je nový soubor s novým číslem verze: zveřejněný soubor se nikdy nemění.
 
 Přesný formát záznamu:

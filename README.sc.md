@@ -202,7 +202,7 @@ R.U.S.E. 2.0 由 sneadtristen6 和 Claude 打造,并得到下面这些人的帮�
   Anthropic 的 AI **Claude** 帮他把想法变成计划,并编写代码。自 2026 年 9 月起,他们一起打造了 RUSE Depot、征服模式、
   3D 模型导入、Map Paint、新地图、地图编辑器、部队、RUSE Guard、拥有副本检查、Bug Watch,以及支持十一种语言的两个应用。
 - **DomesticNukes:** RUSE Guard 是他的主意,名字也是他起的;很大一部分最严苛的测试;地图编辑器的基础;我们支持模组列表上的
-  36 个社区模组都是他的。
+  75 个模组中有 35 个是他的。
 - **其他时代部队模型的作者们**,采用 CC0 或 CC BY,每位都在 Studio、模组致谢和
   [时代部队发布页](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/era-units)中署名。
 - **(Anonyme) Oozaru:** 用自己的战役测试早期应用并查找错误。

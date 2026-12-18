@@ -41,7 +41,7 @@ installieren sie mit einem Klick (neuen Spielern werden sie beim ersten Start de
    aufgenommen.
 
 Ein Cheat oder ein Testwerkzeug (kostenlose Einheiten, sofortiges Bauen...) bekommt den Tag `"cheat"`: der Launcher
-zeigt ihn in einer eigenen Gruppe, „Cheats und Testwerkzeuge (optional)“, und hakt ihn nie an oder lädt ihn herunter,
+zeigt ihn in einer eigenen Gruppe, „Offline-Testwerkzeuge (optional)“, und hakt ihn nie an oder lädt ihn herunter,
 außer der Spieler tut es. Eine neue Version ist eine neue Datei mit einer neuen Versionsnummer: eine veröffentlichte
 Datei ändert sich nie.
 

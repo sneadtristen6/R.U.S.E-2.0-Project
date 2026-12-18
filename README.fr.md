@@ -225,7 +225,7 @@ R.U.S.E. 2.0 est construit par sneadtristen6 et Claude, avec l'aide et le travai
   mode Conquête, l'import de modèles 3D, Map Paint, les nouvelles cartes, l'éditeur de cartes, les unités, RUSE Guard,
   la vérification des copies possédées, Bug Watch et les deux applications en onze langues.
 - **DomesticNukes :** RUSE Guard était son idée, et le nom est le sien ; une bonne part des tests les plus durs ; les
-  bases du créateur de cartes ; et les 36 mods de la communauté de notre liste de mods pris en charge sont les siens.
+  bases du créateur de cartes ; et 35 des 75 mods de notre liste de mods pris en charge sont les siens.
 - **Les créateurs des modèles des unités d'autres époques**, sous CC0 ou CC BY, chacun nommé dans le Studio, dans les
   crédits des mods et sur la [version des unités d'époque](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/era-units).
 - **(Anonyme) Oozaru :** tests et débogage des premières applications sur sa propre campagne.

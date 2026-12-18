@@ -38,7 +38,7 @@ gracze dostają je w propozycji przy pierwszym uruchomieniu launchera):
    zrzutem ekranu i opisem tego, co zmienia (przeciągnij `.rdepot` do posta), a zostanie dodany do listy za ciebie.
 
 Kod lub narzędzie testowe (darmowe jednostki, natychmiastowe budowanie...) dostaje tag `"cheat"`: launcher pokazuje go we
-własnej grupie, „Kody i narzędzia testowe (opcjonalne)”, i nigdy go nie zaznacza ani nie pobiera, chyba że zrobi to
+własnej grupie, „Narzędzia testowe offline (opcjonalne)”, i nigdy go nie zaznacza ani nie pobiera, chyba że zrobi to
 gracz. Nowa wersja to nowy plik z nowym numerem wersji: opublikowany plik nigdy się nie zmienia.
 
 Dokładny format wpisu:
