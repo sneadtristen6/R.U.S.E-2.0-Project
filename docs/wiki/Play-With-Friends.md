@@ -17,7 +17,7 @@ because the copies hold the same game program and the same files that decide how
 a match, and you'll know it won't drift apart.
 
 1. Pick your mod set at the top of the Launcher and click **Multiplayer check**, beside **Play**.
-2. "This set has no code yet"? Click **Make this set's code**. The Launcher builds the set's modded game without starting it, and shows the code under **Your code**. Click **Copy** and send it to the people you play with.
+2. "This set has no code yet"? Click **Make this set's code**. The Launcher builds the set's modded game without starting it, and shows the code under **Your code**. The first time can take a while: a turning ring, the time passed and the current step show that it is still working. You can close the box: the build goes on, and the code is there when you open it again. Click **Copy** and send it to the people you play with.
 3. Under **Your friend's code**, paste a friend's code in **Paste a friend's join code** and click **Compare**. **The
    answer** says "Same game: you can play together.", or "Not the same game." with what differs.
 

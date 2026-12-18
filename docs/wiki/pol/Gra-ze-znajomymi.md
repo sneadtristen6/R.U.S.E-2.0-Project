@@ -17,7 +17,7 @@ samą grę, bo kopie mają ten sam program gry i te same pliki, które decydują
 a będziecie wiedzieć, że się nie rozjedzie.
 
 1. Wybierz swój zestaw modów na górze Launchera i kliknij **Sprawdzenie trybu wieloosobowego**, obok **Graj**.
-2. „Ten zestaw nie ma jeszcze kodu”? Kliknij **Utwórz kod tego zestawu**. Launcher buduje zmodowaną grę zestawu bez uruchamiania jej i pokazuje kod w **Twój kod**. Kliknij **Kopiuj** i wyślij go tym, z którymi grasz.
+2. „Ten zestaw nie ma jeszcze kodu”? Kliknij **Utwórz kod tego zestawu**. Launcher buduje zmodowaną grę zestawu bez uruchamiania jej i pokazuje kod w **Twój kod**. Za pierwszym razem może to chwilę potrwać: obracający się pierścień, czas, który upłynął, i bieżący krok pokazują, że praca trwa. Możesz zamknąć okno: budowanie trwa dalej, a kod będzie widoczny, gdy otworzysz je ponownie. Kliknij **Kopiuj** i wyślij go tym, z którymi grasz.
 3. W **Kod znajomego** wklej kod znajomego w **Wklej kod znajomego** i kliknij **Porównaj**. **Odpowiedź** mówi „Ta
    sama gra: możecie grać razem.” albo „To nie ta sama gra.” z tym, co się różni.
 

@@ -18,7 +18,7 @@ código significa el mismo juego, porque las copias tienen el mismo programa del
 cómo se juega. Comparad los códigos antes de una partida, y sabréis que no se desincronizará.
 
 1. Elige tu conjunto de mods arriba en el Launcher y haz clic en **Comprobación multijugador**, junto a **Jugar**.
-2. ¿«Este conjunto aún no tiene código»? Haz clic en **Crear el código de este conjunto**. El Launcher construye el juego con mods del conjunto sin iniciarlo, y muestra el código en **Tu código**. Haz clic en **Copiar** y envíalo a quienes juegan contigo.
+2. ¿«Este conjunto aún no tiene código»? Haz clic en **Crear el código de este conjunto**. El Launcher construye el juego con mods del conjunto sin iniciarlo, y muestra el código en **Tu código**. La primera vez puede tardar un rato: un anillo que gira, el tiempo transcurrido y el paso actual muestran que sigue trabajando. Puedes cerrar la ventana: la construcción continúa, y el código estará ahí cuando la abras de nuevo. Haz clic en **Copiar** y envíalo a quienes juegan contigo.
 3. En **El código de tu amigo**, pega el código de un amigo en **Pega el código de un amigo** y haz clic en
    **Comparar**. **La respuesta** dice «Mismo juego: podéis jugar juntos.», o «No es el mismo juego.» con lo que
    difiere.

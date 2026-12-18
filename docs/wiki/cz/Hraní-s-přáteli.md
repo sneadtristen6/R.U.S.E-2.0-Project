@@ -17,7 +17,7 @@ protože kopie mají stejný program hry a stejné soubory, které rozhodují o 
 budete vědět, že se nerozejde.
 
 1. Vyber nahoře v Launcheru svou sadu modů a klikni na **Kontrola pro hru více hráčů**, vedle **Hrát**.
-2. „Tato sada ještě nemá kód“? Klikni na **Vytvořit kód této sady**. Launcher sestaví upravenou hru sady bez spuštění a ukáže kód v části **Váš kód**. Klikni na **Kopírovat** a pošli ho těm, se kterými hraješ.
+2. „Tato sada ještě nemá kód“? Klikni na **Vytvořit kód této sady**. Launcher sestaví upravenou hru sady bez spuštění a ukáže kód v části **Váš kód**. Napoprvé to může chvíli trvat: otáčející se kroužek, uplynulý čas a právě prováděný krok ukazují, že se stále pracuje. Okno můžeš zavřít: sestavování pokračuje a kód tam bude, až ho znovu otevřeš. Klikni na **Kopírovat** a pošli ho těm, se kterými hraješ.
 3. V části **Kód vašeho přítele** vlož kód přítele do **Vložte kód přítele** a klikni na **Porovnat**. **Odpověď**
    řekne „Stejná hra: můžete hrát spolu.“, nebo „Není to stejná hra.“ s tím, co se liší.
 

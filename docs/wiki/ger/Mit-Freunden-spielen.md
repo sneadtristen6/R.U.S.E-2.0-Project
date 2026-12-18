@@ -17,7 +17,7 @@ Derselbe Code heißt dasselbe Spiel, weil die Kopien dasselbe Spielprogramm und 
 wie das Spiel spielt. Vergleicht eure Codes vor einer Partie, dann wisst ihr, dass sie nicht auseinanderläuft.
 
 1. Wähle oben im Launcher dein Mod-Set und klicke neben **Spielen** auf **Mehrspieler-Prüfung**.
-2. „Dieses Set hat noch keinen Code“? Klicke auf **Code dieses Sets erstellen**. Der Launcher baut das gemoddete Spiel des Sets, ohne es zu starten, und zeigt den Code unter **Ihr Code**. Klicke auf **Kopieren** und schick ihn an die, mit denen du spielst.
+2. „Dieses Set hat noch keinen Code“? Klicke auf **Code dieses Sets erstellen**. Der Launcher baut das gemoddete Spiel des Sets, ohne es zu starten, und zeigt den Code unter **Ihr Code**. Beim ersten Mal kann das eine Weile dauern: Ein drehender Ring, die vergangene Zeit und der aktuelle Schritt zeigen, dass noch gearbeitet wird. Du kannst das Fenster schließen: Der Bau läuft weiter, und der Code ist da, wenn du es wieder öffnest. Klicke auf **Kopieren** und schick ihn an die, mit denen du spielst.
 3. Unter **Der Code Ihres Freundes** fügst du den Code eines Freundes bei **Beitrittscode eines Freundes einfügen** ein
    und klickst auf **Vergleichen**. **Die Antwort** sagt „Gleiches Spiel: Sie können zusammen spielen.“ oder „Nicht das
    gleiche Spiel.“ mit dem, was abweicht.

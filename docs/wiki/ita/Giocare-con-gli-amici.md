@@ -17,7 +17,7 @@ vuol dire lo stesso gioco, perché le copie hanno lo stesso programma del gioco 
 gioca. Confrontate i codici prima di una partita, e saprete che non andrà fuori sincrono.
 
 1. Scegli il tuo set di mod in alto nel Launcher e clicca **Controllo multigiocatore**, accanto a **Gioca**.
-2. «Questo set non ha ancora un codice»? Clicca **Crea il codice di questo set**. Il Launcher costruisce il gioco moddato del set senza avviarlo, e mostra il codice sotto **Il tuo codice**. Clicca **Copia** e mandalo a chi gioca con te.
+2. «Questo set non ha ancora un codice»? Clicca **Crea il codice di questo set**. Il Launcher costruisce il gioco moddato del set senza avviarlo, e mostra il codice sotto **Il tuo codice**. La prima volta può volerci un po': un anello che gira, il tempo trascorso e il passaggio in corso mostrano che il lavoro continua. Puoi chiudere la finestra: la costruzione va avanti, e quando la riapri il codice è lì. Clicca **Copia** e mandalo a chi gioca con te.
 3. Sotto **Il codice del tuo amico**, incolla il codice di un amico in **Incolla il codice di un amico** e clicca
    **Confronta**. **La risposta** dice «Stesso gioco: potete giocare insieme.», oppure «Non è lo stesso gioco.» con ciò
    che è diverso.
