@@ -14,15 +14,15 @@
       <h3>开始游戏</h3>
       <b>RUSE Launcher</b><br>
       选择一个模组组合，勾选想要的模组，按<b>开始游戏</b>。你在 Steam 上的游戏保持原样。<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe"><img src=".github/page/download-launcher.svg" height="32" alt="下载 RUSE Launcher"></a><br>
-      <sub>Launcher 1.0.2.4 · Windows · 需要 Steam 上的 R.U.S.E.</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe"><img src=".github/page/download-launcher.svg" height="32" alt="下载 RUSE Launcher"></a><br>
+      <sub>Launcher 1.0.2.5 · Windows · 需要 Steam 上的 R.U.S.E.</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>制作模组</h3>
       <b>RUSE Studio</b><br>
       修改任何单位，制作新单位，从白纸开始建地图，然后按<b>在游戏中测试</b>。<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe"><img src=".github/page/download-studio.svg" height="32" alt="下载 RUSE Studio"></a><br>
-      <sub>Studio 1.0.2.5 · 从<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/你的第一个模组">你的第一个模组</a>开始</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe"><img src=".github/page/download-studio.svg" height="32" alt="下载 RUSE Studio"></a><br>
+      <sub>Studio 1.0.2.6 · 从<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/你的第一个模组">你的第一个模组</a>开始</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>获取模组</h3>
@@ -51,7 +51,7 @@
   </tr>
 </table>
 
-这次更新的新内容：**[Launcher 1.0.2.4 和 Studio 1.0.2.5](docs/community/release-1.0.2.5.md)**。
+这次更新的新内容：**[Launcher 1.0.2.5 和 Studio 1.0.2.6](docs/community/release-1.0.2.6.md)**。
 
 ## 之前和之后
 
@@ -157,13 +157,13 @@
 <details>
 <summary><b>安装与游玩（5 分钟）</b></summary>
 
-1. 获取 [RUSE Launcher 1.0.2.4 安装程序](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe)。
+1. 获取 [RUSE Launcher 1.0.2.5 安装程序](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe)。
 2. 运行它。如果 Windows 显示“Windows 已保护你的电脑”：点**更多信息**，再点**仍要运行**。
 3. 打开 **RUSE Launcher**：它会通过 Steam 自动找到 R.U.S.E.。
 4. 选择玩法：**原版**是未改动的游戏，**R.U.S.E. 2.0** 是带 Conquest 模式的游戏，或你自己的模组组合（在**所有模组**中勾选想要的模组，然后点**添加到模组组合**）。
 5. 按**开始游戏**。
 
-每一步，以及出问题时怎么办：**[安装与游玩](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/安装与游玩)**。想制作模组，请获取 [RUSE Studio 1.0.2.5 安装程序](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe)，并从[你的第一个模组](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/你的第一个模组)开始。
+每一步，以及出问题时怎么办：**[安装与游玩](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/安装与游玩)**。想制作模组，请获取 [RUSE Studio 1.0.2.6 安装程序](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe)，并从[你的第一个模组](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/你的第一个模组)开始。
 
 </details>
 
@@ -175,7 +175,7 @@
 - **RUSE Launcher，给玩家。** 选择玩法或模组组合，按**开始游戏**。就这么简单。
 - **RUSE Studio，给模组作者。** 修改任何单位，用自己的 3D 模型做新单位，从白纸开始建地图或改造游戏自带的地图，然后按**在游戏中测试**。
 
-两个应用都是 **1.0 版**（Launcher 1.0.2.4、Studio 1.0.2.5）。这还不是我们完整的大版本：1.0 的很多内容是幕后的工作，也是我们今后继续建设的基础。
+两个应用都是 **1.0 版**（Launcher 1.0.2.5、Studio 1.0.2.6）。这还不是我们完整的大版本：1.0 的很多内容是幕后的工作，也是我们今后继续建设的基础。
 
 **RUSE Depot，重新打造的模组管理器。** Studio 和 Launcher 都用 Depot 构建模组副本。在我们的样本模组组合上，构建游戏数据所用的时间比以前少了大约三分之一。第一次按开始游戏可能要更久，因为 Launcher 要准备游戏的单独副本。模组使用 `.rdepot`，Launcher 仍能导入较早的 `.rmod` 文件，并保留原文件。如果某个模组含有 Depot 做不到的改动，**开始游戏**会指出是哪个模组、哪处改动，并提供**不使用此模组进行游戏**。
 
@@ -289,10 +289,10 @@ R.U.S.E. 2.0 是我的第一个模组项目，用业余时间制作。它是免�
 <details>
 <summary><b>状态和文档</b></summary>
 
-[![Launcher 版本](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe)
-[![Studio 版本](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe)
+[![Launcher 版本](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe)
+[![Studio 版本](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe)
 
-**Launcher** 给玩家（最新：1.0.2.4） &middot; **Studio** 给模组作者（最新：1.0.2.5） &middot; Windows &middot; 需要 Steam 上的 R.U.S.E.
+**Launcher** 给玩家（最新：1.0.2.5） &middot; **Studio** 给模组作者（最新：1.0.2.6） &middot; Windows &middot; 需要 Steam 上的 R.U.S.E.
 
 **[手册（wiki）](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot; **[讨论区](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot; **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[参与贡献](CONTRIBUTING.md)** &middot; **[行为准则](CODE_OF_CONDUCT.md)** &middot; [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md)：模组能做的一切，逐个文件说明。
 

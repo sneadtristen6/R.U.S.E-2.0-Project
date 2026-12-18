@@ -14,15 +14,15 @@
       <h3>Jugar</h3>
       <b>RUSE Launcher</b><br>
       Elige un conjunto de mods, marca los mods que quieras, pulsa <b>Jugar</b>. Tu juego de Steam se queda como está.<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe"><img src=".github/page/download-launcher.svg" height="32" alt="Descargar RUSE Launcher"></a><br>
-      <sub>Launcher 1.0.2.4 · Windows · necesita R.U.S.E. en Steam</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe"><img src=".github/page/download-launcher.svg" height="32" alt="Descargar RUSE Launcher"></a><br>
+      <sub>Launcher 1.0.2.5 · Windows · necesita R.U.S.E. en Steam</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>Crear mods</h3>
       <b>RUSE Studio</b><br>
       Cambia cualquier unidad, crea otras nuevas, construye mapas desde una hoja en blanco y pulsa <b>Probar en el juego</b>.<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe"><img src=".github/page/download-studio.svg" height="32" alt="Descargar RUSE Studio"></a><br>
-      <sub>Studio 1.0.2.5 · empieza por <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Tu-primer-mod">Tu primer mod</a></sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe"><img src=".github/page/download-studio.svg" height="32" alt="Descargar RUSE Studio"></a><br>
+      <sub>Studio 1.0.2.6 · empieza por <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Tu-primer-mod">Tu primer mod</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>Conseguir mods</h3>
@@ -51,7 +51,7 @@
   </tr>
 </table>
 
-Novedades de esta actualización: **[Launcher 1.0.2.4 y Studio 1.0.2.5](docs/community/release-1.0.2.5.md)**.
+Novedades de esta actualización: **[Launcher 1.0.2.5 y Studio 1.0.2.6](docs/community/release-1.0.2.6.md)**.
 
 ## Antes y después
 
@@ -157,13 +157,13 @@ Novedades de esta actualización: **[Launcher 1.0.2.4 y Studio 1.0.2.5](docs/com
 <details>
 <summary><b>Instalar y jugar (5 minutos)</b></summary>
 
-1. Consigue el [instalador de RUSE Launcher 1.0.2.4](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe).
+1. Consigue el [instalador de RUSE Launcher 1.0.2.5](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe).
 2. Ejecútalo. Si Windows dice "Windows protegió su PC": **Más información** y luego **Ejecutar de todas formas**.
 3. Abre **RUSE Launcher**: encuentra R.U.S.E. solo, a través de Steam.
 4. Elige cómo jugar: **Original** para el juego intacto, **R.U.S.E. 2.0** para el juego con el modo Conquest, o un conjunto de mods tuyo (marca los mods que quieras en **Todos los mods** y luego **Añadir a un conjunto de mods**).
 5. Pulsa **Jugar**.
 
-Cada paso, y qué hacer si algo sale mal: **[Instalar y jugar](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Instalar-y-jugar)**. Para crear mods, consigue el [instalador de RUSE Studio 1.0.2.5](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe) y empieza por [Tu primer mod](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Tu-primer-mod).
+Cada paso, y qué hacer si algo sale mal: **[Instalar y jugar](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Instalar-y-jugar)**. Para crear mods, consigue el [instalador de RUSE Studio 1.0.2.6](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe) y empieza por [Tu primer mod](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Tu-primer-mod).
 
 </details>
 
@@ -175,7 +175,7 @@ Cada paso, y qué hacer si algo sale mal: **[Instalar y jugar](https://github.co
 - **RUSE Launcher, para jugadores.** Elige cómo jugar o un conjunto de mods y pulsa **Jugar**. Eso es todo.
 - **RUSE Studio, para modders.** Cambia cualquier unidad, crea otras nuevas con sus propios modelos 3D, construye mapas desde una hoja en blanco o remodela los del juego, y pulsa **Probar en el juego**.
 
-Las dos aplicaciones están en la **versión 1.0** (Launcher 1.0.2.4, Studio 1.0.2.5). Todavía no es nuestra gran versión completa: buena parte de la 1.0 es trabajo entre bastidores, y es la base sobre la que construimos a partir de ahora.
+Las dos aplicaciones están en la **versión 1.0** (Launcher 1.0.2.5, Studio 1.0.2.6). Todavía no es nuestra gran versión completa: buena parte de la 1.0 es trabajo entre bastidores, y es la base sobre la que construimos a partir de ahora.
 
 **RUSE Depot, el gestor de mods rehecho.** El Studio y el Launcher usan Depot para construir sus copias con mods. En nuestros conjuntos de mods de muestra, construir los datos del juego lleva alrededor de un tercio menos de tiempo que antes. El primer Jugar puede tardar más mientras el Launcher prepara la copia aparte del juego. Los mods usan `.rdepot`, y el Launcher sigue importando archivos `.rmod` más antiguos y conserva los originales. Si un mod contiene un cambio que Depot no puede hacer, **Jugar** nombra el mod y el cambio y ofrece **Jugar sin este mod**.
 
@@ -289,10 +289,10 @@ Todo lo que hacemos aquí es para ayudar a la comunidad y llevar este juego a un
 <details>
 <summary><b>Estado y documentación</b></summary>
 
-[![Versión del Launcher](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe)
-[![Versión del Studio](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe)
+[![Versión del Launcher](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe)
+[![Versión del Studio](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe)
 
-**Launcher** para jugadores (última: 1.0.2.4) &middot; **Studio** para modders (última: 1.0.2.5) &middot; Windows &middot; necesita R.U.S.E. en Steam
+**Launcher** para jugadores (última: 1.0.2.5) &middot; **Studio** para modders (última: 1.0.2.6) &middot; Windows &middot; necesita R.U.S.E. en Steam
 
 **[Manual (wiki)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot; **[Debates](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot; **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[Colaborar](CONTRIBUTING.md)** &middot; **[Código de conducta](CODE_OF_CONDUCT.md)** &middot; [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md): todo lo que puede hacer un mod, archivo por archivo.
 
