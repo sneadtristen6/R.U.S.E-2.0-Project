@@ -1,6 +1,8 @@
 <div align="center">
 
-# R.U.S.E. 2.0
+# R.U.S.E. 2.0: mody i menedżer modów
+
+**Mody do R.U.S.E. i darmowy menedżer modów do R.U.S.E. (2010): RUSE Launcher.** Części jego silnika, RUSE Depot, są napisane w Lean, z udowodnionymi konkretnymi regułami, a wybrane siatki map i wysokości terenu porównano bajt po bajcie z plikami gry.
 
 **Zbuduj pole bitwy, a potem na nim walcz: dwie darmowe aplikacje do grania z modami i tworzenia modów do R.U.S.E. (2010).**
 
