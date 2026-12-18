@@ -9,9 +9,9 @@ screen, with every area in its own section across the top.
 
 ![R.U.S.E. 2.0](https://raw.githubusercontent.com/sneadtristen6/R.U.S.E-2.0-Project/main/docs/images/ruse-2-0-brand.png)
 
-![RUSE Launcher 1.0.2.4: one screen, a mod set beside Play](https://raw.githubusercontent.com/sneadtristen6/R.U.S.E-2.0-Project/main/docs/images/launcher-one-screen.jpg)
+![RUSE Launcher 1.0.2.4: one screen, a mod set beside Play](https://raw.githubusercontent.com/sneadtristen6/R.U.S.E-2.0-Project/main/docs/images/launcher-1.0.2.4-one-screen.png)
 
-![RUSE Launcher 1.0.2.4: mods ticked in the list, ready to add to a mod set](https://raw.githubusercontent.com/sneadtristen6/R.U.S.E-2.0-Project/main/docs/images/launcher-add-to-set.jpg)
+![RUSE Launcher 1.0.2.4: mods ticked in the list, ready to add to a mod set](https://raw.githubusercontent.com/sneadtristen6/R.U.S.E-2.0-Project/main/docs/images/launcher-1.0.2.4-add-these-to-a-mod-set.png)
 
 ![RUSE Studio 1.0.2.5: the home screen](https://raw.githubusercontent.com/sneadtristen6/R.U.S.E-2.0-Project/main/docs/images/studio-home.jpg)
 
