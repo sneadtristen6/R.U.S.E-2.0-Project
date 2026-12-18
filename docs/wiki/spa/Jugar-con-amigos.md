@@ -13,20 +13,25 @@ Cada jugador necesita **los mismos mods en el mismo orden**, o vuestros juegos n
 
 ## Comprobar que tenéis el mismo juego: los códigos de partida
 
-Un **código de partida** es un código corto hecho a partir de tu juego con mods: el mismo código significa el mismo
-juego (la misma versión del juego, los mismos mods y las mismas versiones de los mods). Comparad los códigos antes de una
-partida, y sabréis que no se desincronizará.
+Un **código de partida** es un código corto hecho a partir de tu copia con mods tal como se construye: el mismo
+código significa el mismo juego, porque las copias tienen el mismo programa del juego y los mismos archivos que deciden
+cómo se juega. Comparad los códigos antes de una partida, y sabréis que no se desincronizará.
 
 1. Pulsa una vez **Jugar** con el conjunto de mods: el código llega con la copia con mods.
-2. Haz clic en **Código de partida** abajo en el Launcher. La ventana **RUSE Guard: tu código de partida** muestra el
-   tuyo: **Copiar** y envíalo a quienes juegan contigo.
-3. Pega el código de un amigo en **Pega el código de un amigo** y haz clic en **Comparar**: «Mismo juego: podéis jugar
-   juntos.», o «No es el mismo juego.» con lo que difiere.
+2. Haz clic en **Comprobación multijugador** arriba en el Launcher, junto a **Jugar**. En **Tu código**, haz clic en
+   **Copiar** y envía tu código a quienes juegan contigo.
+3. En **El código de tu amigo**, pega el código de un amigo en **Pega el código de un amigo** y haz clic en
+   **Comparar**. **La respuesta** dice «Mismo juego: podéis jugar juntos.», o «No es el mismo juego.» con lo que
+   difiere.
 
 Bueno saber:
 
-- El código cambia cuando cambian tus mods: envíalo de nuevo después de un cambio.
-- «Sin código: estos mods no cambian cómo se juega, cualquiera puede jugar contigo.»
+- El código cambia cuando cambia lo que decide cómo se juega: después de un cambio de mods, pulsa **Jugar** y envíalo
+  de nuevo.
+- Los mismos mods en otro orden dan el mismo código cuando hacen los mismos archivos. Los archivos que solo cambian el
+  aspecto o el sonido del juego, y el idioma del juego, no lo cambian.
+- Un código hecho por una versión anterior de la aplicación empieza por RUSE1: y no se puede comparar. Quien lo tiene
+  actualiza la aplicación, pulsa una vez **Jugar** y envía el código nuevo.
 - Un conjunto con un mod de trampas o una herramienta de prueba juega en multijugador y cooperativo solo con jugadores
   que tienen el mismo código, y deja cualquier otra partida a los pocos segundos.
 - **Aún sin soporte completo:** lo probamos en el juego con un solo jugador que alojaba una partida multijugador contra el ordenador, y fuera del juego con 20 partidas simuladas de hasta cuatro jugadores. Nadie lo ha jugado todavía entre dos personas en una partida real, así que puede tener fallos: úsalo en multijugador bajo tu propia responsabilidad. Pruébalo y cuéntanos qué pasó en Discord o GitHub: qué mensaje de RUSE Guard viste y si la partida siguió.

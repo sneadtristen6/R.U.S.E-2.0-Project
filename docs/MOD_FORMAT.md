@@ -2026,46 +2026,49 @@ source  = "index"      # or a direct URL
 
 ### Fingerprint
 
-A short code that is the same on two PCs exactly when their gameplay content is the same.
+A short code that is the same on two PCs exactly when the files their games load that decide play are the same. Since
+the patch of 2026-12 (Launcher 1.0.2.4, Studio 1.0.2.5) it is made from the copy as it is finally written:
 
 ```
 SHA-256 over, in this order:
-  "RUSEFP1\n"
-  the Steam build id, "\n"
-  for each gameplay file (§10.8) the mod set changes, adds or deletes,
-  sorted by its lowercase game path with "/" separators:
-    the path, "\n", the SHA-256 of its canonical content as 64 hex characters (or the word "deleted"), "\n"
+  "RUSEFP2\n"
+  for each counted unit of the copy, sorted by its lowercase path with "/" separators
+  (a unit is a file of the copy, or a member of one of its packs):
+    the path, "\n", the SHA-256 of its canonical content as 64 hex characters, "\n"
 ```
 
+- **Counted:** the game program always, then every file that decides how the game plays (§10.8). Files that only
+  change how the game looks or sounds (textures, models, animations, sounds, videos, fonts and texts) are left out, so
+  two players with different skins still match; the game's language file is left out too, so two players whose Steam
+  game languages differ still match.
 - **Canonical content:** the game's data files are hashed as their content, uncompressed, so compression can't change
   the fingerprint. Every other file is hashed as written.
-- **Only changed files count.** Everything else is pinned by the Steam build id, so a fingerprint takes seconds, not a
-  pass over 3 GB of game data.
-- **Cosmetic files are left out**, so two players with different skins still match.
-- **It's about content, not names:** two different mod sets that produce identical gameplay files get the same
-  fingerprint, and that's correct, because they play together fine.
+- **No build number and no mod name goes in.** The copy's own files decide: two different mod sets, or the same mods
+  in another order, that produce identical gameplay files get the same fingerprint, and that's correct, because they
+  play together fine.
+- **Every counted file is read at every build.**
 - **Shown to people as 8 characters** of Crockford base32 (digits and letters without I, L, O, U, so nothing is
-  misread), e.g. `K7Q2-M9XD`. Vanilla has one too (no changed files), so "we're both on vanilla" is checked the same way.
+  misread), e.g. `K7Q2-M9XD`.
+- The build still makes the older fingerprint (`RUSEFP1`: the Steam build id and the gameplay files the mod set
+  changes) for its own use; the join code is no longer made from it.
 
 ### Join codes
 
-v1 needs no server. A join code names the game build, the mods and their exact versions, and the fingerprint.
+No server needed. A join code carries the copy's fingerprint and, to say what differs, its mods and their versions.
 
-- `RUSE1:` + Crockford base32 of:
-  - format (1 byte), Steam build id (4 bytes), fingerprint (the first 10 bytes of the SHA-256), mod count (1 byte)
+- `RUSE2:` + Crockford base32 of:
+  - format (1 byte, 2), the fingerprint (its first 10 bytes), mod count (1 byte)
   - per mod: its id (length + text) and version (3 bytes: major, minor, patch)
   - a 4-byte checksum (CRC-32) that catches typos and cut-off pastes
-- Length, with typical 10-letter mod ids: about 60 characters for one mod, 110 for three, 260 for ten. Fine for Steam
-  chat or Discord.
-- **No file hashes needed:** published versions never change, so id + version already pins exact files, and the index
-  has their hashes. After building, the joiner's fingerprint must equal the code's (all 10 bytes), or the launcher
-  stops before the game starts and says so.
-- Mods that aren't on the index can't go in a v1 code (they'd need a download link). The launcher says so and offers
-  the full lockfile as a file to send instead.
-- Changed from the first draft, which put the whole compressed lockfile in the code: the file hashes made codes about twice as
-  long, and the fingerprint check makes them unnecessary.
-- **v2 (optional service):** short codes, and direct transfer of unpublished mods.
-- **Built:** `src/rusemod/lock.py`, tested in `tests/test_lock.py`. Reading a code forgives
+- **Two codes are the same game exactly when their fingerprints are equal.** The mods in a code decide nothing; when
+  the fingerprints differ, they name what differs ("They have X 1.2.0; you don't."), or, when the mods are the same,
+  the launcher says the games' files differ and both copies should be rebuilt from the same mod files with the same
+  app.
+- A copy built with a cheat or a test tool gets a build code for its lock made from the same fingerprint, so two copies
+  with the same join code have the same build code.
+- A code made by release 1.0.0 (`RUSE1:`) is not compared: the launcher says it was made by an older version of the
+  app, and the one who has it updates the app, presses Play once and sends the new code.
+- **Built:** `src/rusemod/lock.py`, tested in `tests/test_lock.py` and `tests/test_w7_code.py`. Reading a code forgives
   spaces, lower case, dashes, and I / L / O typed for 1 / 0.
 
 ### Decided (2026-09-28)
@@ -2073,6 +2076,9 @@ v1 needs no server. A join code names the game build, the mods and their exact v
 1. **A published mod version never changes;** a fix is always a new version, so a version number always means the same
    files (like a store's item number).
 2. **Join codes carry mod names, versions and the fingerprint** instead of the whole lockfile.
+3. **(2026-12-17) The join code is made from the copy as it is finally written.** Only the fingerprint decides; the
+   game build, the mods and their order no longer go in. Looks files and the game's language file are left out, and
+   every counted file is read at every build.
 
 ## 13. Older `.rmod` mods
 
@@ -2161,8 +2167,8 @@ small public git repository is the index, GitHub serves its file, and GitHub Rel
   repeats an id, is skipped and listed in the launcher's log, never the whole list. A `format` above 1 means "made
   for a newer launcher". `tags` is a list of words (a single word is taken as one tag); anything else skips the
   entry.
-- **Cheats and test tools:** an entry tagged `"cheat"` (any case) is shown in its own group, "Cheats and test tools
-  (optional)", after the others. It is never ticked for the player, on the Supported mods tab or on the first run,
+- **Offline test tools:** an entry tagged `"cheat"` (any case) is shown in its own group, "Offline test tools
+  (optional)", after the others. It is never ticked for the player, in **All mods** or on the first run,
   and only the mods the player ticks are downloaded.
 - **Adding a mod:** export it from the Studio (§2). The export says the file's size and SHA-256, and the Studio's
   "Share your mod" (opened after the export, and from the Mod menu) shows them with the `[[mod]]` entry ready to

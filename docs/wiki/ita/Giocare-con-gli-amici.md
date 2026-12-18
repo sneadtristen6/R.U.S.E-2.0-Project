@@ -12,20 +12,25 @@ Ogni giocatore ha bisogno delle **stesse mod nello stesso ordine**, altrimenti l
 
 ## Controllare di avere lo stesso gioco: i codici partita
 
-Un **codice partita** è un codice breve fatto dal tuo gioco moddato: lo stesso codice vuol dire lo stesso gioco (la
-stessa versione del gioco, le stesse mod e le stesse versioni delle mod). Confrontate i codici prima di una partita, e
-saprete che non andrà fuori sincrono.
+Un **codice partita** è un codice breve fatto dalla tua copia moddata così come viene costruita: lo stesso codice
+vuol dire lo stesso gioco, perché le copie hanno lo stesso programma del gioco e gli stessi file che decidono come si
+gioca. Confrontate i codici prima di una partita, e saprete che non andrà fuori sincrono.
 
 1. Premi una volta **Gioca** con il set di mod: il codice arriva con la copia moddata.
-2. Clicca **Codice partita** in fondo al Launcher. La finestra **RUSE Guard: il tuo codice partita** mostra il tuo:
-   **Copia** e mandalo a chi gioca con te.
-3. Incolla il codice di un amico in **Incolla il codice di un amico** e clicca **Confronta**: «Stesso gioco: potete
-   giocare insieme.», oppure «Non è lo stesso gioco.» con ciò che è diverso.
+2. Clicca **Controllo multigiocatore** in alto nel Launcher, accanto a **Gioca**. Sotto **Il tuo codice**, clicca
+   **Copia** e manda il tuo codice a chi gioca con te.
+3. Sotto **Il codice del tuo amico**, incolla il codice di un amico in **Incolla il codice di un amico** e clicca
+   **Confronta**. **La risposta** dice «Stesso gioco: potete giocare insieme.», oppure «Non è lo stesso gioco.» con ciò
+   che è diverso.
 
 Buono a sapersi:
 
-- Il codice cambia quando cambiano le tue mod: mandalo di nuovo dopo una modifica.
-- «Nessun codice: questi mod non cambiano il gioco, chiunque può giocare con te.»
+- Il codice cambia quando cambia ciò che decide come si gioca: dopo un cambio di mod, premi **Gioca** e mandalo di
+  nuovo.
+- Le stesse mod in un altro ordine danno lo stesso codice quando fanno gli stessi file. I file che cambiano solo
+  l'aspetto o il suono del gioco, e la lingua del gioco, non lo cambiano.
+- Un codice fatto da una versione precedente dell'app comincia con RUSE1: e non si può confrontare. Chi ce l'ha
+  aggiorna l'app, preme una volta **Gioca** e manda il nuovo codice.
 - Un set con una mod di trucchi o uno strumento di prova gioca in multigiocatore e cooperativa solo con giocatori che
   hanno lo stesso codice, e lascia ogni altra partita dopo pochi secondi.
 - **Non ancora del tutto supportato:** l'abbiamo provato nel gioco con un solo giocatore che ospitava una partita multigiocatore contro il computer, e fuori dal gioco con 20 partite simulate fino a quattro giocatori. Nessuno l'ha ancora giocato in due in una partita vera, quindi può avere ancora bug: usalo in multigiocatore a tua discrezione. Provalo e dicci cosa è successo su Discord o GitHub: quale messaggio di RUSE Guard hai visto e se la partita è continuata.

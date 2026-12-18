@@ -12,20 +12,25 @@ Jeder Spieler braucht **dieselben Mods in derselben Reihenfolge**, sonst passen 
 
 ## Prüfen, ob ihr dasselbe Spiel habt: Beitrittscodes
 
-Ein **Beitrittscode** ist ein kurzer Code, der aus deinem gemoddeten Spiel gemacht wird: Derselbe Code heißt dasselbe
-Spiel (dieselbe Spielversion, dieselben Mods und Mod-Versionen). Vergleicht eure Codes vor einer Partie, dann wisst ihr,
-dass sie nicht auseinanderläuft.
+Ein **Beitrittscode** ist ein kurzer Code, der aus deiner gemoddeten Kopie gemacht wird, so wie sie gebaut ist:
+Derselbe Code heißt dasselbe Spiel, weil die Kopien dasselbe Spielprogramm und dieselben Dateien haben, die bestimmen,
+wie das Spiel spielt. Vergleicht eure Codes vor einer Partie, dann wisst ihr, dass sie nicht auseinanderläuft.
 
 1. Drücke einmal **Spielen** mit dem Mod-Set: Der Code kommt mit der gemoddeten Kopie.
-2. Klicke unten im Launcher auf **Beitrittscode**. Das Fenster **RUSE Guard: Ihr Beitrittscode** zeigt deinen:
-   **Kopieren** und schick ihn an die, mit denen du spielst.
-3. Füge den Code eines Freundes bei **Beitrittscode eines Freundes einfügen** ein und klicke auf **Vergleichen**:
-   „Gleiches Spiel: Sie können zusammen spielen.“ oder „Nicht das gleiche Spiel.“ mit dem, was abweicht.
+2. Klicke oben im Launcher neben **Spielen** auf **Mehrspieler-Prüfung**. Unter **Ihr Code** klickst du auf
+   **Kopieren** und schickst deinen Code an die, mit denen du spielst.
+3. Unter **Der Code Ihres Freundes** fügst du den Code eines Freundes bei **Beitrittscode eines Freundes einfügen** ein
+   und klickst auf **Vergleichen**. **Die Antwort** sagt „Gleiches Spiel: Sie können zusammen spielen.“ oder „Nicht das
+   gleiche Spiel.“ mit dem, was abweicht.
 
 Gut zu wissen:
 
-- Der Code ändert sich, wenn sich deine Mods ändern: Schick ihn nach einer Änderung neu.
-- „Kein Code: Diese Mods ändern das Spiel nicht, jeder kann mit Ihnen spielen.“
+- Der Code ändert sich, wenn sich ändert, was das Spiel bestimmt: Drück nach einer Änderung der Mods auf **Spielen** und
+  schick ihn neu.
+- Dieselben Mods in anderer Reihenfolge geben denselben Code, wenn sie dieselben Dateien machen. Dateien, die nur
+  Aussehen oder Klang des Spiels ändern, und die Sprache des Spiels ändern ihn nicht.
+- Ein Code, den eine ältere Version der App gemacht hat, beginnt mit RUSE1: und lässt sich nicht vergleichen. Wer ihn
+  hat, aktualisiert die App, drückt einmal **Spielen** und schickt den neuen Code.
 - Ein Set mit einem Cheat-Mod oder einem Testwerkzeug spielt Mehrspieler und Koop nur mit Spielern, die denselben Code
   haben, und verlässt jede andere Partie nach ein paar Sekunden.
 - **Noch nicht voll unterstützt:** Wir haben es im Spiel mit einem Spieler getestet, der allein ein Mehrspieler-Gefecht gegen den Computer gehostet hat, und außerhalb des Spiels mit 20 simulierten Gefechten mit bis zu vier Spielern. Zu zweit in einem echten Gefecht hat es noch niemand gespielt, es kann also noch Fehler haben: Nutze es im Mehrspieler auf eigene Verantwortung. Probier es aus und sag uns auf Discord oder GitHub, was passiert ist: welche RUSE-Guard-Meldung du gesehen hast und ob das Gefecht weiterging.

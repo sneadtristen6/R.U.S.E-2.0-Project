@@ -104,9 +104,9 @@ rules:
    the match. Honest copies are never stopped.
 3. **You choose before scripts run.** Mods that change the game's scripts are marked, and the Launcher names each
    one under **Play** and waits until you press "I trust this mod".
-4. **Same code, same game.** Each modded copy whose mods change how the game plays gets a join code (the Launcher's **Multiplayer check**) that stands for its
-   game version, its mods with their versions, and what they change in how the game plays. You compare codes with the
-   people you play with; we don't receive them today.
+4. **Same code, same game.** Each copy the Launcher builds gets a join code (the Launcher's **Multiplayer
+   check**), made from the copy as it is finally written: the game program and the files that decide how the game
+   plays. You compare codes with the people you play with; we don't receive them today.
 5. **The program check.** During a multiplayer or co-op match started from the Launcher, RUSE Guard looks every 30
    seconds at the names of your running programs against its list of known cheat tools, and reports only a name on that
    list, with when the match started and ended. To know a match is on, the Launcher reads the game's error output while

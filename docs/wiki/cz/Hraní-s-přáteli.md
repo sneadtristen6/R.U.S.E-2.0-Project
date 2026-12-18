@@ -12,19 +12,23 @@ Každý hráč potřebuje **stejné mody ve stejném pořadí**, jinak si hry ne
 
 ## Ověř, že máte stejnou hru: kódy hry
 
-**Kód hry** je krátký kód vytvořený z tvé hry s mody: stejný kód znamená stejnou hru (stejnou verzi hry, stejné mody a
-stejné verze modů). Porovnejte kódy před zápasem a budete vědět, že se nerozejde.
+**Kód hry** je krátký kód vytvořený z tvé upravené kopie tak, jak je sestavena: stejný kód znamená stejnou hru,
+protože kopie mají stejný program hry a stejné soubory, které rozhodují o hratelnosti. Porovnejte kódy před zápasem a
+budete vědět, že se nerozejde.
 
 1. Stiskni jednou **Hrát** se sadou modů: kód přijde s upravenou kopií.
-2. Klikni na **Kód hry** dole v Launcheru. Okno **RUSE Guard: váš kód hry** ukáže ten tvůj: **Kopírovat** a pošli ho
-   těm, se kterými hraješ.
-3. Vlož kód přítele do **Vložte kód přítele** a klikni na **Porovnat**: „Stejná hra: můžete hrát spolu.“, nebo „Není
-   to stejná hra.“ s tím, co se liší.
+2. Klikni na **Kontrola pro hru více hráčů** nahoře v Launcheru, vedle **Hrát**. V části **Váš kód** klikni na
+   **Kopírovat** a pošli svůj kód těm, se kterými hraješ.
+3. V části **Kód vašeho přítele** vlož kód přítele do **Vložte kód přítele** a klikni na **Porovnat**. **Odpověď**
+   řekne „Stejná hra: můžete hrát spolu.“, nebo „Není to stejná hra.“ s tím, co se liší.
 
 Dobré vědět:
 
-- Kód se mění, když se mění tvoje mody: po změně ho pošli znovu.
-- „Kód není: tyto módy nemění hratelnost, hrát s vámi může kdokoli.“
+- Kód se mění, když se mění to, co rozhoduje o hratelnosti: po změně modů stiskni **Hrát** a pošli ho znovu.
+- Stejné mody v jiném pořadí dají stejný kód, když vytvoří stejné soubory. Soubory, které mění jen vzhled nebo zvuk
+  hry, a jazyk hry ho nemění.
+- Kód vytvořený starší verzí aplikace začíná RUSE1: a nedá se porovnat. Kdo ho má, aktualizuje aplikaci, jednou
+  stiskne **Hrát** a pošle nový kód.
 - Sada s cheatovým modem nebo testovacím nástrojem hraje multiplayer a kooperaci jen s hráči, kteří mají stejný kód, a
   každý jiný zápas po pár sekundách opustí.
 - **Zatím není plně podporováno:** vyzkoušeli jsme to ve hře s jedním hráčem, který sám hostoval hru více hráčů proti počítači, a mimo hru na 20 simulovaných hrách až se čtyřmi hráči. Ve dvou ve skutečné hře to zatím nikdo nehrál, takže to může mít chyby: ve hře více hráčů to používáte na vlastní uvážení. Vyzkoušejte to a napište nám na Discord nebo GitHub, co se stalo: jakou zprávu RUSE Guard jste viděli a jestli hra pokračovala.

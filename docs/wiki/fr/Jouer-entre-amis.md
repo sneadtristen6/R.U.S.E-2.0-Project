@@ -13,20 +13,23 @@ Chaque joueur a besoin des **mêmes mods dans le même ordre**, sinon les partie
 
 ## Vérifier que vous avez le même jeu : les codes de partie
 
-Un **code de partie** est un code court fait à partir de votre jeu moddé : le même code veut dire le même jeu (la même
-version du jeu, les mêmes mods et les mêmes versions de mods). Comparez vos codes avant une partie, et vous saurez
-qu'elle ne se désynchronisera pas.
+Un **code de partie** est un code court fait à partir de votre copie moddée telle qu'elle est construite : le même
+code veut dire le même jeu, parce que les copies ont le même programme du jeu et les mêmes fichiers qui décident de la
+façon dont le jeu se joue. Comparez vos codes avant une partie, et vous saurez qu'elle ne se désynchronisera pas.
 
 1. Appuyez une fois sur **Jouer** avec l'ensemble de mods : le code vient avec la copie moddée.
-2. Cliquez sur **Code de partie** en bas du Launcher. La fenêtre **RUSE Guard : votre code de partie** montre le vôtre :
-   **Copier**, puis envoyez-le à ceux avec qui vous jouez.
-3. Collez le code d'un ami dans **Collez le code d'un ami** et cliquez sur **Comparer** : « Même jeu : vous pouvez jouer
-   ensemble. », ou « Pas le même jeu. » avec ce qui diffère.
+2. Cliquez sur **Vérification multijoueur** en haut du Launcher, à côté de **Jouer**. Sous **Votre code**, cliquez sur
+   **Copier** et envoyez votre code à ceux avec qui vous jouez.
+3. Sous **Le code de votre ami**, collez le code d'un ami dans **Collez le code d'un ami** et cliquez sur **Comparer**.
+   **La réponse** dit « Même jeu : vous pouvez jouer ensemble. », ou « Pas le même jeu. » avec ce qui diffère.
 
 Bon à savoir :
 
-- Le code change quand vos mods changent : renvoyez-le après un changement.
-- « Pas de code : ces mods ne changent pas le jeu, n'importe qui peut jouer avec vous. »
+- Le code change quand ce qui décide du jeu change : après un changement de mods, appuyez sur **Jouer** et renvoyez-le.
+- Les mêmes mods dans un autre ordre donnent le même code quand ils font les mêmes fichiers. Les fichiers qui ne
+  changent que l'aspect ou le son du jeu, et la langue du jeu, ne le changent pas.
+- Un code fait par une ancienne version de l'application commence par RUSE1: et ne peut pas être comparé. Celui qui
+  l'a met l'application à jour, appuie une fois sur **Jouer** et envoie le nouveau code.
 - Un ensemble avec un mod de triche ou un outil de test ne joue en multijoueur et en coopération qu'avec des joueurs qui
   ont le même code, et quitte toute autre partie au bout de quelques secondes.
 - **Pas encore entièrement pris en charge :** nous l'avons testé dans le jeu avec un seul joueur hébergeant une partie multijoueur contre l'ordinateur, et hors du jeu avec 20 parties simulées de quatre joueurs au plus. Personne n'y a encore joué à deux dans une vraie partie : il peut donc rester des bogues, et vous l'utilisez en multijoueur à vos risques. Essayez-le et dites-nous ce qui s'est passé sur Discord ou GitHub : quel message de RUSE Guard vous avez vu, et si la partie a continué.
