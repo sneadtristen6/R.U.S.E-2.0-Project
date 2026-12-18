@@ -2,7 +2,7 @@
 
 # R.U.S.E. 2.0: mods and mod manager
 
-**R.U.S.E. mods and a free mod manager for R.U.S.E. (2010): RUSE Launcher.** Its engine, RUSE Depot, has parts written in Lean with specific rules proven, and selected map grids and terrain heights were compared byte for byte with the game's files.
+**RUSE Launcher is a free RUSE mod manager for R.U.S.E. (2010).** Its engine, RUSE Depot, has parts written in Lean with specific rules proven, and selected map grids and terrain heights were compared byte for byte with the game's files.
 
 **Build the battlefield, then fight on it: two free apps to play and make mods for R.U.S.E. (2010).**
 
