@@ -28,7 +28,7 @@ Dobrze wiedzieć:
 - **Wszyscy potrzebują tego samego Launchera.** Kody z Launchera 1.0.2.5 różnią się od starszych, a starszego kodu nie da się porównać: kto go ma, aktualizuje Launcher, klika **Utwórz kod tego zestawu** i wysyła nowy kod.
 - Zestaw z modem z kodami albo narzędziem testowym gra w trybie wieloosobowym i kooperacji tylko z graczami, którzy
   mają ten sam kod, i opuszcza każdy inny mecz po kilku sekundach.
-- **Wciąż nowe:** dwie osoby z tym samym kodem zagrały razem w zmodowaną grę (grudzień 2026). Zestaw z modem z kodami albo narzędziem testowym wypróbował dotąd tylko jeden gracz, hostując sam przeciw komputerowi, oraz 20 symulowanych meczów do czterech graczy. Mogą więc być błędy: używasz tego na własną odpowiedzialność. Daj nam znać na Discordzie lub GitHubie, jak poszło: który komunikat RUSE Guard widać było na ekranie i czy mecz trwał dalej.
+- **Wciąż nowe:** Przetestowaliśmy nowy system modów: możesz grać w nasze mody razem ze znajomymi. Zestaw z modem z kodami albo narzędziem testowym wypróbował dotąd tylko jeden gracz, hostując sam przeciw komputerowi, oraz 20 symulowanych meczów do czterech graczy. Mogą więc być błędy: używasz tego na własną odpowiedzialność. Daj nam znać na Discordzie lub GitHubie, jak poszło: który komunikat RUSE Guard widać było na ekranie i czy mecz trwał dalej.
 - **Sprawdź każdy plik kopii** sprawdza, czy twoja zmodowana kopia jest dokładnie taka, jaka została zbudowana.
 - Kod zawsze należy do samego zestawu. Po Graj z innym zestawem albo po **Testuj w grze** w Studio kliknij **Utwórz kod tego zestawu** jeszcze raz.
 - Co oznaczają znaki kodu: [[Jak czytać kod z okna Sprawdzenie trybu wieloosobowego|Jak-czytać-kod-gry]].

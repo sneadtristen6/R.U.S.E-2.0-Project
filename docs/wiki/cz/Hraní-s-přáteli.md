@@ -28,7 +28,7 @@ Dobré vědět:
 - **Všichni potřebují stejný Launcher.** Kódy z Launcheru 1.0.2.5 se liší od starších a starší kód se nedá porovnat: kdo ho má, aktualizuje Launcher, klikne na **Vytvořit kód této sady** a pošle nový kód.
 - Sada s cheatovým modem nebo testovacím nástrojem hraje multiplayer a kooperaci jen s hráči, kteří mají stejný kód, a
   každý jiný zápas po pár sekundách opustí.
-- **Zatím nové:** dva lidé se stejným kódem spolu hráli upravenou hru (prosinec 2026). Sadu s cheatovým modem nebo testovacím nástrojem zatím zkusil jen jeden hráč, který sám hostoval proti počítači, a k tomu 20 simulovaných her až se čtyřmi hráči. Může to tedy mít chyby: používáš to na vlastní uvážení. Napiš nám na Discord nebo GitHub, jak to šlo: kterou zprávu RUSE Guard se ukázala a jestli zápas pokračoval.
+- **Zatím nové:** Nový systém modů jsme vyzkoušeli: naše mody můžeš hrát společně s přáteli. Sadu s cheatovým modem nebo testovacím nástrojem zatím zkusil jen jeden hráč, který sám hostoval proti počítači, a k tomu 20 simulovaných her až se čtyřmi hráči. Může to tedy mít chyby: používáš to na vlastní uvážení. Napiš nám na Discord nebo GitHub, jak to šlo: kterou zprávu RUSE Guard se ukázala a jestli zápas pokračoval.
 - **Zkontrolovat každý soubor kopie** ověří, že tvoje upravená kopie je přesně taková, jak byla sestavena.
 - Kód vždy patří k sadě samotné. Po Hrát s jinou sadou nebo po **Vyzkoušet ve hře** ve Studiu klikni na **Vytvořit kód této sady** znovu.
 - Co znamenají znaky kódu: [[Jak číst kód z okna Kontrola pro hru více hráčů|Jak-číst-kód-hry]].

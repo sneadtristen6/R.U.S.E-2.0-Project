@@ -28,7 +28,7 @@ Good to know:
 - **Everyone needs the same Launcher.** Codes made by Launcher 1.0.2.5 differ from older ones, and an older code can't be compared: whoever has it updates the Launcher, clicks **Make this set's code** and sends the new code.
 - A set with a cheat or a test tool plays multiplayer and co-op only with players whose join code is the same, and
   leaves any other match a few seconds in.
-- **Still new:** two people with the same code have played a modded game together (December 2026). A set with a cheat or a test tool has only been tried by one player hosting alone against the computer, and in 20 simulated matches of up to four players, so it may still be buggy: use it at your own discretion. Tell us on Discord or GitHub how yours went: which RUSE Guard message you saw, and whether the match went on.
+- **Still new:** We've tested the new modding system: you can play our mods together with friends. A set with a cheat or a test tool has only been tried by one player hosting alone against the computer, and in 20 simulated matches of up to four players, so it may still be buggy: use it at your own discretion. Tell us on Discord or GitHub how yours went: which RUSE Guard message you saw, and whether the match went on.
 - **Check every file of the copy** checks that your modded copy is exactly as it was built.
 - A code is always the set's own. After a Play of another set, or a **Test in game** in the Studio, click **Make this set's code** again.
 - What the letters of a code stand for: [[How to read a Multiplayer check code|Read-a-Join-Code]].

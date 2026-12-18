@@ -29,7 +29,7 @@ Buono a sapersi:
 - **Serve a tutti lo stesso Launcher.** I codici fatti dal Launcher 1.0.2.5 sono diversi da quelli vecchi, e un codice vecchio non si può confrontare: chi ce l'ha aggiorna il Launcher, clicca **Crea il codice di questo set** e manda il nuovo codice.
 - Un set con una mod di trucchi o uno strumento di prova gioca in multigiocatore e cooperativa solo con giocatori che
   hanno lo stesso codice, e lascia ogni altra partita dopo pochi secondi.
-- **Ancora nuovo:** due persone con lo stesso codice hanno giocato insieme a un gioco moddato (dicembre 2026). Un set con una mod di trucchi o uno strumento di prova l'ha provato solo un giocatore, da solo contro il computer come host, e in 20 partite simulate fino a quattro giocatori. Può quindi avere ancora bug: usalo a tua discrezione. Dicci su Discord o GitHub com'è andata: quale messaggio di RUSE Guard hai visto, e se la partita è continuata.
+- **Ancora nuovo:** Abbiamo provato il nuovo sistema di mod: puoi giocare alle nostre mod insieme agli amici. Un set con una mod di trucchi o uno strumento di prova l'ha provato solo un giocatore, da solo contro il computer come host, e in 20 partite simulate fino a quattro giocatori. Può quindi avere ancora bug: usalo a tua discrezione. Dicci su Discord o GitHub com'è andata: quale messaggio di RUSE Guard hai visto, e se la partita è continuata.
 - **Controlla ogni file della copia** controlla che la tua copia moddata sia esattamente come è stata costruita.
 - Un codice è sempre quello del set stesso. Dopo un Gioca con un altro set, o un **Prova in gioco** nello Studio, clicca di nuovo **Crea il codice di questo set**.
 - Che cosa vogliono dire le lettere di un codice: [[Come leggere un codice di Controllo multigiocatore|Leggere-un-codice-partita]].
