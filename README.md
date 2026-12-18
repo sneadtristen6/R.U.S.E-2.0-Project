@@ -2,44 +2,183 @@
 
 # R.U.S.E. 2.0
 
-**[RUSE Studio and RUSE Launcher licence](LICENSE)**
-
-**Build the battlefield, then fight on it.**
+**Build the battlefield, then fight on it: two free apps to play and make mods for R.U.S.E. (2010).**
 
 **English** · [Français](README.fr.md) · [Deutsch](README.ger.md) · [Italiano](README.ita.md) · [Español](README.spa.md) · [Polski](README.pol.md) · [Русский](README.ru.md) · [Čeština](README.cz.md) · [日本語](README.jpn.md) · [简体中文](README.sc.md) · [فارسی](README.fa.md)
 
-<img src="docs/images/ruse-2-0-brand.png" alt="R.U.S.E. 2.0 brand artwork: a detailed strategy map with a river, bridge, roads and unit markers" width="640">
-
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe"><img src=".github/page/download-launcher.svg" height="36" alt="Download RUSE Launcher"></a>
-&nbsp;&nbsp;
-<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe"><img src=".github/page/download-studio.svg" height="36" alt="Download RUSE Studio"></a>
-&nbsp;&nbsp;
-<a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="Support on Patreon"></a>
-
-<sub>Windows. Needs R.U.S.E. on Steam. Mods go into a separate copy, never into your Steam install.</sub>
-
 </div>
 
-> R.U.S.E. is a game developed and published by Eugen Systems. R.U.S.E. 2.0 is a free fan project. It isn't made,
-> approved or supported by Eugen Systems. It isn't connected with Valve either. You need your own copy of R.U.S.E.
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h3>Play</h3>
+      <b>RUSE Launcher</b><br>
+      Pick a mod set, tick the mods you want, press <b>Play</b>. Your Steam game stays as it is.<br><br>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe"><img src=".github/page/download-launcher.svg" height="32" alt="Download RUSE Launcher"></a><br>
+      <sub>Launcher 1.0.2.4 · Windows · needs R.U.S.E. on Steam</sub>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>Make mods</h3>
+      <b>RUSE Studio</b><br>
+      Change any unit, make new ones, build maps from a blank sheet, then press <b>Test in game</b>.<br><br>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe"><img src=".github/page/download-studio.svg" height="32" alt="Download RUSE Studio"></a><br>
+      <sub>Studio 1.0.2.5 · start with <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Your-First-Mod">Your first mod</a></sub>
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>Get mods</h3>
+      <b>The mod list</b><br>
+      75 community mods. Every one is a row in the Launcher's <b>All mods</b>: tick it and it comes in.<br><br>
+      <a href="https://github.com/sneadtristen6/Ruse-Mods"><img src=".github/page/mod-list.svg" height="32" alt="Open the mod list"></a><br>
+      <sub>75 mods · <a href="https://github.com/sneadtristen6/Ruse-Mods#whats-new">what's new on the list</a></sub>
+    </td>
+  </tr>
+</table>
 
-> [!TIP]
-> **How to install and play (5 minutes):**
-> 1. Get the [RUSE Launcher 1.0.2.4 installer](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe).
-> 2. Run it. If Windows says "Windows protected your PC": **More info**, then **Run anyway**.
-> 3. Open **RUSE Launcher**: it finds R.U.S.E. through Steam by itself.
-> 4. Pick a play: **Vanilla** for the untouched game, **R.U.S.E. 2.0** for the game with Conquest Mode, or a mod set
->    of your own (tick the mods you want in **All mods**, then **Add these to a mod set**).
-> 5. Press **Play**.
->
-> Every step, with what to do when something goes wrong: **[Install and play](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Install-and-Play)**.
-> To make mods, get the
-> [RUSE Studio 1.0.2.5 installer](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe) and start with
-> [Your first mod](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Your-First-Mod).
+## What we've built
 
-[Latest patch notes](docs/community/release-1.0.2.5.md)
+<table>
+  <tr>
+    <td width="25%" valign="top" align="center"><h2>1.0</h2>Both apps out on 13 December 2026, then <b>completely redesigned</b> on 18 December: Launcher 1.0.2.4, Studio 1.0.2.5</td>
+    <td width="25%" valign="top" align="center"><h2>75</h2>mods on the community list, each a row in the Launcher</td>
+    <td width="25%" valign="top" align="center"><h2>366</h2>units from the First World War to today: free 3D models, each maker credited</td>
+    <td width="25%" valign="top" align="center"><h2>11</h2>languages: the game's ten, and Persian</td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top" align="center"><h2>Conquest</h2>a new War mode (alpha): hold more of the three zones to drain the enemy's tickets</td>
+    <td width="25%" valign="top" align="center"><h2>RUSE Guard</h2>our anti-cheat: a game built with cheats or test tools plays only with players who have the same build</td>
+    <td width="25%" valign="top" align="center"><h2>101</h2>new maps in the game at once, to find the limit; all of them showed and played. New maps start as blank land or open sea</td>
+    <td width="25%" valign="top" align="center"><h2>⅓ less</h2>time to build the modded game data with RUSE Depot, our rebuilt mod manager: 8.1–8.4 seconds, down from 12.0–13.4, across six sample mod sets</td>
+  </tr>
+</table>
 
-## What R.U.S.E. 2.0 is
+What's new in this patch: **[Launcher 1.0.2.4 and Studio 1.0.2.5](docs/community/release-1.0.2.5.md)**.
+
+## Before and after
+
+<img src="docs/images/redesign-studio-before-after.png" alt="RUSE Studio before and after: Studio 1.0.2.4's Units, a plain list of names, beside Studio 1.0.2.5's Units wall, every unit a card with its picture, nation, line and price, the same mod and the same 204 units in both" width="100%">
+
+<sub><b>The Studio's Units, before and after.</b> The same mod and the same 204 units: Studio 1.0.2.4 on the left, 1.0.2.5 on the right.</sub>
+
+## Inside the apps
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/images/redesign-launcher-before-after.png" alt="RUSE Launcher before and after: Launcher 1.0.2.3 with its mod sets and mod library on separate tabs, beside Launcher 1.0.2.4's one screen, the same mod set in both" width="400"><br>
+      <sub><b>The Launcher, before and after.</b> The same mod set in 1.0.2.3 and 1.0.2.4.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/images/launcher-1.0.2.4-one-screen.png" alt="RUSE Launcher 1.0.2.4: one screen, the mod set Friday night picked at the top beside Play and Multiplayer check, its three mods in order on the left, the same three ticked in All mods on the right" width="400"><br>
+      <sub><b>RUSE Launcher: one screen.</b> Pick a mod set, tick its mods, press Play.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/images/launcher-1.0.2.4-add-these-to-a-mod-set.png" alt="RUSE Launcher 1.0.2.4: Vanilla picked, three mods ticked in All mods and the gold Add these 3 to a mod set button, with Playing with mods, in three steps on the left" width="400"><br>
+      <sub><b>Add these to a mod set.</b> Tick mods on Vanilla, then make a set of them.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/images/studio-1.0.2.5-home.png" alt="RUSE Studio 1.0.2.5: Home, with Continue, Start (New mod, Open a mod folder, Edit an installed mod, Just look around) and New in this version, and the sections Home, Units, Nations, Maps, RUSE Decoy, Battle rules and Game data across the top" width="400"><br>
+      <sub><b>The Studio's Home.</b> Continue your mod, start one, see what's new.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/images/studio-1.0.2.5-units-wall.png" alt="RUSE Studio 1.0.2.5: the Units wall, Ground picked, each unit a card with its picture, name, nation, line and price" width="400"><br>
+      <sub><b>The Units wall.</b> Every unit as a card; a card opens it.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/images/studio-1.0.2.5-unit-tabs.png" alt="RUSE Studio 1.0.2.5: the Sherman's page with its five tabs, Basics, Weapons, Look and sound, Where it is built and Game data, its price and build time each beside the game's lowest, middle and highest" width="400"><br>
+      <sub><b>A unit in five tabs.</b> Every number beside the game's lowest, middle and highest.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/images/studio-1.0.2.5-ammunition.png" alt="RUSE Studio 1.0.2.5: Ammunition, each card an ammunition with the units that fire it, sorted by what it is and what fires it" width="400"><br>
+      <sub><b>Ammunition.</b> Each card with the units that fire it.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/images/studio-1.0.2.5-ruse-decoy-unit.png" alt="RUSE Studio 1.0.2.5: RUSE Decoy, the Sherman's sounds and animations, each sound with Play, its volume and Replace" width="400"><br>
+      <sub><b>RUSE Decoy.</b> A unit's sounds and animations: play, make louder or quieter, replace.</sub>
+    </td>
+  </tr>
+</table>
+
+## In the game
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="docs/images/era-airfield-three-eras.jpg" alt="R.U.S.E. in game: WWI biplanes, WWII-era bombers and modern jets on one airfield" width="260"><br>
+      <sub><b>WWI to today, all in one.</b> Biplanes, bombers and jets on one airfield.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="docs/images/era-airfield-group.jpg" alt="R.U.S.E. in game: an Airfield's build list, the Me 109's group with First World War fighters" width="260"><br>
+      <sub><b>Build lists in groups.</b> First World War fighters in the Me 109's group.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="docs/images/era-panzer-group.jpg" alt="R.U.S.E. in game: an Armor Base's build list, the Panzer IV's group from a First World War tank to modern tanks" width="260"><br>
+      <sub><b>Every era in one group.</b> The Panzer IV's, from a First World War tank to modern ones.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="docs/images/units-repainted-red.jpg" alt="R.U.S.E. in game: two Shermans repainted red by a mod" width="260"><br>
+      <sub><b>Units with their own look.</b> Repaint any unit in Blender and bring it back.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="docs/images/terrain-ingame-hill.jpg" alt="R.U.S.E. in game on Blitz: a hill raised with the Studio's brushes, units driving up it" width="260"><br>
+      <sub><b>Ground you shape.</b> Hills, craters, lakes and dried rivers that units drive and fight on.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <img src="docs/images/dried-riverbed-walked.jpg" alt="R.U.S.E. in game on D-Day: infantry and a tank walking along a river bed a mod drained" width="260"><br>
+      <sub><b>A river drained.</b> Units walk its bed.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <img src="docs/images/blank-ocean-menu.jpg" alt="R.U.S.E. choose map screen: Blank Ocean, a new map that starts as open sea, with its own menu picture" width="260"><br>
+      <sub><b>New maps</b>, started blank, with their own menu pictures.</sub>
+    </td>
+  </tr>
+</table>
+
+## Coming next
+
+- **Conquest Mode beyond alpha:** a better computer opponent, more maps and more players.
+- **Towns you draw:** lay out the streets, mark blocks as homes, shops or industry, and the Studio fills them with
+  the game's own buildings.
+- **A real place as a map:** the map importer, which makes a real place into a map, is finally in the Studio, and
+  we're working out the final details. It isn't released yet.
+- **Generated mountains and our own high-resolution ground textures**, and Map Paint's field brush, which turns whole
+  fields into wheat, ploughed earth or a green crop the way the game's own maps paint them.
+
+**[Field manual (wiki)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot;
+**[Discord](https://discord.gg/h54t5baNsC)** &middot;
+**[Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot;
+**[Report a bug](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/issues)**
+
+## More
+
+<details>
+<summary><b>How to install and play (5 minutes)</b></summary>
+
+1. Get the [RUSE Launcher 1.0.2.4 installer](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.4/RUSE-Launcher-Setup-1.0.2.4.exe).
+2. Run it. If Windows says "Windows protected your PC": **More info**, then **Run anyway**.
+3. Open **RUSE Launcher**: it finds R.U.S.E. through Steam by itself.
+4. Pick a play: **Vanilla** for the untouched game, **R.U.S.E. 2.0** for the game with Conquest Mode, or a mod set
+   of your own (tick the mods you want in **All mods**, then **Add these to a mod set**).
+5. Press **Play**.
+
+Every step, with what to do when something goes wrong: **[Install and play](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Install-and-Play)**.
+To make mods, get the
+[RUSE Studio 1.0.2.5 installer](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.5/RUSE-Studio-Setup-1.0.2.5.exe) and start with
+[Your first mod](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Your-First-Mod).
+
+</details>
+
+<details>
+<summary><b>What R.U.S.E. 2.0 is</b></summary>
 
 **R.U.S.E. 2.0 is a free, fan-made mod platform for R.U.S.E. (2010)**, Eugen Systems' real-time strategy game of the Second World War: the whole front on a map table, and battles won as much by deception as by force. It adds new maps, new units, a new War mode and one-press modded play, in two free apps:
 
@@ -77,57 +216,10 @@ goes for the zones quickly).
 **Free to use, in eleven languages** (the game's ten, and Persian). The apps have their own licence: use them, and
 make and share mods with them; the apps themselves stay ours (see [License](#license)).
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="docs/images/units-abrams-closeup.jpg" alt="R.U.S.E. in game: an M1 Abrams tank up close, imported with RUSE Studio" width="260"><br>
-      <sub><b>A tank of your own.</b> An M1 Abrams, modelled in another 3D program, in the game.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="docs/images/era-airfield-three-eras.jpg" alt="R.U.S.E. in game: WWI biplanes, WWII-era bombers and modern jets on one airfield" width="260"><br>
-      <sub><b>WWI to today, all in one.</b> Biplanes, bombers and jets on one airfield.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="docs/images/guard-offline-message.jpg" alt="R.U.S.E. in game: an earlier RUSE Guard message in a copy built with cheats, from before such copies could play with players who have the same build" width="260"><br>
-      <sub><b>RUSE Guard.</b> An earlier message: today a game built with cheats plays only with players who have the same build.</sub>
-    </td>
-  </tr>
-</table>
+</details>
 
-## Current release
-
-RUSE Studio and RUSE Launcher 1.0 replace the earlier app builds.
-Earlier builds are no longer supported.
-
-## Known issues
-
-- After a Conquest game, a lobby can show War mode "undefined". Pick a War mode by hand before you start, or the
-  match has no units.
-- Conquest is in alpha: the computer opponent's play may be a problem in some matches.
-
-## Support development
-
-R.U.S.E. 2.0 is my first modding project, made in my free time. It's free, and it stays free for everyone. If you want
-to support my work on it and follow the behind-the-scenes work, you can give one-time support through
-[my Patreon](https://www.patreon.com/SneadTristen6). It's optional. It isn't a charity donation (so it isn't
-tax-deductible), and it doesn't buy the apps, the game, any mod or any rights in them. Nothing is sold.
-
-### One-time support options
-
-| Option | Amount | Thank-you |
-| --- | --- | --- |
-| [Buy me a coffee](https://www.patreon.com/c/sneadtristen6/shop) | $5 once | A small tip that helps keep the project going. |
-| [Above & Beyond Supporter](https://www.patreon.com/SneadTristen6/posts/171328212) | $20 once | Your chosen name in the Above & Beyond Supporters section of the GitHub and mod credits. |
-| [Monumental Supporter](https://www.patreon.com/SneadTristen6/posts/monumental-100-171328695) | $100 once | Your chosen name first in the Monumental Supporters section of the credits, our top supporter credit. |
-
-Support goes into the time and tools behind R.U.S.E. 2.0: new maps, new units, RUSE Studio, and keeping the game alive
-for every player.
-
-Credit is optional: after your payment, send a Patreon message with your chosen public name and permission to publish
-it, or choose to remain anonymous. Credits are updated with project releases. These are one-time payments through
-Patreon's shop: they don't renew, and refunds follow Patreon's rules.
-
-## What you can do with R.U.S.E. 2.0
+<details>
+<summary><b>What you can do with R.U.S.E. 2.0</b></summary>
 
 ### Units
 
@@ -186,95 +278,46 @@ Patreon's shop: they don't renew, and refunds follow Patreon's rules.
   troubleshooter that finds what stops Play and fixes it.
 - **Updates itself**, in eleven languages: the game's ten, and Persian.
 
-## See it in the game
+</details>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="docs/images/era-airfield-group.jpg" alt="R.U.S.E. in game: an Airfield's build list, the Me 109's group with First World War fighters" width="260"><br>
-      <sub><b>Build lists in groups.</b> First World War fighters in the Me 109's group.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="docs/images/era-panzer-group.jpg" alt="R.U.S.E. in game: an Armor Base's build list, the Panzer IV's group from a First World War tank to modern tanks" width="260"><br>
-      <sub><b>Every era in one group.</b> The Panzer IV's, from a First World War tank to modern ones.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="docs/images/units-repainted-red.jpg" alt="R.U.S.E. in game: two Shermans repainted red by a mod" width="260"><br>
-      <sub><b>Units with their own look.</b> Repaint any unit in Blender and bring it back.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <img src="docs/images/terrain-ingame-hill.jpg" alt="R.U.S.E. in game on Blitz: a hill raised with the Studio's brushes, units driving up it" width="260"><br>
-      <sub><b>Ground you shape.</b> Hills, craters, lakes and dried rivers that units drive and fight on.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="docs/images/blank-ocean-menu.jpg" alt="R.U.S.E. choose map screen: Blank Ocean, a new map that starts as open sea, with its own menu picture" width="260"><br>
-      <sub><b>New maps</b>, started blank, with their own menu pictures.</sub>
-    </td>
-    <td width="33%" valign="top">
-      <img src="docs/images/dried-riverbed-walked.jpg" alt="R.U.S.E. in game on D-Day: infantry and a tank walking along a river bed a mod drained" width="260"><br>
-      <sub><b>A river drained.</b> Units walk its bed.</sub>
-    </td>
-  </tr>
-</table>
+<details>
+<summary><b>Known issues</b></summary>
 
-## Inside the Studio
+- After a Conquest game, a lobby can show War mode "undefined". Pick a War mode by hand before you start, or the
+  match has no units.
+- Conquest is in alpha: the computer opponent's play may be a problem in some matches.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="docs/images/studio-map-blitz.jpg" alt="RUSE Studio's map view: Blitz in 3D with its zones and towns, and the map tools along the bottom" width="400"><br>
-      <sub><b>Every map in 3D.</b> Blitz with its zones and towns; the tools run along the bottom.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="docs/images/studio-units-wall.jpg" alt="RUSE Studio 1.0.2.5: the Units wall, Ground picked, each unit a card with its picture, name, line and price, and the sections Home, Units, Nations, Maps, RUSE Decoy, Battle rules and Game data across the top" width="400"><br>
-      <sub><b>The Units wall.</b> Every unit as a card; a card opens it in five tabs.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="docs/images/studio-map-paint.jpg" alt="RUSE Studio's Map Paint: a colour wheel, the map's own colours, size and opacity" width="400"><br>
-      <sub><b>Map Paint.</b> Paint the ground's picture.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="docs/images/studio-roads-bridges.jpg" alt="RUSE Studio's Roads and Bridges tools: straight, curve and freeform roads" width="400"><br>
-      <sub><b>Roads and bridges.</b> Straight, curved or freehand.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="docs/images/launcher-one-screen.jpg" alt="RUSE Launcher 1.0.2.4: one screen, a mod set picked at the top beside Play and Multiplayer check, its three mods in order on the left, the same three ticked in All mods on the right" width="400"><br>
-      <sub><b>RUSE Launcher:</b> one screen. Pick a mod set, tick its mods, press Play.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="docs/images/launcher-steam-signin.jpg" alt="RUSE Launcher: Sign in through Steam, which confirms on Steam's own page that you own R.U.S.E." width="400"><br>
-      <sub><b>Sign in through Steam.</b> It confirms you own R.U.S.E.; we never see your password.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="docs/images/studio-home.jpg" alt="RUSE Studio 1.0.2.5: Home, with Continue, Start (New mod, Open a mod folder, Edit an installed mod, Just look around) and New in this version" width="400"><br>
-      <sub><b>The Studio's Home.</b> Continue your mod, start one, see what's new.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="docs/images/launcher-add-to-set.jpg" alt="RUSE Launcher 1.0.2.4: Vanilla picked, three mods ticked in All mods and the gold Add these 3 to a mod set button" width="400"><br>
-      <sub><b>Add these to a mod set.</b> Tick mods on Vanilla, then make a set of them.</sub>
-    </td>
-  </tr>
-</table>
+</details>
 
-## Coming next
+<details>
+<summary><b>Support development</b></summary>
 
-- **Conquest Mode beyond alpha:** a better computer opponent, more maps and more players.
-- **Towns you draw:** lay out the streets, mark blocks as homes, shops or industry, and the Studio fills them with
-  the game's own buildings.
-- **A real place as a map:** the importer prototype can build part of Utah Beach into a map that opens in the game.
-  We're working toward an editable Studio import with terrain, water, roads and scenery that still fit together after edits.
-- **Generated mountains and our own high-resolution ground textures**, and Map Paint's field brush, which turns whole
-  fields into wheat, ploughed earth or a green crop the way the game's own maps paint them.
+<a href="https://www.patreon.com/SneadTristen6"><img src=".github/page/patreon.svg" height="36" alt="Support on Patreon"></a>
 
-## About the project
+R.U.S.E. 2.0 is my first modding project, made in my free time. It's free, and it stays free for everyone. If you want
+to support my work on it and follow the behind-the-scenes work, you can give one-time support through
+[my Patreon](https://www.patreon.com/SneadTristen6). It's optional. It isn't a charity donation (so it isn't
+tax-deductible), and it doesn't buy the apps, the game, any mod or any rights in them. Nothing is sold.
+
+### One-time support options
+
+| Option | Amount | Thank-you |
+| --- | --- | --- |
+| [Buy me a coffee](https://www.patreon.com/c/sneadtristen6/shop) | $5 once | A small tip that helps keep the project going. |
+| [Above & Beyond Supporter](https://www.patreon.com/SneadTristen6/posts/171328212) | $20 once | Your chosen name in the Above & Beyond Supporters section of the GitHub and mod credits. |
+| [Monumental Supporter](https://www.patreon.com/SneadTristen6/posts/monumental-100-171328695) | $100 once | Your chosen name first in the Monumental Supporters section of the credits, our top supporter credit. |
+
+Support goes into the time and tools behind R.U.S.E. 2.0: new maps, new units, RUSE Studio, and keeping the game alive
+for every player.
+
+Credit is optional: after your payment, send a Patreon message with your chosen public name and permission to publish
+it, or choose to remain anonymous. Credits are updated with project releases. These are one-time payments through
+Patreon's shop: they don't renew, and refunds follow Patreon's rules.
+
+</details>
+
+<details>
+<summary><b>About the project</b></summary>
 
 **About the name:** R.U.S.E. 2.0 is a placeholder. We wrote to Eugen Systems, the makers of R.U.S.E., by e-mail when the
 project started and have had no reply. If they ask, the project will take a name they're okay with. Name ideas and constructive criticism are
@@ -287,6 +330,15 @@ the terms of use and privacy notice, and the credits and third-party notices. Th
 Everything we do here is to help the community and bring this game to a better place. R.U.S.E. is one of my favorite
 games ever, and I just want to make it better.
 
+**Want to help?** The apps are closed, but help is welcome. Reach out to sneadtristen6 on
+[Discord](https://discord.gg/h54t5baNsC) or by e-mail (sneadtristen6@gmail.com); permission to work on the apps is
+given in writing. Bug reports and ideas are welcome any time: [CONTRIBUTING.md](CONTRIBUTING.md).
+
+</details>
+
+<details>
+<summary><b>Owned copies only</b></summary>
+
 **Owned copies only.** The R.U.S.E. 2.0 Project supports R.U.S.E. only when you own it. The game itself only starts for
 a Steam account that owns it, and our tools never get around that: they find the game through your Steam library, mod a
 separate copy of it, and never ship the game's files. We don't support Steam emulators, pirated copies, or anything else
@@ -296,9 +348,7 @@ Own it another way, like a boxed copy from before R.U.S.E. was on Steam, or the 
 has your code and two buttons: open a ticket on Discord or on GitHub, and we'll send you an unlock code for your PC.
 GitHub tickets are public, so you can send the code to sneadtristen6 in a private message on Discord instead.
 
-**Want to help?** The apps are closed, but help is welcome. Reach out to sneadtristen6 on
-[Discord](https://discord.gg/h54t5baNsC) or by e-mail (sneadtristen6@gmail.com); permission to work on the apps is
-given in writing. Bug reports and ideas are welcome any time: [CONTRIBUTING.md](CONTRIBUTING.md).
+</details>
 
 <details>
 <summary><b>Status and docs</b></summary>
@@ -316,13 +366,17 @@ file by file.
 
 </details>
 
-## For rights holders
+<details>
+<summary><b>For rights holders</b></summary>
 
 If you represent Eugen Systems, or anyone else whose rights you think this project affects, please email
 sneadtristen6@gmail.com with the subject "Rights holder". We read every message and answer within 7 days. If you ask us
 to change or remove something of yours, we will. You don't need to send a formal notice first.
 
-## Credits
+</details>
+
+<details>
+<summary><b>Credits</b></summary>
 
 R.U.S.E. 2.0 is built by sneadtristen6 and Claude, with the help and work of the people below.
 
@@ -401,7 +455,10 @@ first in the supporter credits.
 
 A thank-you and name credit for $20 supporters who go above and beyond to help keep development moving.
 
-## Questions? Ask any AI
+</details>
+
+<details>
+<summary><b>Questions? Ask any AI</b></summary>
 
 Everything here is written down in plain words, so any AI assistant (ChatGPT, Claude, Gemini...) can answer from it.
 Give it the link to **[ai/START-HERE.md](ai/START-HERE.md)**, the page written for AI assistants, or to this page, and
@@ -414,7 +471,10 @@ ask what you want to know:
 The best page to point it at: [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md) (everything a mod can do, file by file).
 Still stuck? Open an [issue](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/issues).
 
-## Legal
+</details>
+
+<details>
+<summary><b>Legal</b></summary>
 
 - R.U.S.E. is a game developed and published by Eugen Systems. R.U.S.E. 2.0 is a free fan project. It isn't made,
   approved or supported by Eugen Systems. It isn't connected with Ubisoft, the game's publisher until 2015, or with
@@ -431,7 +491,14 @@ Still stuck? Open an [issue](https://github.com/sneadtristen6/R.U.S.E-2.0-Projec
 - Terms of use and privacy: [PRIVACY.md](PRIVACY.md). Third-party parts and their licences:
   [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Rights holders: see "For rights holders".
 
-## License
+</details>
+
+<details>
+<summary><b>License</b></summary>
+
+<a id="license"></a>
+
+**[RUSE Studio and RUSE Launcher licence](LICENSE)**
 
 RUSE Studio and RUSE Launcher are free to use under their own licence, the R.U.S.E. 2.0 Apps Licence
 ([LICENSE](LICENSE)): copyright (C) 2026 sneadtristen6, all rights reserved. You may download and use the apps, and
@@ -440,3 +507,8 @@ change, take apart or reuse the apps or their code, or sell them, unless sneadtr
 others that come with the apps keep their own licences ([THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). This is an
 independent, fan-made project, not affiliated with or endorsed by Eugen Systems or Valve. R.U.S.E. and its game data
 belong to their owners, and Steam is a trademark of Valve Corporation.
+
+</details>
+
+> R.U.S.E. is a game developed and published by Eugen Systems. R.U.S.E. 2.0 is a free fan project. It isn't made,
+> approved or supported by Eugen Systems. It isn't connected with Valve either. You need your own copy of R.U.S.E.
