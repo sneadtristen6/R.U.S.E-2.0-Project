@@ -77,6 +77,13 @@ juego: los tanques entran en un bosque despejado, la infantería allí no queda 
 abren su terreno a las unidades. **Deshacer** (**Ctrl+Z**) quita el último arrastre, **Empezar de nuevo** borra todos
 los círculos del mapa.
 
+## Si Probar en el juego se detiene
+
+- **«La prueba se detuvo por … error(es) en tus mods»:** cada error está en la lista, con un botón que lo corrige cuando lo hay. Corrígelo ahí y prueba de nuevo.
+- **R.U.S.E. sigue abierto desde la última prueba:** cierra el juego y prueba de nuevo. Si no lo ves, **Solucionar problemas** lo encuentra.
+- **El juego se cierra solo:** deshaz tu último cambio y prueba de nuevo, para ver si era ese.
+- **Un código de error como `BLD-218`, u otra cosa:** [[Códigos de error|Error-Codes]] y [[Cuando algo sale mal|Cuando-algo-sale-mal]].
+
 **Siguiente:** [[Editar un escenario|Editar-un-escenario]]
 
 ---

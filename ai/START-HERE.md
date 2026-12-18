@@ -39,6 +39,8 @@ code.
 | The user asks about... | Read |
 |---|---|
 | How to use the apps, step by step | [the wiki (field manual)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki) |
+| What an error code like `PLAY-05` means | [the wiki's Error codes](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Error-Codes) |
+| Two players get different join codes | [Play with friends](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Play-With-Friends), then [How to read a Multiplayer check code](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Read-a-Join-Code) |
 | What a mod can do, file by file (`mod.toml`, `scenery.toml`, `roads.toml`, `scenario.toml`, `.rndf`...) | [docs/MOD_FORMAT.md](../docs/MOD_FORMAT.md) |
 | Known bugs, what's fixed, what's coming | [issue #15](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/issues/15) |
 | What changed in a version | [each release's notes](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases) (newest: RUSE Launcher 1.0.2.5, RUSE Studio 1.0.2.6) |

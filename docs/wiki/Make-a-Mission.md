@@ -69,4 +69,11 @@ off by an event, events on a zone or a group destroyed, a goal done by an event,
 
 **Blank Terrain is still buggy:** use it at your own discretion, and tell us what you find.
 
+## If Test in game stops
+
+- **"The test stopped on … mistake(s) in your mods":** each mistake is listed, with a button that fixes it where there is one. Fix it there and test again.
+- **R.U.S.E. is still running from the last test:** close the game and test again. If you can't see it, **Troubleshoot** finds it.
+- **The game closes by itself:** undo your last change and test again, to see whether that change did it.
+- **An error code like `BLD-218`, or something else:** [[Error codes|Error-Codes]] and [[When something goes wrong|When-Something-Goes-Wrong]].
+
 **Next:** [[Edit a scenario|Edit-a-Scenario]] · [[Export and share|Export-and-Share]]

@@ -132,6 +132,13 @@ Une nouvelle Opération ou un nouveau chapitre de campagne peut jouer sa propre 
 > Quel point de départ revient à chaque joueur du salon dans une bataille est encore en test. Dites-nous ce que vous
 > trouvez dans les [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions).
 
+## Si Tester en jeu s'arrête
+
+- **« Le test s'est arrêté sur … erreur(s) dans vos mods » :** chaque erreur est dans la liste, avec un bouton qui la corrige quand il y en a un. Corrigez-la là, puis testez de nouveau.
+- **R.U.S.E. tourne encore depuis le dernier test :** fermez le jeu et testez de nouveau. Si vous ne le voyez pas, **Dépannage** le trouve.
+- **Le jeu se ferme tout seul :** annulez votre dernier changement et testez de nouveau, pour voir si c'était lui.
+- **Un code d'erreur comme `BLD-218`, ou autre chose :** [[Codes d'erreur|Error-Codes]] et [[Quand quelque chose ne va pas|Quand-quelque-chose-ne-va-pas]].
+
 **Suivant :** [[Exporter et partager|Exporter-et-partager]]
 
 ---

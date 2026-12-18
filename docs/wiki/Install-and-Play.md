@@ -110,6 +110,9 @@ confirmed, don't install it by hand unless we say so on our Discord; wait for th
 | "unable to get issuer certificate" or "this PC doesn't trust the site's security certificate" when installing mods | Get Launcher 0.4.8.9 or newer (Step 1), or download the mod in your browser and use **Add a mod file…**; see [[When something goes wrong|When-Something-Goes-Wrong]]. |
 | The game starts without my mods | Start it with the Launcher's **Play**, not from Steam. |
 | Friends can't join my game | Everyone needs the same mods in the same order: [[Play with friends|Play-With-Friends]]. |
+| "PLAY waits: these mods run scripts inside the game" | Press **I trust this mod** beside each mod, only if you trust its maker. |
+| "Play stopped on … mistake(s) in the set's mods" | The list names the mod. Untick it or update it, press **Play** again, and tell its maker. |
+| An error code, like `PLAY-05` | [[Error codes|Error-Codes]] says what it means. |
 | Anything else | [[When something goes wrong|When-Something-Goes-Wrong]], or ask in [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions) or on the [Discord](https://discord.gg/h54t5baNsC). |
 
 ## Linux and Steam Deck (through Proton)

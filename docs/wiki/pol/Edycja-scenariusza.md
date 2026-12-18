@@ -126,6 +126,13 @@ Nowa Operacja lub rozdział kampanii może grać własną misję, z celami, zdar
 > To, który punkt startowy należy do którego gracza z lobby w bitwie, jest jeszcze testowane. Napisz nam, co znajdziesz,
 > w [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions).
 
+## Gdy Testuj w grze się zatrzyma
+
+- **„Test zatrzymał się na … błędzie/błędach w Twoich modach”:** każdy błąd jest na liście, z przyciskiem, który go naprawia, jeśli taki jest. Napraw go tam i przetestuj jeszcze raz.
+- **R.U.S.E. wciąż działa po ostatnim teście:** zamknij grę i przetestuj jeszcze raz. Jeśli jej nie widać, znajdzie ją **Rozwiązywanie problemów**.
+- **Gra sama się zamyka:** cofnij ostatnią zmianę i przetestuj jeszcze raz, żeby sprawdzić, czy to ona.
+- **Kod błędu, na przykład `BLD-218`, albo coś innego:** [[Kody błędów|Error-Codes]] i [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]].
+
 **Dalej:** [[Eksport i udostępnianie|Eksport-i-udostępnianie]]
 
 ---

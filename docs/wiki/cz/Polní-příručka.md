@@ -74,6 +74,8 @@ samo spustí rychlou testovací kopii, abyste mohli svou práci průběžně kon
 |---|---|
 | Červený pruh pod záhlavím Studia; hra se spustí bez mých změn; pád | [[Když se něco pokazí|Když-se-něco-pokazí]] |
 | Aplikace hlásí, že moje kopie R.U.S.E. není ověřená | [[Když se něco pokazí|Když-se-něco-pokazí]] |
+| Přítel a já máme v okně **Kontrola pro hru více hráčů** různé kódy | [[Hraní s přáteli|Hraní-s-přáteli]] a [[Jak číst kód z okna Kontrola pro hru více hráčů|Jak-číst-kód-hry]] |
+| Aplikace se zastavila s kódem chyby nebo se zprávou, které nerozumím | [[Když se něco pokazí|Když-se-něco-pokazí]] a [[Chybové kódy|Error-Codes]] |
 | Našel/a jsem chybu | [[Nahlášení chyby|Nahlášení-chyby]] |
 | Mám otázku, na kterou příručka neodpovídá | [[Položení otázky|Položení-otázky]] |
 

@@ -111,6 +111,9 @@ warte auf das nächste Update.
 | „unable to get issuer certificate“ oder „dieser PC vertraut dem Sicherheitszertifikat der Seite nicht“ beim Installieren von Mods | Hol dir Launcher 0.4.8.9 oder neuer (Schritt 1), oder lade den Mod in deinem Browser herunter und nutze **Mod-Datei hinzufügen…**; siehe [[Wenn etwas schiefgeht|Wenn-etwas-schiefgeht]]. |
 | Das Spiel startet ohne meine Mods | Starte es über **Spielen** im Launcher, nicht über Steam. |
 | Freunde können meinem Spiel nicht beitreten | Alle brauchen dieselben Mods in derselben Reihenfolge: [[Mit Freunden spielen|Mit-Freunden-spielen]]. |
+| „SPIELEN wartet: Diese Mods führen Skripte im Spiel aus“ | Klicke neben jedem Mod auf **Ich vertraue diesem Mod**, aber nur, wenn du dem vertraust, der ihn gemacht hat. |
+| „Spielen hat bei … Fehler(n) in den Mods des Sets angehalten“ | Die Liste nennt den Mod. Nimm seinen Haken weg oder aktualisiere ihn, drücke noch einmal auf **Spielen** und sag dem Bescheid, der ihn gemacht hat. |
+| Ein Fehlercode wie `PLAY-05` | [[Fehlercodes|Error-Codes]] sagt, was er bedeutet. |
 | Etwas anderes | [[Wenn etwas schiefgeht|Wenn-etwas-schiefgeht]], oder frag in den [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions) oder auf dem [Discord](https://discord.gg/h54t5baNsC). |
 
 ## Linux und Steam Deck (über Proton)

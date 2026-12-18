@@ -110,6 +110,9 @@ się potwierdzić, nie instaluj jej ręcznie, chyba że powiemy tak na naszym Di
 | „unable to get issuer certificate” albo „ten PC nie ufa certyfikatowi bezpieczeństwa strony” przy instalowaniu modów | Zdobądź Launcher 0.4.8.9 lub nowszy (krok 1) albo pobierz mod w przeglądarce i użyj **Dodaj plik moda…**; zobacz [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]]. |
 | Gra startuje bez moich modów | Uruchom ją przyciskiem **Graj** w Launcherze, nie ze Steama. |
 | Znajomi nie mogą dołączyć do mojej gry | Wszyscy potrzebują tych samych modów w tej samej kolejności: [[Gra ze znajomymi|Gra-ze-znajomymi]]. |
+| „GRAJ czeka: te mody uruchamiają skrypty w grze” | Kliknij **Ufam temu modowi** obok każdego moda, ale tylko jeśli ufasz jego autorowi. |
+| „Graj zatrzymało się na … błędzie/błędach w modach zestawu” | Lista podaje ten mod. Odznacz go albo zaktualizuj, naciśnij **Graj** jeszcze raz i daj znać jego autorowi. |
+| Kod błędu, na przykład `PLAY-05` | [[Kody błędów|Error-Codes]] mówi, co znaczy. |
 | Coś innego | [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]] albo zapytaj w [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions) lub na [Discordzie](https://discord.gg/h54t5baNsC). |
 
 ## Linux i Steam Deck (przez Proton)

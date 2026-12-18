@@ -126,6 +126,13 @@ Nová operace nebo kapitola kampaně může hrát vlastní misi, s cíli, událo
 > Který startovní bod patří kterému hráči z lobby v bitvě, se ještě testuje. Napište nám, na co jste přišli, do
 > [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions).
 
+## Když se Vyzkoušet ve hře zastaví
+
+- **„Test se zastavil na … chybě/chybách ve vašich modech“:** každá chyba je v seznamu, s tlačítkem, které ji opraví, pokud takové je. Opravte ji tam a vyzkoušejte to znovu.
+- **R.U.S.E. ještě běží z posledního testu:** zavřete hru a vyzkoušejte to znovu. Když ji nevidíte, najde ji **Řešení potíží**.
+- **Hra se sama zavře:** vraťte poslední změnu a vyzkoušejte to znovu, abyste viděli, jestli to byla ona.
+- **Kód chyby, například `BLD-218`, nebo něco jiného:** [[Chybové kódy|Error-Codes]] a [[Když se něco pokazí|Když-se-něco-pokazí]].
+
 **Další:** [[Export a sdílení|Export-a-sdílení]]
 
 ---

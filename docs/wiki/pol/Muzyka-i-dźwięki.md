@@ -86,6 +86,13 @@ Widziane w grze: dźwięki i animacje RUSE Decoy (Studio 0.9.8.8), utwór menu g
 nowe utwory do nich dodane oraz kwestie głosowe jednostki. Jeszcze nie wypróbowane: dźwięk tła mapy i lista muzyki
 podstępu (wiadomo o niej z tego, jak działa gra). Komunikaty błędów RUSE Decoy są na razie tylko po angielsku.
 
+## Gdy Testuj w grze się zatrzyma
+
+- **„Test zatrzymał się na … błędzie/błędach w Twoich modach”:** każdy błąd jest na liście, z przyciskiem, który go naprawia, jeśli taki jest. Napraw go tam i przetestuj jeszcze raz.
+- **R.U.S.E. wciąż działa po ostatnim teście:** zamknij grę i przetestuj jeszcze raz. Jeśli jej nie widać, znajdzie ją **Rozwiązywanie problemów**.
+- **Gra sama się zamyka:** cofnij ostatnią zmianę i przetestuj jeszcze raz, żeby sprawdzić, czy to ona.
+- **Kod błędu, na przykład `BLD-218`, albo coś innego:** [[Kody błędów|Error-Codes]] i [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]].
+
 ---
 
 [[Podręcznik polowy|Podręcznik-polowy]] · [[English|Music-and-Sounds]]

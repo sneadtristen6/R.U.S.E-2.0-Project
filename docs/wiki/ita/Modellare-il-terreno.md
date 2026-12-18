@@ -63,6 +63,13 @@ nello Studio dice quale.
 > Le scogliere ripide sembrano frastagliate: il terreno del gioco è una maglia di triangoli, e un bordo netto cade tra
 > l'uno e l'altro. Le forme ampie e morbide rendono meglio.
 
+## Se Prova in gioco si ferma
+
+- **«Il test si è fermato su … errore/i nei tuoi mod»:** ogni errore è nell'elenco, con un pulsante che lo corregge dove c'è. Correggilo lì e prova di nuovo.
+- **R.U.S.E. è ancora aperto dall'ultima prova:** chiudi il gioco e prova di nuovo. Se non lo vedi, **Risoluzione problemi** lo trova.
+- **Il gioco si chiude da solo:** annulla la tua ultima modifica e prova di nuovo, per vedere se era quella.
+- **Un codice di errore come `BLD-218`, o altro:** [[Codici di errore|Error-Codes]] e [[Quando qualcosa va storto|Quando-qualcosa-va-storto]].
+
 **Avanti:** [[Copertura e movimento|Copertura-e-movimento]]
 
 ---

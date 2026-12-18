@@ -2,6 +2,23 @@
 
 Busca lo que ves y sigue el arreglo.
 
+## Tienes un código de error, o la aplicación se detuvo, y no sabes qué hacer
+
+Las aplicaciones dicen qué salió mal con una frase. Cada fallo tiene también un código, como `PLAY-05`, que quizá citemos cuando te respondamos. [[Códigos de error|Error-Codes]] (en inglés) tiene cada código con su frase: busca uno u otra en esa página. Esto es lo que más encuentran los jugadores:
+
+| Lo que ves | Código | Por qué | Qué hacer |
+|---|---|---|---|
+| «Jugar se detuvo por … error(es) en los mods del conjunto» | `PLAY-20` | Un mod del conjunto tiene un error, o no encaja con este juego. | La lista nombra el mod. Quítale la marca o actualízalo, pulsa **Jugar** otra vez y avisa a quien lo hizo. Si aparece **Jugar sin este mod**, deja ese mod fuera por esta vez. |
+| «JUGAR espera: estos mods ejecutan scripts dentro del juego» | `PLAY-05` | El mod cambia los scripts del juego, así que el Launcher te pregunta antes. | Haz clic en **Confío en este mod** junto a cada mod, solo si confías en quien lo hizo. |
+| «Algunos archivos de R.U.S.E. no están bien» | `PLAY-29` | Un archivo de la carpeta de R.U.S.E. se cambió o falta. | Haz clic en **Que Steam los ponga bien**. Cuando Steam termine, pulsa **Jugar** otra vez. |
+| R.U.S.E. sigue abierto desde la copia con mods | `PLAY-10` | El último juego sigue abierto, a veces sin ventana. | Cierra el juego. Si no lo ves, **Solucionar problemas** lo encuentra y lo cierra. |
+| El juego se cierra solo, sin mensaje | `CRASH-01`, `CRASH-05` | Terminó sin dejar un informe, así que la aplicación no puede decir por qué. | Inícialo una vez más. Si vuelve a pasar, quita la marca a la mitad de los mods y prueba, hasta saber cuál es. Luego [[avísanos|Informar-de-un-error]]. |
+| «Steam no nos mostró tus juegos porque los Detalles del juego de tu perfil de Steam son privados. En Steam, pon los Detalles del juego en Público durante un minuto y vuelve a intentarlo.» | `SIGN-06` | Steam no le muestra al Launcher que tienes el juego. | Haz lo que dice. Después puedes volver a ponerlo como estaba. |
+| «No se pudo cargar la lista de mods» | `LIST-01` | El Launcher no puede conectar con GitHub. | Comprueba tu conexión a Internet y abre el Launcher de nuevo. Los mods que ya tienes se pueden jugar igual. |
+| «La prueba se detuvo por … error(es) en tus mods. No se cambió nada en el juego. Corrígelos aquí y vuelve a pulsar Probar en el juego.» | `PLAY-20`, con un código `BLD` para cada error | Tu mod tiene algo que el juego no acepta. | Corrige cada error donde aparece en la lista y prueba de nuevo. |
+
+¿Dos jugadores tienen códigos distintos en Comprobación multijugador? Mira [[Jugar con amigos|Jugar-con-amigos]].
+
 ## Prueba primero Solucionar problemas
 
 **Solucionar problemas** comprueba de una vez lo que puede impedir una prueba o **Jugar**: si se encuentra el juego,

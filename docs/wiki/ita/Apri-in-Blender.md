@@ -119,6 +119,13 @@ squadra, **Altre opzioni** dice dove sono, con **Mostra nella cartella**.
 Ancora bloccato? Chiedi sul [Discord](https://discord.gg/h54t5baNsC), oppure vedi
 [[Quando qualcosa va storto|Quando-qualcosa-va-storto]].
 
+## Se Prova in gioco si ferma
+
+- **«Il test si è fermato su … errore/i nei tuoi mod»:** ogni errore è nell'elenco, con un pulsante che lo corregge dove c'è. Correggilo lì e prova di nuovo.
+- **R.U.S.E. è ancora aperto dall'ultima prova:** chiudi il gioco e prova di nuovo. Se non lo vedi, **Risoluzione problemi** lo trova.
+- **Il gioco si chiude da solo:** annulla la tua ultima modifica e prova di nuovo, per vedere se era quella.
+- **Un codice di errore come `BLD-218`, o altro:** [[Codici di errore|Error-Codes]] e [[Quando qualcosa va storto|Quando-qualcosa-va-storto]].
+
 **Avanti:** [[Cambiare una squadra|Cambiare-una-squadra]] · [[Modelli e ossa|Modelli-e-ossa]] ·
 [[Animazioni delle unità|Animazioni-delle-unità]]
 

@@ -2,6 +2,23 @@
 
 Trouvez ce que vous voyez, et suivez la solution.
 
+## Vous avez un code d'erreur, ou l'application s'est arrêtée, et vous ne savez pas quoi faire
+
+Les applications disent ce qui n'a pas marché par une phrase. Chaque panne a aussi un code, comme `PLAY-05`, que nous pouvons citer quand nous vous répondons. [[Codes d'erreur|Error-Codes]] (en anglais) donne chaque code avec sa phrase : cherchez l'un ou l'autre sur cette page. Voici ce que les joueurs rencontrent le plus :
+
+| Ce que vous voyez | Code | Pourquoi | Que faire |
+|---|---|---|---|
+| « Jouer s'est arrêté sur … erreur(s) dans les mods de l'ensemble » | `PLAY-20` | Un mod de l'ensemble a une erreur, ou ne va pas avec ce jeu. | La liste nomme le mod. Décochez-le ou mettez-le à jour, appuyez de nouveau sur **Jouer**, et prévenez son auteur. Si **Jouer sans ce mod** s'affiche, il laisse ce mod de côté pour cette fois. |
+| « JOUER attend : ces mods exécutent des scripts dans le jeu » | `PLAY-05` | Le mod change les scripts du jeu, alors le Launcher vous demande d'abord. | Cliquez sur **Je fais confiance à ce mod** à côté de chaque mod, seulement si vous faites confiance à son auteur. |
+| « Certains fichiers de R.U.S.E. ne sont pas corrects » | `PLAY-29` | Un fichier du dossier de R.U.S.E. a été changé ou manque. | Cliquez sur **Laisser Steam les remettre**. Quand Steam a fini, appuyez de nouveau sur **Jouer**. |
+| R.U.S.E. tourne encore depuis la copie moddée | `PLAY-10` | Le dernier jeu est encore ouvert, parfois sans fenêtre. | Fermez le jeu. Si vous ne le voyez pas, **Dépannage** le trouve et le ferme. |
+| Le jeu se ferme tout seul, sans message | `CRASH-01`, `CRASH-05` | Il s'est arrêté sans laisser de rapport, l'application ne peut donc pas dire pourquoi. | Relancez-le une fois. Si cela recommence, décochez la moitié des mods et essayez, jusqu'à trouver lequel le fait. Puis [[signalez-le|Signaler-un-bug]]. |
+| « Steam ne nous a pas montré vos jeux parce que les détails de jeu de votre profil Steam sont privés. Dans Steam, mettez les détails de jeu en Public pendant une minute, puis réessayez. » | `SIGN-06` | Steam ne montre pas au Launcher que vous possédez le jeu. | Faites ce que dit le message. Ensuite, vous pouvez remettre le réglage. |
+| « La liste des mods n'a pas pu être chargée » | `LIST-01` | Le Launcher n'arrive pas à joindre GitHub. | Vérifiez votre connexion à Internet et rouvrez le Launcher. Les mods que vous avez déjà se jouent toujours. |
+| « Le test s'est arrêté sur … erreur(s) dans vos mods. Rien n'a été changé dans le jeu. Corrigez-les ici, puis relancez Tester en jeu. » | `PLAY-20`, avec un code `BLD` pour chaque erreur | Votre mod contient quelque chose que le jeu ne peut pas prendre. | Corrigez chaque erreur là où elle est listée, puis testez de nouveau. |
+
+Deux joueurs ont des codes différents dans Vérification multijoueur ? Voir [[Jouer entre amis|Jouer-entre-amis]].
+
 ## Essayez d'abord Dépannage
 
 **Dépannage** vérifie en une fois ce qui peut empêcher un test ou **Jouer** : le jeu trouvé, Steam lancé, R.U.S.E. resté

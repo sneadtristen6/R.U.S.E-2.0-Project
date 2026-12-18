@@ -16,30 +16,42 @@ Ein **Beitrittscode** ist ein kurzer Code, der aus deiner gemoddeten Kopie gemac
 Derselbe Code heißt dasselbe Spiel, weil die Kopien dasselbe Spielprogramm und dieselben Dateien haben, die bestimmen,
 wie das Spiel spielt. Vergleicht eure Codes vor einer Partie, dann wisst ihr, dass sie nicht auseinanderläuft.
 
-1. Drücke einmal **Spielen** mit dem Mod-Set: Der Code kommt mit der gemoddeten Kopie.
-2. Klicke oben im Launcher neben **Spielen** auf **Mehrspieler-Prüfung**. Unter **Ihr Code** klickst du auf
-   **Kopieren** und schickst deinen Code an die, mit denen du spielst.
+1. Wähle oben im Launcher dein Mod-Set und klicke neben **Spielen** auf **Mehrspieler-Prüfung**.
+2. „Dieses Set hat noch keinen Code“? Klicke auf **Code dieses Sets erstellen**. Der Launcher baut das gemoddete Spiel des Sets, ohne es zu starten, und zeigt den Code unter **Ihr Code**. Klicke auf **Kopieren** und schick ihn an die, mit denen du spielst.
 3. Unter **Der Code Ihres Freundes** fügst du den Code eines Freundes bei **Beitrittscode eines Freundes einfügen** ein
    und klickst auf **Vergleichen**. **Die Antwort** sagt „Gleiches Spiel: Sie können zusammen spielen.“ oder „Nicht das
    gleiche Spiel.“ mit dem, was abweicht.
 
 Gut zu wissen:
 
-- Der Code ändert sich, wenn sich ändert, was das Spiel bestimmt: Drück nach einer Änderung der Mods auf **Spielen** und
-  schick ihn neu.
-- Dieselben Mods in anderer Reihenfolge geben denselben Code, wenn sie dieselben Dateien machen. Dateien, die nur
-  Aussehen oder Klang des Spiels ändern, und die Sprache des Spiels ändern ihn nicht.
-- Ein Code, den eine ältere Version der App gemacht hat, beginnt mit RUSE1: und lässt sich nicht vergleichen. Wer ihn
-  hat, aktualisiert die App, drückt einmal **Spielen** und schickt den neuen Code.
+- Der Code ändert sich, wenn sich ändert, was das Spiel bestimmt. Mach ihn nach einer Änderung der Mods neu und schick den neuen: Der Launcher zeigt keinen Code für ein Set, das nicht so gebaut ist, wie es jetzt ist.
+- Dieselben Mods in anderer Reihenfolge geben denselben Code, wenn sie dieselben Dateien machen. Dateien, die nur Aussehen oder Klang des Spiels ändern, die Sprache des Spiels, seine Handbücher und sein Absturzmelder ändern ihn nicht.
+- **Alle brauchen denselben Launcher.** Codes von Launcher 1.0.2.5 sind anders als ältere, und ein älterer Code lässt sich nicht vergleichen: Wer ihn hat, aktualisiert den Launcher, klickt auf **Code dieses Sets erstellen** und schickt den neuen Code.
 - Ein Set mit einem Cheat-Mod oder einem Testwerkzeug spielt Mehrspieler und Koop nur mit Spielern, die denselben Code
   haben, und verlässt jede andere Partie nach ein paar Sekunden.
-- **Noch nicht voll unterstützt:** Wir haben es im Spiel mit einem Spieler getestet, der allein ein Mehrspieler-Gefecht gegen den Computer gehostet hat, und außerhalb des Spiels mit 20 simulierten Gefechten mit bis zu vier Spielern. Zu zweit in einem echten Gefecht hat es noch niemand gespielt, es kann also noch Fehler haben: Nutze es im Mehrspieler auf eigene Verantwortung. Probier es aus und sag uns auf Discord oder GitHub, was passiert ist: welche RUSE-Guard-Meldung du gesehen hast und ob das Gefecht weiterging.
+- **Noch neu:** Zwei Leute mit demselben Code haben ein gemoddetes Spiel zusammen gespielt (Dezember 2026). Ein Set mit einem Cheat-Mod oder einem Testwerkzeug hat bisher nur ein Spieler ausprobiert, der allein gegen den Computer gehostet hat, dazu kommen 20 simulierte Gefechte mit bis zu vier Spielern. Es kann also noch Fehler haben: Nutze es auf eigene Verantwortung. Sag uns auf Discord oder GitHub, wie es bei dir lief: welche Meldung von RUSE Guard du gesehen hast und ob das Gefecht weiterging.
 - **Jede Datei der Kopie prüfen** prüft, ob deine gemoddete Kopie genau so ist, wie sie erstellt wurde.
+- Ein Code gehört immer zum Set selbst. Klicke nach einem Spielen mit einem anderen Set oder nach **Im Spiel testen** im Studio noch einmal auf **Code dieses Sets erstellen**.
+- Wofür die Zeichen eines Codes stehen: [[Einen Code der Mehrspieler-Prüfung lesen|Einen-Beitrittscode-lesen]].
+- **RUSE Guards Prüfung auf bekannte Cheat-Programme** läuft in echten Mehrspieler- und Koop-Partien. Ihre Liste ist in der App: Dafür wird nichts heruntergeladen.
+- Vor **Spielen** nennt die Mod-Prüfung zwei Karten-Mods, die eine Karte mit demselben Namen machen.
+
+## Wenn eure Codes nicht passen oder kein Code da ist
+
+| Was du siehst | Warum | Was du tust |
+|---|---|---|
+| „Dieses Set hat noch keinen Code. Sein Code entsteht zusammen mit seinem gemoddeten Spiel.“ | Das Set wurde nie gebaut, oder ein Mod, das Spiel oder der Launcher hat sich seitdem geändert. | Klicke auf **Code dieses Sets erstellen**. |
+| „Noch kein Beitrittscode: Der letzte Versuch, die gemoddete Kopie zu erstellen, ist an einem Fehler gestoppt, daher gibt es keine Kopie“ | Ein Mod im Set hat einen Fehler. | Drücke auf **Spielen**: Die Liste nennt den Mod. Nimm seinen Haken weg oder aktualisiere ihn, dann mach den Code. |
+| „Dieser Beitrittscode stammt von einer älteren Version der App. Ihr Freund muss die App aktualisieren, einmal auf Spielen drücken und Ihnen den neuen Code schicken.“ | Der Launcher deines Freundes ist älter als deiner. | Dein Freund aktualisiert, macht den Code neu und schickt ihn. |
+| „Dieser Beitrittscode stammt von einem neueren Launcher. Aktualisieren Sie den Launcher und versuchen Sie es erneut.“ | Dein Launcher ist der ältere. | Aktualisiere deinen, dann mach deinen Code neu. |
+| „Dieser Beitrittscode ist beschädigt oder abgeschnitten. Bitten Sie Ihren Freund, ihn noch einmal zu schicken.“ | Ein Teil des Codes fehlt. | Dein Freund klickt auf **Kopieren** und schickt den ganzen Code in einer Nachricht. |
+| „Sie haben Version 24670294 (public) von R.U.S.E., Ihr Mitspieler hat Version 24687178 (compat-5). Sie brauchen beide dieselbe. In Steam: mit der rechten Maustaste auf R.U.S.E. klicken, dann Eigenschaften, Spielversionen und Betas, und beide dasselbe wählen.“ | Steam bietet ältere Versionen von R.U.S.E. an, und einer von euch hat eine gewählt. | Wählt beide dieselbe in Steam, lasst es aktualisieren, dann macht beide Codes neu. |
+| „Die anderen haben r-u-s-e-reforged 1.1.0; Sie nicht.“ | Einer von euch hat einen Mod oder eine Version davon, die der andere nicht hat. | Nehmt dieselben Mods in denselben Versionen, dann macht beide Codes neu. |
+| „Gleiche Mods und Versionen, aber die Dateien der Spiele unterscheiden sich.“ | Die Mods sind gleich, aber eine Datei in den beiden Spielen nicht. | Bringt die Mods erst in beiden Sets in dieselbe Reihenfolge und macht beide Codes neu. Liegt es nicht daran, klickt beide auf **Meine Dateiliste speichern** und schickt einander die Datei. Klickt dann auf **Dateiliste meines Freundes öffnen**: Die Antwort nennt die Dateien und sagt, was zu tun ist. |
+| „Einige Dateien von R.U.S.E. stimmen nicht“ | Eine Datei des Spiels ist nicht so, wie Steam sie geliefert hat. | Klicke auf **Von Steam wiederherstellen lassen**. Wenn Steam fertig ist, mach den Code neu. |
+
+Danach immer noch verschieden? Schickt uns beide Dateilisten auf Discord oder GitHub. Eine Liste enthält die Namen der Spieldateien mit je einer Prüfzahl, deine Mods und deinen Code, und nichts über dich oder deinen PC.
 
 ---
 
 [[Feldhandbuch|Feldhandbuch]] · [[English|Play-With-Friends]]
-
-- Ein Code aus dem letzten Build eines anderen Sets oder eines **Im Spiel testen** im Studio sagt das, mit **Dieses Set spielen**, um dieses Set zu bauen und seinen eigenen Code zu bekommen.
-- **RUSE Guards Prüfung auf bekannte Cheat-Programme** läuft in echten Mehrspieler- und Koop-Partien. Ihre Liste ist in der App: Dafür wird nichts heruntergeladen.
-- Vor **Spielen** nennt die Mod-Prüfung zwei Karten-Mods, die eine Karte mit demselben Namen machen.

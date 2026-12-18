@@ -75,6 +75,8 @@ avvia da sé una rapida copia di prova, per controllare il tuo lavoro mentre pro
 |---|---|
 | Una barra rossa sotto l'intestazione dello Studio; il gioco parte senza le mie modifiche; un crash | [[Quando qualcosa va storto|Quando-qualcosa-va-storto]] |
 | Le app dicono che la mia copia di R.U.S.E. non è confermata | [[Quando qualcosa va storto|Quando-qualcosa-va-storto]] |
+| Io e il mio amico abbiamo codici diversi in **Controllo multigiocatore** | [[Giocare con gli amici|Giocare-con-gli-amici]], e [[Come leggere un codice di Controllo multigiocatore|Leggere-un-codice-partita]] |
+| Un'app si è fermata con un codice di errore o un messaggio che non capisco | [[Quando qualcosa va storto|Quando-qualcosa-va-storto]], e [[Codici di errore|Error-Codes]] |
 | Ho trovato un bug | [[Segnalare un bug|Segnalare-un-bug]] |
 | Ho una domanda a cui il manuale non risponde | [[Fare una domanda|Fare-una-domanda]] |
 

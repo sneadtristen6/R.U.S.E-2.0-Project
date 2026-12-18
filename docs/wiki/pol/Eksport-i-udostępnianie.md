@@ -69,6 +69,13 @@ skrypty uruchamiane na PC) są odrzucane przez obie aplikacje.
 - Napisz w poście, jakich innych modów twój potrzebuje albo z którymi się gryzie.
 - Podziękuj ludziom, na których pracy budujesz.
 
+## Gdy Testuj w grze się zatrzyma
+
+- **„Test zatrzymał się na … błędzie/błędach w Twoich modach”:** każdy błąd jest na liście, z przyciskiem, który go naprawia, jeśli taki jest. Napraw go tam i przetestuj jeszcze raz.
+- **R.U.S.E. wciąż działa po ostatnim teście:** zamknij grę i przetestuj jeszcze raz. Jeśli jej nie widać, znajdzie ją **Rozwiązywanie problemów**.
+- **Gra sama się zamyka:** cofnij ostatnią zmianę i przetestuj jeszcze raz, żeby sprawdzić, czy to ona.
+- **Kod błędu, na przykład `BLD-218`, albo coś innego:** [[Kody błędów|Error-Codes]] i [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]].
+
 ---
 
 [[Podręcznik polowy|Podręcznik-polowy]] · [[English|Export-and-Share]]

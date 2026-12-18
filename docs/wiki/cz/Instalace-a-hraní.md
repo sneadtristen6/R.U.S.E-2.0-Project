@@ -108,6 +108,9 @@ potvrdit, neinstalujte ji ručně, pokud to neřekneme na našem Discordu; počk
 | „unable to get issuer certificate“ nebo „this PC doesn't trust the site's security certificate“ při instalaci modů | Pořiďte si Launcher 0.4.8.9 nebo novější (krok 1), nebo stáhněte mod v prohlížeči a použijte **Přidat soubor módu…**; viz [[Když se něco pokazí|Když-se-něco-pokazí]]. |
 | Hra se spustí bez mých modů | Spusťte ji tlačítkem **Hrát** v Launcheru, ne ze Steamu. |
 | Přátelé se nemohou připojit k mé hře | Všichni potřebují stejné mody ve stejném pořadí: [[Hraní s přáteli|Hraní-s-přáteli]]. |
+| „HRÁT čeká: tyto módy spouštějí skripty ve hře“ | Klikněte na **Tomuto módu důvěřuji** vedle každého modu, ale jen když věříte jeho autorovi. |
+| „Hrát se zastavilo na … chybě/chybách v modech sady“ | Seznam ten mod pojmenuje. Zrušte jeho zaškrtnutí nebo ho aktualizujte, stiskněte **Hrát** znovu a dejte vědět jeho autorovi. |
+| Kód chyby, například `PLAY-05` | [[Chybové kódy|Error-Codes]] říká, co znamená. |
 | Cokoli jiného | [[Když se něco pokazí|Když-se-něco-pokazí]], nebo se zeptejte v [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions) či na [Discordu](https://discord.gg/h54t5baNsC). |
 
 ## Linux a Steam Deck (přes Proton)

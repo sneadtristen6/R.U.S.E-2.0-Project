@@ -37,6 +37,13 @@ Widziane (z Włoch zrobiono Chiny): nowa nazwa na liście nacji w lobby, nowa fl
 crasha. Własny przycisk nacji w lobby rysuje swoje flagi wewnątrz pliku menu gry, więc wciąż pokazuje flagę z gry.
 Jeszcze nie widziane: nowa flaga na ekranie ładowania i w powtórkach.
 
+## Gdy Testuj w grze się zatrzyma
+
+- **„Test zatrzymał się na … błędzie/błędach w Twoich modach”:** każdy błąd jest na liście, z przyciskiem, który go naprawia, jeśli taki jest. Napraw go tam i przetestuj jeszcze raz.
+- **R.U.S.E. wciąż działa po ostatnim teście:** zamknij grę i przetestuj jeszcze raz. Jeśli jej nie widać, znajdzie ją **Rozwiązywanie problemów**.
+- **Gra sama się zamyka:** cofnij ostatnią zmianę i przetestuj jeszcze raz, żeby sprawdzić, czy to ona.
+- **Kod błędu, na przykład `BLD-218`, albo coś innego:** [[Kody błędów|Error-Codes]] i [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]].
+
 ---
 
 [[Podręcznik polowy|Podręcznik-polowy]] · [[English|Make-a-Nation]]

@@ -74,6 +74,8 @@ szybką kopię testową, byś mógł sprawdzać swoją pracę na bieżąco.
 |---|---|
 | Czerwony pasek pod nagłówkiem Studio; gra startuje bez moich zmian; awaria gry | [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]] |
 | Aplikacje mówią, że moja kopia R.U.S.E. nie jest potwierdzona | [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]] |
+| Znajomy i ja mamy różne kody w oknie **Sprawdzenie trybu wieloosobowego** | [[Gra ze znajomymi|Gra-ze-znajomymi]] oraz [[Jak czytać kod z okna Sprawdzenie trybu wieloosobowego|Jak-czytać-kod-gry]] |
+| Aplikacja zatrzymała się z kodem błędu albo komunikatem, którego nie rozumiem | [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]] oraz [[Kody błędów|Error-Codes]] |
 | Znalazłem błąd | [[Zgłaszanie błędu|Zgłaszanie-błędu]] |
 | Mam pytanie, na które podręcznik nie odpowiada | [[Zadawanie pytań|Zadawanie-pytań]] |
 

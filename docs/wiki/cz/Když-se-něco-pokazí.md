@@ -2,6 +2,23 @@
 
 Najděte, co vidíte, a postupujte podle opravy.
 
+## Máte kód chyby nebo se aplikace zastavila a nevíte, co dělat
+
+Aplikace jednou větou řeknou, co se nepovedlo. Každá chyba má i kód, například `PLAY-05`, který můžeme uvést, když vám odpovídáme. [[Chybové kódy|Error-Codes]] (anglicky) obsahují každý kód s jeho větou: hledejte na té stránce jedno nebo druhé. S tímhle se hráči setkávají nejčastěji:
+
+| Co vidíte | Kód | Proč | Co udělat |
+|---|---|---|---|
+| „Hrát se zastavilo na … chybě/chybách v modech sady“ | `PLAY-20` | Některý mod v sadě má chybu nebo se k této hře nehodí. | Seznam ten mod pojmenuje. Zrušte jeho zaškrtnutí nebo ho aktualizujte, stiskněte **Hrát** znovu a dejte vědět jeho autorovi. Když se ukáže **Hrát bez tohoto módu**, vynechá ten mod jen pro tentokrát. |
+| „HRÁT čeká: tyto módy spouštějí skripty ve hře“ | `PLAY-05` | Mod mění skripty hry, a tak se vás Launcher nejdřív zeptá. | Klikněte na **Tomuto módu důvěřuji** vedle každého modu, ale jen když věříte jeho autorovi. |
+| „Některé soubory R.U.S.E. nejsou v pořádku“ | `PLAY-29` | Soubor ve složce R.U.S.E. byl změněn nebo chybí. | Klikněte na **Nechat je vrátit Steamem**. Až Steam skončí, stiskněte **Hrát** znovu. |
+| R.U.S.E. ještě běží z upravené kopie | `PLAY-10` | Poslední hra je pořád otevřená, někdy bez okna. | Zavřete hru. Když ji nevidíte, **Řešení potíží** ji najde a zavře. |
+| Hra se sama zavře, beze zprávy | `CRASH-01`, `CRASH-05` | Skončila a nenechala hlášení, takže aplikace nemůže říct proč. | Spusťte ji ještě jednou. Když se to stane znovu, zrušte zaškrtnutí u poloviny modů a zkoušejte, dokud nevíte, který to dělá. Pak [[chybu nahlaste|Nahlášení-chyby]]. |
+| „Steam nám neukázal vaše hry, protože Podrobnosti o hře ve vašem profilu Steamu jsou soukromé. Ve Steamu nastavte Podrobnosti o hře na Veřejné na chvíli a zkuste to znovu.“ | `SIGN-06` | Steam neukazuje Launcheru, že hru vlastníte. | Udělejte, co tam stojí. Potom to můžete vrátit zpátky. |
+| „Seznam módů se nepodařilo načíst“ | `LIST-01` | Launcher se nemůže spojit s GitHubem. | Zkontrolujte připojení k internetu a otevřete Launcher znovu. Mody, které už máte, se dají hrát dál. |
+| „Test se zastavil na … chybě/chybách ve vašich modech. Ve hře se nic nezměnilo. Opravte je zde a pak znovu stiskněte Vyzkoušet ve hře.“ | `PLAY-20`, s kódem `BLD` pro každou chybu | Ve vašem modu je něco, co hra nepřijme. | Opravte každou chybu tam, kde je uvedená, a vyzkoušejte to znovu. |
+
+Dva hráči mají v okně Kontrola pro hru více hráčů různé kódy? Viz [[Hraní s přáteli|Hraní-s-přáteli]].
+
 ## Nejdřív zkuste Řešení potíží
 
 **Řešení potíží** najednou zkontroluje, co může zastavit test nebo **Hrát**: zda je hra nalezena, zda běží Steam, zda

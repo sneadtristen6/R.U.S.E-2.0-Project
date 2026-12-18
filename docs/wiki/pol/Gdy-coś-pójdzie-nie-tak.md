@@ -2,6 +2,23 @@
 
 Znajdź to, co widzisz, i zastosuj poprawkę.
 
+## Masz kod błędu albo aplikacja się zatrzymała i nie wiesz, co zrobić
+
+Aplikacje mówią jednym zdaniem, co poszło nie tak. Każdy błąd ma też kod, na przykład `PLAY-05`, który możemy podać, gdy ci odpowiadamy. [[Kody błędów|Error-Codes]] (po angielsku) ma każdy kod z jego zdaniem: szukaj na tej stronie jednego albo drugiego. To gracze spotykają najczęściej:
+
+| Co widzisz | Kod | Dlaczego | Co zrobić |
+|---|---|---|---|
+| „Graj zatrzymało się na … błędzie/błędach w modach zestawu” | `PLAY-20` | Mod w zestawie ma błąd albo nie pasuje do tej gry. | Lista podaje ten mod. Odznacz go albo zaktualizuj, naciśnij **Graj** jeszcze raz i daj znać jego autorowi. Jeśli widać **Graj bez tego moda**, pomija ono ten mod tylko tym razem. |
+| „GRAJ czeka: te mody uruchamiają skrypty w grze” | `PLAY-05` | Mod zmienia skrypty gry, więc Launcher najpierw cię pyta. | Kliknij **Ufam temu modowi** obok każdego moda, ale tylko jeśli ufasz jego autorowi. |
+| „Niektóre pliki R.U.S.E. nie są prawidłowe” | `PLAY-29` | Plik w folderze R.U.S.E. został zmieniony albo go brakuje. | Kliknij **Niech Steam je przywróci**. Gdy Steam skończy, naciśnij **Graj** jeszcze raz. |
+| R.U.S.E. wciąż działa ze zmodowanej kopii | `PLAY-10` | Ostatnia gra jest nadal otwarta, czasem bez okna. | Zamknij grę. Jeśli jej nie widać, **Rozwiązywanie problemów** ją znajdzie i zamknie. |
+| Gra sama się zamyka, bez komunikatu | `CRASH-01`, `CRASH-05` | Zakończyła się i nie zostawiła raportu, więc aplikacja nie może powiedzieć dlaczego. | Uruchom ją jeszcze raz. Jeśli to się powtórzy, odznacz połowę modów i próbuj, aż będzie wiadomo, który to robi. Potem [[zgłoś to|Zgłaszanie-błędu]]. |
+| „Steam nie pokazał nam twoich gier, ponieważ Szczegóły gry w twoim profilu Steam są prywatne. W Steam ustaw Szczegóły gry na Publiczne na minutę, a potem spróbuj ponownie.” | `SIGN-06` | Steam nie pokazuje Launcherowi, że masz tę grę. | Zrób, co tam napisano. Potem możesz to ustawić z powrotem. |
+| „Nie udało się wczytać listy modów” | `LIST-01` | Launcher nie może połączyć się z GitHubem. | Sprawdź połączenie z internetem i otwórz Launcher ponownie. W mody, które już masz, nadal można grać. |
+| „Test zatrzymał się na … błędzie/błędach w Twoich modach. W grze nic nie zmieniono. Napraw je tutaj, a potem znów naciśnij Testuj w grze.” | `PLAY-20`, z kodem `BLD` dla każdego błędu | W twoim modzie jest coś, czego gra nie przyjmuje. | Napraw każdy błąd tam, gdzie jest na liście, potem przetestuj jeszcze raz. |
+
+Dwóch graczy ma różne kody w oknie Sprawdzenie trybu wieloosobowego? Zobacz [[Gra ze znajomymi|Gra-ze-znajomymi]].
+
 ## Najpierw spróbuj Rozwiązywania problemów
 
 **Rozwiązywanie problemów** sprawdza za jednym razem to, co może zatrzymać test lub **Graj**: czy gra jest znaleziona, czy

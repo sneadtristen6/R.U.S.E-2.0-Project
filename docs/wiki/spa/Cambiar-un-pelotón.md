@@ -70,6 +70,13 @@ Por ahora un pelotón tiene de 2 a 8 soldados, y conserva un soldado por cada ba
 Más sobre modelos, huesos y animaciones: [[Importar un modelo|Importar-un-modelo]], [[Modelos y huesos|Modelos-y-huesos]] y
 [[Animaciones de las unidades|Animaciones-de-las-unidades]].
 
+## Si Probar en el juego se detiene
+
+- **«La prueba se detuvo por … error(es) en tus mods»:** cada error está en la lista, con un botón que lo corrige cuando lo hay. Corrígelo ahí y prueba de nuevo.
+- **R.U.S.E. sigue abierto desde la última prueba:** cierra el juego y prueba de nuevo. Si no lo ves, **Solucionar problemas** lo encuentra.
+- **El juego se cierra solo:** deshaz tu último cambio y prueba de nuevo, para ver si era ese.
+- **Un código de error como `BLD-218`, u otra cosa:** [[Códigos de error|Error-Codes]] y [[Cuando algo sale mal|Cuando-algo-sale-mal]].
+
 **Siguiente:** [[Exportar y compartir|Exportar-y-compartir]]
 
 ---

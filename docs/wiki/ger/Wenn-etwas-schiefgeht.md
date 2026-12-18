@@ -2,6 +2,23 @@
 
 Such, was du siehst, und folge der Lösung.
 
+## Du hast einen Fehlercode, oder die App hat angehalten, und du weißt nicht weiter
+
+Die Apps sagen in einem Satz, was schiefging. Jeder Fehler hat auch einen Code wie `PLAY-05`, den wir vielleicht nennen, wenn wir dir antworten. [[Fehlercodes|Error-Codes]] (auf Englisch) hat jeden Code mit seinem Satz: Such auf der Seite nach einem von beiden. Das hier begegnet Spielern am häufigsten:
+
+| Was du siehst | Code | Warum | Was du tust |
+|---|---|---|---|
+| „Spielen hat bei … Fehler(n) in den Mods des Sets angehalten“ | `PLAY-20` | Ein Mod im Set hat einen Fehler oder passt nicht zu diesem Spiel. | Die Liste nennt den Mod. Nimm seinen Haken weg oder aktualisiere ihn, drücke noch einmal auf **Spielen** und sag dem Bescheid, der ihn gemacht hat. Wenn **Ohne diesen Mod spielen** da steht, lässt das den Mod für dieses Mal weg. |
+| „SPIELEN wartet: Diese Mods führen Skripte im Spiel aus“ | `PLAY-05` | Der Mod ändert die Skripte des Spiels, deshalb fragt der Launcher dich zuerst. | Klicke neben jedem Mod auf **Ich vertraue diesem Mod**, aber nur, wenn du dem vertraust, der ihn gemacht hat. |
+| „Einige Dateien von R.U.S.E. stimmen nicht“ | `PLAY-29` | Eine Datei im Ordner von R.U.S.E. wurde geändert oder fehlt. | Klicke auf **Von Steam wiederherstellen lassen**. Wenn Steam fertig ist, drücke noch einmal auf **Spielen**. |
+| R.U.S.E. läuft noch aus der gemoddeten Kopie | `PLAY-10` | Das letzte Spiel ist noch offen, manchmal ohne Fenster. | Schließ das Spiel. Wenn du es nicht siehst, findet und schließt es die **Fehlersuche**. |
+| Das Spiel schließt sich von selbst, ohne Meldung | `CRASH-01`, `CRASH-05` | Es endete und ließ keinen Absturzbericht da, deshalb kann die App nicht sagen, warum. | Starte es noch einmal. Passiert es wieder, nimm die Hälfte der Mods heraus und versuch es, bis du weißt, welcher es ist. Dann [[melde es|Einen-Fehler-melden]]. |
+| „Steam hat uns deine Spiele nicht gezeigt, weil die Spieldetails deines Steam-Profils privat sind. Stell in Steam die Spieldetails für eine Minute auf Öffentlich und versuch es dann noch einmal.“ | `SIGN-06` | Steam zeigt dem Launcher nicht, dass dir das Spiel gehört. | Mach, was dort steht. Danach kannst du es zurückstellen. |
+| „Die Mod-Liste konnte nicht geladen werden“ | `LIST-01` | Der Launcher erreicht GitHub nicht. | Prüf deine Internetverbindung und öffne den Launcher neu. Die Mods, die du schon hast, lassen sich weiter spielen. |
+| „Der Test hat bei … Fehler(n) in deinen Mods angehalten. Im Spiel wurde nichts geändert. Behebe sie hier und drücke dann erneut Im Spiel testen.“ | `PLAY-20`, mit einem `BLD`-Code für jeden Fehler | In deinem Mod ist etwas, das das Spiel nicht annimmt. | Behebe jeden Fehler dort, wo er steht, dann teste noch einmal. |
+
+Zwei Spieler bekommen in der Mehrspieler-Prüfung verschiedene Codes? Siehe [[Mit Freunden spielen|Mit-Freunden-spielen]].
+
 ## Probier zuerst die Fehlersuche
 
 **Fehlersuche** prüft in einem Durchgang, was einen Test oder **Spielen** aufhalten kann: ob das Spiel gefunden wurde, ob

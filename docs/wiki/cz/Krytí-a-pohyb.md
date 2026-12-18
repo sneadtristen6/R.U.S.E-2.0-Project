@@ -41,6 +41,13 @@ jednotky mohou).
 Jednotky plánují trasu kolem zablokovaného terénu. Budovy, které umístíte, jednotky také blokují (viz
 [[Umisťování budov a stromů|Umisťování-budov-a-stromů]]).
 
+## Když se Vyzkoušet ve hře zastaví
+
+- **„Test se zastavil na … chybě/chybách ve vašich modech“:** každá chyba je v seznamu, s tlačítkem, které ji opraví, pokud takové je. Opravte ji tam a vyzkoušejte to znovu.
+- **R.U.S.E. ještě běží z posledního testu:** zavřete hru a vyzkoušejte to znovu. Když ji nevidíte, najde ji **Řešení potíží**.
+- **Hra se sama zavře:** vraťte poslední změnu a vyzkoušejte to znovu, abyste viděli, jestli to byla ona.
+- **Kód chyby, například `BLD-218`, nebo něco jiného:** [[Chybové kódy|Error-Codes]] a [[Když se něco pokazí|Když-se-něco-pokazí]].
+
 **Další:** [[Kreslení silnic|Kreslení-silnic]]
 
 ---

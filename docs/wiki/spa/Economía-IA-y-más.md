@@ -77,6 +77,13 @@ valor o un jugador del ordenador. Aún no probado en el juego.
 Un mod antiguo que viene como paquetes propios del juego, hecho para copiarse en la carpeta del juego, se convierte en
 un mod que tu biblioteca juega junto a otros: consulta [[Instalar y jugar|Instalar-y-jugar]].
 
+## Si Probar en el juego se detiene
+
+- **«La prueba se detuvo por … error(es) en tus mods»:** cada error está en la lista, con un botón que lo corrige cuando lo hay. Corrígelo ahí y prueba de nuevo.
+- **R.U.S.E. sigue abierto desde la última prueba:** cierra el juego y prueba de nuevo. Si no lo ves, **Solucionar problemas** lo encuentra.
+- **El juego se cierra solo:** deshaz tu último cambio y prueba de nuevo, para ver si era ese.
+- **Un código de error como `BLD-218`, u otra cosa:** [[Códigos de error|Error-Codes]] y [[Cuando algo sale mal|Cuando-algo-sale-mal]].
+
 ---
 
 [[Manual de campaña|Manual-de-campaña]] · [[English|Economy-AI-and-More]]

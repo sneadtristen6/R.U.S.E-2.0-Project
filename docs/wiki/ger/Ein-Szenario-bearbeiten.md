@@ -135,6 +135,13 @@ Kamerafahrten: [[Eine Mission erstellen|Eine-Mission-erstellen]].
 > Welcher Startpunkt in einer Schlacht zu welchem Spieler der Lobby gehört, wird noch getestet. Sag uns, was dir
 > auffällt, in den [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions).
 
+## Wenn Im Spiel testen anhält
+
+- **„Der Test hat bei … Fehler(n) in deinen Mods angehalten“:** Jeder Fehler steht in der Liste, mit einem Knopf, der ihn behebt, wo es einen gibt. Behebe ihn dort und teste noch einmal.
+- **R.U.S.E. läuft noch vom letzten Test:** Schließ das Spiel und teste noch einmal. Wenn du es nicht siehst, findet es die **Fehlersuche**.
+- **Das Spiel schließt sich von selbst:** Nimm deine letzte Änderung zurück und teste noch einmal, um zu sehen, ob sie es war.
+- **Ein Fehlercode wie `BLD-218` oder etwas anderes:** [[Fehlercodes|Error-Codes]] und [[Wenn etwas schiefgeht|Wenn-etwas-schiefgeht]].
+
 **Weiter:** [[Exportieren und teilen|Exportieren-und-teilen]]
 
 ---

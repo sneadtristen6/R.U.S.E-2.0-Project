@@ -66,3 +66,10 @@ Programs (`.exe`, `.dll`, scripts that run on a PC) are refused by both apps.
 - Keep your mod folder: the `.rdepot` is for players, the folder is what the Studio edits.
 - Say in your post what other mods yours needs or clashes with.
 - Credit the people whose work you build on.
+
+## If Test in game stops
+
+- **"The test stopped on … mistake(s) in your mods":** each mistake is listed, with a button that fixes it where there is one. Fix it there and test again.
+- **R.U.S.E. is still running from the last test:** close the game and test again. If you can't see it, **Troubleshoot** finds it.
+- **The game closes by itself:** undo your last change and test again, to see whether that change did it.
+- **An error code like `BLD-218`, or something else:** [[Error codes|Error-Codes]] and [[When something goes wrong|When-Something-Goes-Wrong]].

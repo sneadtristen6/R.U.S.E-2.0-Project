@@ -5,6 +5,7 @@
 **Play mods**
 - [[Install and play|Install-and-Play]]
 - [[Play with friends|Play-With-Friends]]
+- [[Read a join code|Read-a-Join-Code]]
 
 **Make mods**
 - [[Your first mod|Your-First-Mod]]
@@ -31,6 +32,7 @@
 - [[What to do|When-Something-Goes-Wrong]]
 - [[Report a bug|Report-a-Bug]]
 - [[Ask a question|Ask-a-Question]]
+- [[Error codes|Error-Codes]]
 
 **Reference**
 - [[Mod folders and files|Mod-Folders-and-Files]]

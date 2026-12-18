@@ -39,6 +39,13 @@ From now on, everything you change is saved in this mod, never in the game.
 > If a red bar appears under the header instead, the mod check found a mistake in a file of your mod. See
 > [[When something goes wrong|When-Something-Goes-Wrong]].
 
+## If Test in game stops
+
+- **"The test stopped on … mistake(s) in your mods":** each mistake is listed, with a button that fixes it where there is one. Fix it there and test again.
+- **R.U.S.E. is still running from the last test:** close the game and test again. If you can't see it, **Troubleshoot** finds it.
+- **The game closes by itself:** undo your last change and test again, to see whether that change did it.
+- **An error code like `BLD-218`, or something else:** [[Error codes|Error-Codes]] and [[When something goes wrong|When-Something-Goes-Wrong]].
+
 ## Where to go next
 
 - More on units: [[Edit units|Edit-Units]]

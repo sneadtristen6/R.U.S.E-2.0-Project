@@ -84,3 +84,10 @@ replaced in the same editor. A map can also start from the background another ma
 Seen in the game: RUSE Decoy's sounds and animations (Studio 0.9.8.8), the main menu song, the songs of battle lists 1
 and 2, new songs added to them, and a unit's voice lines. Not tried yet: a map's background sound, and the ruse music
 list (known from how the game works). RUSE Decoy's error messages are in English only for now.
+
+## If Test in game stops
+
+- **"The test stopped on … mistake(s) in your mods":** each mistake is listed, with a button that fixes it where there is one. Fix it there and test again.
+- **R.U.S.E. is still running from the last test:** close the game and test again. If you can't see it, **Troubleshoot** finds it.
+- **The game closes by itself:** undo your last change and test again, to see whether that change did it.
+- **An error code like `BLD-218`, or something else:** [[Error codes|Error-Codes]] and [[When something goes wrong|When-Something-Goes-Wrong]].

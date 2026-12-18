@@ -68,6 +68,13 @@ Oba końce powinny opierać się na suchym brzegu. **Cofnij** i **Ponów** dzia�
 **Zobacz to:** **Testuj w grze**, potem w menu głównym gry **BITWY** i ta mapa. Postaw skład zaopatrzenia blisko
 swojej drogi i obserwuj jego trasę.
 
+## Gdy Testuj w grze się zatrzyma
+
+- **„Test zatrzymał się na … błędzie/błędach w Twoich modach”:** każdy błąd jest na liście, z przyciskiem, który go naprawia, jeśli taki jest. Napraw go tam i przetestuj jeszcze raz.
+- **R.U.S.E. wciąż działa po ostatnim teście:** zamknij grę i przetestuj jeszcze raz. Jeśli jej nie widać, znajdzie ją **Rozwiązywanie problemów**.
+- **Gra sama się zamyka:** cofnij ostatnią zmianę i przetestuj jeszcze raz, żeby sprawdzić, czy to ona.
+- **Kod błędu, na przykład `BLD-218`, albo coś innego:** [[Kody błędów|Error-Codes]] i [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]].
+
 **Dalej:** [[Rozmieszczanie budynków i drzew|Rozmieszczanie-budynków-i-drzew]]
 
 ---

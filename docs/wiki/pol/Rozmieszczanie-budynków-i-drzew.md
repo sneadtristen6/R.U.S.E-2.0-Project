@@ -74,6 +74,13 @@ Tam, gdzie znikają drzewa, teren otwiera się dla wszystkich jednostek i traci 
 wjeżdżają do wyczyszczonego lasu, piechota nie jest tam ukryta). Usunięte budynki też otwierają swój teren dla
 jednostek. **Cofnij** (**Ctrl+Z**) zabiera ostatnie przeciągnięcie, **Zacznij od nowa** usuwa wszystkie koła z mapy.
 
+## Gdy Testuj w grze się zatrzyma
+
+- **„Test zatrzymał się na … błędzie/błędach w Twoich modach”:** każdy błąd jest na liście, z przyciskiem, który go naprawia, jeśli taki jest. Napraw go tam i przetestuj jeszcze raz.
+- **R.U.S.E. wciąż działa po ostatnim teście:** zamknij grę i przetestuj jeszcze raz. Jeśli jej nie widać, znajdzie ją **Rozwiązywanie problemów**.
+- **Gra sama się zamyka:** cofnij ostatnią zmianę i przetestuj jeszcze raz, żeby sprawdzić, czy to ona.
+- **Kod błędu, na przykład `BLD-218`, albo coś innego:** [[Kody błędów|Error-Codes]] i [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]].
+
 **Dalej:** [[Edycja scenariusza|Edycja-scenariusza]]
 
 ---

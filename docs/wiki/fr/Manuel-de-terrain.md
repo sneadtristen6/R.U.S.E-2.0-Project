@@ -76,6 +76,8 @@ lance tout seul une copie de test rapide, pour vérifier votre travail au fur et
 |---|---|
 | Une barre rouge sous l'en-tête du Studio ; le jeu démarre sans mes changements ; un plantage | [[Quand quelque chose ne va pas|Quand-quelque-chose-ne-va-pas]] |
 | Les applications disent que ma copie de R.U.S.E. n'est pas confirmée | [[Quand quelque chose ne va pas|Quand-quelque-chose-ne-va-pas]] |
+| Mon ami et moi avons des codes différents dans **Vérification multijoueur** | [[Jouer entre amis|Jouer-entre-amis]], et [[Lire un code de Vérification multijoueur|Lire-un-code-de-partie]] |
+| Une application s'est arrêtée avec un code d'erreur ou un message que je ne comprends pas | [[Quand quelque chose ne va pas|Quand-quelque-chose-ne-va-pas]], et [[Codes d'erreur|Error-Codes]] |
 | J'ai trouvé un bug | [[Signaler un bug|Signaler-un-bug]] |
 | J'ai une question à laquelle le manuel ne répond pas | [[Poser une question|Poser-une-question]] |
 

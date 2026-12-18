@@ -133,6 +133,13 @@ de cámara: [[Crear una misión|Crear-una-misión]].
 > Qué punto de inicio corresponde a cada jugador de la sala en una batalla aún se está probando. Cuéntanos lo que
 > encuentres en [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions).
 
+## Si Probar en el juego se detiene
+
+- **«La prueba se detuvo por … error(es) en tus mods»:** cada error está en la lista, con un botón que lo corrige cuando lo hay. Corrígelo ahí y prueba de nuevo.
+- **R.U.S.E. sigue abierto desde la última prueba:** cierra el juego y prueba de nuevo. Si no lo ves, **Solucionar problemas** lo encuentra.
+- **El juego se cierra solo:** deshaz tu último cambio y prueba de nuevo, para ver si era ese.
+- **Un código de error como `BLD-218`, u otra cosa:** [[Códigos de error|Error-Codes]] y [[Cuando algo sale mal|Cuando-algo-sale-mal]].
+
 **Siguiente:** [[Exportar y compartir|Exportar-y-compartir]]
 
 ---

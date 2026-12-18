@@ -209,6 +209,13 @@ Studio: `--move 50 0 -10` przesuwa go o 50 do przodu i o 10 w dół od miejsca d
 `--move 0 0 0` zostawia go tam. Bez `--move` polecenie dalej dopasowuje go po staremu, z wieżą na wieży skopiowanej
 jednostki.
 
+## Gdy Testuj w grze się zatrzyma
+
+- **„Test zatrzymał się na … błędzie/błędach w Twoich modach”:** każdy błąd jest na liście, z przyciskiem, który go naprawia, jeśli taki jest. Napraw go tam i przetestuj jeszcze raz.
+- **R.U.S.E. wciąż działa po ostatnim teście:** zamknij grę i przetestuj jeszcze raz. Jeśli jej nie widać, znajdzie ją **Rozwiązywanie problemów**.
+- **Gra sama się zamyka:** cofnij ostatnią zmianę i przetestuj jeszcze raz, żeby sprawdzić, czy to ona.
+- **Kod błędu, na przykład `BLD-218`, albo coś innego:** [[Kody błędów|Error-Codes]] i [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]].
+
 **Dalej:** [[Eksport i udostępnianie|Eksport-i-udostępnianie]]
 
 ---

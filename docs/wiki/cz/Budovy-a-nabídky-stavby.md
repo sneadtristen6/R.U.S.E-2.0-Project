@@ -71,6 +71,13 @@ ten pohled použijte. O modelech obecně viz [[Import modelu|Import-modelu]].
 Viděno: změny tabule (jednotky přidané, přesunuté, vyjmuté, zkoumané z jiné), zkopírovaná budova, budova s vlastními
 jednotkami a její záložka na liště stavby, druhá a třetí se záplatou hry, a vlastní model a obrázek budovy.
 
+## Když se Vyzkoušet ve hře zastaví
+
+- **„Test se zastavil na … chybě/chybách ve vašich modech“:** každá chyba je v seznamu, s tlačítkem, které ji opraví, pokud takové je. Opravte ji tam a vyzkoušejte to znovu.
+- **R.U.S.E. ještě běží z posledního testu:** zavřete hru a vyzkoušejte to znovu. Když ji nevidíte, najde ji **Řešení potíží**.
+- **Hra se sama zavře:** vraťte poslední změnu a vyzkoušejte to znovu, abyste viděli, jestli to byla ona.
+- **Kód chyby, například `BLD-218`, nebo něco jiného:** [[Chybové kódy|Error-Codes]] a [[Když se něco pokazí|Když-se-něco-pokazí]].
+
 ---
 
 [[Polní příručka|Polní-příručka]] · [[English|Buildings-and-Build-Menus]]

@@ -40,6 +40,13 @@ Da ora in poi, tutto ciò che cambi viene salvato in questa mod, mai nel gioco.
 > Se invece sotto la barra in alto compare una barra rossa, il controllo della mod ha trovato un errore in un file della
 > tua mod. Vedi [[Quando qualcosa va storto|Quando-qualcosa-va-storto]].
 
+## Se Prova in gioco si ferma
+
+- **«Il test si è fermato su … errore/i nei tuoi mod»:** ogni errore è nell'elenco, con un pulsante che lo corregge dove c'è. Correggilo lì e prova di nuovo.
+- **R.U.S.E. è ancora aperto dall'ultima prova:** chiudi il gioco e prova di nuovo. Se non lo vedi, **Risoluzione problemi** lo trova.
+- **Il gioco si chiude da solo:** annulla la tua ultima modifica e prova di nuovo, per vedere se era quella.
+- **Un codice di errore come `BLD-218`, o altro:** [[Codici di errore|Error-Codes]] e [[Quando qualcosa va storto|Quando-qualcosa-va-storto]].
+
 ## Dove andare dopo
 
 - Di più sulle unità: [[Modificare le unità|Modificare-le-unità]]

@@ -106,6 +106,13 @@ Widziane: wczytują się od razu, z własnymi kartami w menu budowy; zakładki b
 ich rozmiary. Jeszcze nie testowane: działa holowane (importer nie umie ich jeszcze dopasować, więc pokazują model
 jednostki bazowej) oraz to, czy gra liczy czas badania w sekundach.
 
+## Gdy Testuj w grze się zatrzyma
+
+- **„Test zatrzymał się na … błędzie/błędach w Twoich modach”:** każdy błąd jest na liście, z przyciskiem, który go naprawia, jeśli taki jest. Napraw go tam i przetestuj jeszcze raz.
+- **R.U.S.E. wciąż działa po ostatnim teście:** zamknij grę i przetestuj jeszcze raz. Jeśli jej nie widać, znajdzie ją **Rozwiązywanie problemów**.
+- **Gra sama się zamyka:** cofnij ostatnią zmianę i przetestuj jeszcze raz, żeby sprawdzić, czy to ona.
+- **Kod błędu, na przykład `BLD-218`, albo coś innego:** [[Kody błędów|Error-Codes]] i [[Gdy coś pójdzie nie tak|Gdy-coś-pójdzie-nie-tak]].
+
 ---
 
 [[Podręcznik polowy|Podręcznik-polowy]] · [[English|Units-From-Other-Eras]]

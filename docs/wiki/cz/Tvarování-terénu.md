@@ -62,6 +62,13 @@ přes to, co malujete, i vlastní dekály hry s touto texturou. Ve hře zatím n
 > Strmé útesy vypadají zubatě: terén hry je síť trojúhelníků a ostrá hrana padne mezi ně. Široké, měkké tvary
 > vypadají nejlépe.
 
+## Když se Vyzkoušet ve hře zastaví
+
+- **„Test se zastavil na … chybě/chybách ve vašich modech“:** každá chyba je v seznamu, s tlačítkem, které ji opraví, pokud takové je. Opravte ji tam a vyzkoušejte to znovu.
+- **R.U.S.E. ještě běží z posledního testu:** zavřete hru a vyzkoušejte to znovu. Když ji nevidíte, najde ji **Řešení potíží**.
+- **Hra se sama zavře:** vraťte poslední změnu a vyzkoušejte to znovu, abyste viděli, jestli to byla ona.
+- **Kód chyby, například `BLD-218`, nebo něco jiného:** [[Chybové kódy|Error-Codes]] a [[Když se něco pokazí|Když-se-něco-pokazí]].
+
 **Další:** [[Krytí a pohyb|Krytí-a-pohyb]]
 
 ---

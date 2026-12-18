@@ -204,6 +204,13 @@ Descriptor_Unit_R2_M1_Abrams --size 1.36 --mod <your mod folder>`. S `--move` se
 Studio: `--move 50 0 -10` ho posune o 50 dopředu a o 10 dolů od místa, kam je napasovaný (vpřed, vpravo, nahoru),
 a `--move 0 0 0` ho tam nechá. Bez `--move` ho příkaz pořád napasuje postaru, s věží na věži kopírované jednotky.
 
+## Když se Vyzkoušet ve hře zastaví
+
+- **„Test se zastavil na … chybě/chybách ve vašich modech“:** každá chyba je v seznamu, s tlačítkem, které ji opraví, pokud takové je. Opravte ji tam a vyzkoušejte to znovu.
+- **R.U.S.E. ještě běží z posledního testu:** zavřete hru a vyzkoušejte to znovu. Když ji nevidíte, najde ji **Řešení potíží**.
+- **Hra se sama zavře:** vraťte poslední změnu a vyzkoušejte to znovu, abyste viděli, jestli to byla ona.
+- **Kód chyby, například `BLD-218`, nebo něco jiného:** [[Chybové kódy|Error-Codes]] a [[Když se něco pokazí|Když-se-něco-pokazí]].
+
 **Další:** [[Export a sdílení|Export-a-sdílení]]
 
 ---

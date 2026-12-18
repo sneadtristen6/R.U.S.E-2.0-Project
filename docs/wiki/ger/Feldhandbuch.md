@@ -76,6 +76,8 @@ Studio startet selbst eine schnelle Testkopie, damit du deine Arbeit unterwegs p
 |---|---|
 | Ein roter Balken unter der Kopfzeile des Studios; das Spiel startet ohne meine Änderungen; ein Absturz | [[Wenn etwas schiefgeht|Wenn-etwas-schiefgeht]] |
 | Die Apps sagen, meine Kopie von R.U.S.E. sei nicht bestätigt | [[Wenn etwas schiefgeht|Wenn-etwas-schiefgeht]] |
+| Mein Freund und ich bekommen verschiedene Codes in der **Mehrspieler-Prüfung** | [[Mit Freunden spielen|Mit-Freunden-spielen]] und [[Einen Code der Mehrspieler-Prüfung lesen|Einen-Beitrittscode-lesen]] |
+| Eine App hat mit einem Fehlercode oder einer Meldung angehalten, die ich nicht verstehe | [[Wenn etwas schiefgeht|Wenn-etwas-schiefgeht]] und [[Fehlercodes|Error-Codes]] |
 | Ich habe einen Fehler gefunden | [[Einen Fehler melden|Einen-Fehler-melden]] |
 | Ich habe eine Frage, die das Handbuch nicht beantwortet | [[Eine Frage stellen|Eine-Frage-stellen]] |
 

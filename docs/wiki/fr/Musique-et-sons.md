@@ -92,6 +92,13 @@ de bataille 1 et 2, de nouveaux morceaux qui y sont ajoutés, et les répliques 
 d'ambiance d'une carte, et la liste de la musique des ruses (connue par le fonctionnement du jeu). Les messages d'erreur
 de RUSE Decoy ne sont qu'en anglais pour l'instant.
 
+## Si Tester en jeu s'arrête
+
+- **« Le test s'est arrêté sur … erreur(s) dans vos mods » :** chaque erreur est dans la liste, avec un bouton qui la corrige quand il y en a un. Corrigez-la là, puis testez de nouveau.
+- **R.U.S.E. tourne encore depuis le dernier test :** fermez le jeu et testez de nouveau. Si vous ne le voyez pas, **Dépannage** le trouve.
+- **Le jeu se ferme tout seul :** annulez votre dernier changement et testez de nouveau, pour voir si c'était lui.
+- **Un code d'erreur comme `BLD-218`, ou autre chose :** [[Codes d'erreur|Error-Codes]] et [[Quand quelque chose ne va pas|Quand-quelque-chose-ne-va-pas]].
+
 ---
 
 [[Manuel de terrain|Manuel-de-terrain]] · [[English|Music-and-Sounds]]

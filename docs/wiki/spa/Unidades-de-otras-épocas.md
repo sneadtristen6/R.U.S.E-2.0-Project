@@ -109,6 +109,13 @@ cadena de mejoras; sus propios modelos; sus tamaños. Aún sin probar: los caño
 remolcados (el importador aún no sabe ajustarlos, así que muestran el modelo de la unidad de partida), y si el juego
 cuenta el tiempo de investigación en segundos.
 
+## Si Probar en el juego se detiene
+
+- **«La prueba se detuvo por … error(es) en tus mods»:** cada error está en la lista, con un botón que lo corrige cuando lo hay. Corrígelo ahí y prueba de nuevo.
+- **R.U.S.E. sigue abierto desde la última prueba:** cierra el juego y prueba de nuevo. Si no lo ves, **Solucionar problemas** lo encuentra.
+- **El juego se cierra solo:** deshaz tu último cambio y prueba de nuevo, para ver si era ese.
+- **Un código de error como `BLD-218`, u otra cosa:** [[Códigos de error|Error-Codes]] y [[Cuando algo sale mal|Cuando-algo-sale-mal]].
+
 ---
 
 [[Manual de campaña|Manual-de-campaña]] · [[English|Units-From-Other-Eras]]

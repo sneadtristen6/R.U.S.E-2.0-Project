@@ -79,6 +79,13 @@ Vu : les changements du tableau (unités ajoutées, déplacées, retirées, rech
 copié, un bâtiment avec ses propres unités et son onglet dans la barre de construction, un deuxième et un troisième avec
 le correctif du jeu, et le propre modèle et l'image d'un bâtiment.
 
+## Si Tester en jeu s'arrête
+
+- **« Le test s'est arrêté sur … erreur(s) dans vos mods » :** chaque erreur est dans la liste, avec un bouton qui la corrige quand il y en a un. Corrigez-la là, puis testez de nouveau.
+- **R.U.S.E. tourne encore depuis le dernier test :** fermez le jeu et testez de nouveau. Si vous ne le voyez pas, **Dépannage** le trouve.
+- **Le jeu se ferme tout seul :** annulez votre dernier changement et testez de nouveau, pour voir si c'était lui.
+- **Un code d'erreur comme `BLD-218`, ou autre chose :** [[Codes d'erreur|Error-Codes]] et [[Quand quelque chose ne va pas|Quand-quelque-chose-ne-va-pas]].
+
 ---
 
 [[Manuel de terrain|Manuel-de-terrain]] · [[English|Buildings-and-Build-Menus]]

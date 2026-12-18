@@ -74,6 +74,8 @@ starts a quick test copy on its own, to check your work as you go.
 |---|---|
 | A red bar under the Studio's header; the game starts without my changes; a crash | [[When something goes wrong|When-Something-Goes-Wrong]] |
 | The apps say my copy of R.U.S.E. isn't confirmed | [[When something goes wrong|When-Something-Goes-Wrong]] |
+| My friend and I get different codes in **Multiplayer check** | [[Play with friends|Play-With-Friends]], and [[How to read a Multiplayer check code|Read-a-Join-Code]] |
+| An app stopped with an error code or a message I don't understand | [[When something goes wrong|When-Something-Goes-Wrong]], and [[Error codes|Error-Codes]] |
 | I found a bug | [[Report a bug|Report-a-Bug]] |
 | I have a question the manual doesn't answer | [[Ask a question|Ask-a-Question]] |
 

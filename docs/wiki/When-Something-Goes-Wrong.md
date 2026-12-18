@@ -2,6 +2,23 @@
 
 Find what you see, and follow the fix.
 
+## You got an error code, or the app stopped, and you don't know what to do
+
+The apps say what went wrong in a sentence. Each failure also has a code, like `PLAY-05`, which we may name when we answer you. [[Error codes|Error-Codes]] has every code with its sentence: search that page for either one. These are the ones players meet most:
+
+| What you see | Code | Why | What to do |
+|---|---|---|---|
+| "Play stopped on … mistake(s) in the set's mods" | `PLAY-20` | A mod in the set has a mistake, or doesn't fit this game. | The list names the mod. Untick it or update it, press **Play** again, and tell its maker. If **Play without this mod** shows, it leaves that mod out this once. |
+| "PLAY waits: these mods run scripts inside the game" | `PLAY-05` | The mod changes the game's scripts, so the Launcher asks you first. | Press **I trust this mod** beside each mod, only if you trust its maker. |
+| "Some of R.U.S.E.'s own files aren't right" | `PLAY-29` | A file in R.U.S.E.'s folder was changed or is missing. | Click **Let Steam put them back**. When Steam is done, press **Play** again. |
+| R.U.S.E. is still running from the modded copy | `PLAY-10` | The last game is still open, sometimes with no window. | Close the game. If you can't see it, **Troubleshoot** finds it and closes it. |
+| The game closes by itself, with no message | `CRASH-01`, `CRASH-05` | It ended and left no crash report, so the app can't tell why. | Start it once more. If it happens again, untick half of the mods and try, until you know which one does it. Then [[report it|Report-a-Bug]]. |
+| "Steam didn't show us your games because your Steam profile's Game details are private. In Steam, set Game details to Public for a minute, then try again." | `SIGN-06` | Steam doesn't show the Launcher that you own the game. | Do as it says. Afterwards you can set it back. |
+| "The mod list couldn't be loaded" | `LIST-01` | The Launcher can't reach GitHub. | Check your internet connection and open the Launcher again. The mods you already have still play. |
+| "The test stopped on … mistake(s) in your mods. Nothing in the game was changed. Fix each one here, then press Test in game again." | `PLAY-20`, with a `BLD` code for each mistake | Your mod has something the game can't take. | Fix each mistake where it's listed, then test again. |
+
+Two players get different codes in Multiplayer check? See [[Play with friends|Play-With-Friends]].
+
 ## Try Troubleshoot first
 
 **Troubleshoot** checks in one go what can stop a test or **Play**: the game found, Steam running, R.U.S.E. left

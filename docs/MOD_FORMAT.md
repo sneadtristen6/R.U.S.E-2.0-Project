@@ -2027,7 +2027,10 @@ source  = "index"      # or a direct URL
 ### Fingerprint
 
 A short code that is the same on two PCs exactly when the files their games load that decide play are the same. Since
-the patch of 2026-12 (Launcher 1.0.2.4, Studio 1.0.2.5) it is made from the copy as it is finally written:
+the patch of 2026-12 (Launcher 1.0.2.4, Studio 1.0.2.5) it is made from the copy as it is finally written. Since
+Launcher 1.0.2.5 and Studio 1.0.2.6 the copy holds the game's own files, as Steam's record on the PC names them, and what
+the build writes; anything else in the game's folder stays out (when that record can't be read, the whole folder is taken,
+as before, and the app says so):
 
 ```
 SHA-256 over, in this order:
@@ -2040,10 +2043,10 @@ SHA-256 over, in this order:
 - **Counted:** the game program always, then every file that decides how the game plays (§10.8). Files that only
   change how the game looks or sounds (textures, models, animations, sounds, videos, fonts and texts) are left out, so
   two players with different skins still match; the game's language file is left out too, so two players whose Steam
-  game languages differ still match.
+  game languages differ still match. Since Launcher 1.0.2.5 the game's manuals and its crash sender are left out as well.
 - **Canonical content:** the game's data files are hashed as their content, uncompressed, so compression can't change
   the fingerprint. Every other file is hashed as written.
-- **No build number and no mod name goes in.** The copy's own files decide: two different mod sets, or the same mods
+- **No build number and no mod name goes in the fingerprint.** The copy's own files decide: two different mod sets, or the same mods
   in another order, that produce identical gameplay files get the same fingerprint, and that's correct, because they
   play together fine.
 - **Every counted file is read at every build.**
@@ -2054,20 +2057,26 @@ SHA-256 over, in this order:
 
 ### Join codes
 
-No server needed. A join code carries the copy's fingerprint and, to say what differs, its mods and their versions.
+No server needed. A join code carries the copy's fingerprint and, to say what differs, the game's version, its mods and
+their versions. How a player reads one: the wiki's
+[How to read a Multiplayer check code](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Read-a-Join-Code).
 
 - `RUSE2:` + Crockford base32 of:
-  - format (1 byte, 2), the fingerprint (its first 10 bytes), mod count (1 byte)
+  - format (1 byte, 3 since Launcher 1.0.2.5), the Steam build id (4 bytes, 0 = not known), the fingerprint (its first
+    10 bytes), mod count (1 byte)
   - per mod: its id (length + text) and version (3 bytes: major, minor, patch)
+  - the Steam branch the player picked: a length byte and its name (255 = public, 0 = not known)
   - a 4-byte checksum (CRC-32) that catches typos and cut-off pastes
-- **Two codes are the same game exactly when their fingerprints are equal.** The mods in a code decide nothing; when
-  the fingerprints differ, they name what differs ("They have X 1.2.0; you don't."), or, when the mods are the same,
-  the launcher says the games' files differ and both copies should be rebuilt from the same mod files with the same
-  app.
+- **Two codes are the same game exactly when their fingerprints are equal.** The build id, the branch
+  and the mods in a code decide nothing; when the fingerprints differ, they name what differs (two versions of the game,
+  or "They have X 1.2.0; you don't."), or, when they are the same, the launcher says the games' files differ. Each player
+  can then save a file list and open the other's: it names the files.
+- **A code is only shown for the set that is picked, as it is built now.** Otherwise the launcher shows none and offers to
+  build it.
 - A copy built with a cheat or a test tool gets a build code for its lock made from the same fingerprint, so two copies
   with the same join code have the same build code.
-- A code made by release 1.0.0 (`RUSE1:`) is not compared: the launcher says it was made by an older version of the
-  app, and the one who has it updates the app, presses Play once and sends the new code.
+- A code in an older form (`RUSE1:`, or `RUSE2:` with format 2, made by Launcher 1.0.2.4) is not compared: the launcher
+  says it was made by an older version of the app, and the one who has it updates the app and sends the new code.
 - **Built:** `src/rusemod/lock.py`, tested in `tests/test_lock.py` and `tests/test_w7_code.py`. Reading a code forgives
   spaces, lower case, dashes, and I / L / O typed for 1 / 0.
 
@@ -2079,6 +2088,8 @@ No server needed. A join code carries the copy's fingerprint and, to say what di
 3. **(2026-12-17) The join code is made from the copy as it is finally written.** Only the fingerprint decides; the
    game build, the mods and their order no longer go in. Looks files and the game's language file are left out, and
    every counted file is read at every build.
+4. **(2026-12-18) The game's version and Steam branch are in the code again,** beside the fingerprint and not in it, so
+   Compare can say that two players have different versions of the game. The copy takes only the game's own files.
 
 ## 13. Older `.rmod` mods
 

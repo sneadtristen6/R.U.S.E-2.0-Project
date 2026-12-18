@@ -110,6 +110,9 @@ prossimo aggiornamento.
 | "unable to get issuer certificate" o «questo PC non si fida del certificato di sicurezza del sito» quando installi mod | Prendi il Launcher 0.4.8.9 o più recente (Passo 1), oppure scarica la mod nel browser e usa **Aggiungi un file di mod…**; vedi [[Quando qualcosa va storto|Quando-qualcosa-va-storto]]. |
 | Il gioco parte senza le mie mod | Avvialo con **Gioca** nel Launcher, non da Steam. |
 | Gli amici non riescono a entrare nella mia partita | Tutti devono avere le stesse mod nello stesso ordine: [[Giocare con gli amici|Giocare-con-gli-amici]]. |
+| «GIOCA aspetta: queste mod eseguono script dentro il gioco» | Clicca **Mi fido di questa mod** accanto a ogni mod, solo se ti fidi di chi l'ha fatta. |
+| «Gioca si è fermato su … errore/i nei mod del set» | L'elenco nomina la mod. Togli la spunta o aggiornala, premi di nuovo **Gioca** e avvisa chi l'ha fatta. |
+| Un codice di errore, come `PLAY-05` | [[Codici di errore|Error-Codes]] dice che cosa significa. |
 | Qualsiasi altra cosa | [[Quando qualcosa va storto|Quando-qualcosa-va-storto]], oppure chiedi nelle [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions) o sul [Discord](https://discord.gg/h54t5baNsC). |
 
 ## Linux e Steam Deck (tramite Proton)

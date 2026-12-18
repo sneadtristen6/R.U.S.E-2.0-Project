@@ -42,6 +42,13 @@ A partir de ahora, todo lo que cambies se guarda en este mod, nunca en el juego.
 > Si en su lugar aparece una barra roja bajo la cabecera, la comprobación del mod ha encontrado un error en un archivo
 > de tu mod. Consulta [[Cuando algo sale mal|Cuando-algo-sale-mal]].
 
+## Si Probar en el juego se detiene
+
+- **«La prueba se detuvo por … error(es) en tus mods»:** cada error está en la lista, con un botón que lo corrige cuando lo hay. Corrígelo ahí y prueba de nuevo.
+- **R.U.S.E. sigue abierto desde la última prueba:** cierra el juego y prueba de nuevo. Si no lo ves, **Solucionar problemas** lo encuentra.
+- **El juego se cierra solo:** deshaz tu último cambio y prueba de nuevo, para ver si era ese.
+- **Un código de error como `BLD-218`, u otra cosa:** [[Códigos de error|Error-Codes]] y [[Cuando algo sale mal|Cuando-algo-sale-mal]].
+
 ## Adónde ir después
 
 - Más sobre unidades: [[Editar unidades|Editar-unidades]]

@@ -69,6 +69,13 @@ fare tutto ciò che può fare il gioco, quindi installali solo da autori di cui 
 - Scrivi nel tuo post di quali altre mod ha bisogno la tua o con quali va in conflitto.
 - Cita le persone sul cui lavoro costruisci.
 
+## Se Prova in gioco si ferma
+
+- **«Il test si è fermato su … errore/i nei tuoi mod»:** ogni errore è nell'elenco, con un pulsante che lo corregge dove c'è. Correggilo lì e prova di nuovo.
+- **R.U.S.E. è ancora aperto dall'ultima prova:** chiudi il gioco e prova di nuovo. Se non lo vedi, **Risoluzione problemi** lo trova.
+- **Il gioco si chiude da solo:** annulla la tua ultima modifica e prova di nuovo, per vedere se era quella.
+- **Un codice di errore come `BLD-218`, o altro:** [[Codici di errore|Error-Codes]] e [[Quando qualcosa va storto|Quando-qualcosa-va-storto]].
+
 ---
 
 [[Manuale da campo|Manuale-da-campo]] · [[English|Export-and-Share]]

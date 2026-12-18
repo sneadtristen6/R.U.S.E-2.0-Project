@@ -108,6 +108,13 @@ loro modelli; le loro dimensioni. Non ancora provato: i cannoni
 trainati (l'importatore non riesce ancora ad adattarli, quindi mostrano il modello dell'unità di partenza), e se il gioco
 conta il tempo di ricerca in secondi.
 
+## Se Prova in gioco si ferma
+
+- **«Il test si è fermato su … errore/i nei tuoi mod»:** ogni errore è nell'elenco, con un pulsante che lo corregge dove c'è. Correggilo lì e prova di nuovo.
+- **R.U.S.E. è ancora aperto dall'ultima prova:** chiudi il gioco e prova di nuovo. Se non lo vedi, **Risoluzione problemi** lo trova.
+- **Il gioco si chiude da solo:** annulla la tua ultima modifica e prova di nuovo, per vedere se era quella.
+- **Un codice di errore come `BLD-218`, o altro:** [[Codici di errore|Error-Codes]] e [[Quando qualcosa va storto|Quando-qualcosa-va-storto]].
+
 ---
 
 [[Manuale da campo|Manuale-da-campo]] · [[English|Units-From-Other-Eras]]

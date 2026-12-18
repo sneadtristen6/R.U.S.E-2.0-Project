@@ -76,6 +76,8 @@ inicia por su cuenta una copia rápida de prueba, para comprobar tu trabajo sobr
 |---|---|
 | Una barra roja bajo la cabecera del Studio; el juego empieza sin mis cambios; un cierre inesperado | [[Cuando algo sale mal|Cuando-algo-sale-mal]] |
 | Las aplicaciones dicen que mi copia de R.U.S.E. no está confirmada | [[Cuando algo sale mal|Cuando-algo-sale-mal]] |
+| Mi amigo y yo tenemos códigos distintos en **Comprobación multijugador** | [[Jugar con amigos|Jugar-con-amigos]], y [[Cómo leer un código de Comprobación multijugador|Leer-un-código-de-partida]] |
+| Una aplicación se detuvo con un código de error o un mensaje que no entiendo | [[Cuando algo sale mal|Cuando-algo-sale-mal]], y [[Códigos de error|Error-Codes]] |
 | He encontrado un error | [[Informar de un error|Informar-de-un-error]] |
 | Tengo una pregunta que el manual no responde | [[Hacer una pregunta|Hacer-una-pregunta]] |
 

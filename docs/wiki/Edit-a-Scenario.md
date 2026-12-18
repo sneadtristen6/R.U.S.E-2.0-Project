@@ -122,4 +122,11 @@ A new Operation or campaign chapter can play its own mission, with goals, events
 > Which starting point belongs to each lobby player in a battle is still being tested. Tell us what you find in
 > [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions).
 
+## If Test in game stops
+
+- **"The test stopped on … mistake(s) in your mods":** each mistake is listed, with a button that fixes it where there is one. Fix it there and test again.
+- **R.U.S.E. is still running from the last test:** close the game and test again. If you can't see it, **Troubleshoot** finds it.
+- **The game closes by itself:** undo your last change and test again, to see whether that change did it.
+- **An error code like `BLD-218`, or something else:** [[Error codes|Error-Codes]] and [[When something goes wrong|When-Something-Goes-Wrong]].
+
 **Next:** [[Export and share|Export-and-Share]]

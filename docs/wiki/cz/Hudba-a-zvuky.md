@@ -84,6 +84,13 @@ Viděno ve hře: zvuky a animace RUSE Decoy (Studio 0.9.8.8), skladba hlavní na
 skladby do nich přidané a repliky jednotky. Zatím nevyzkoušeno: zvuk na pozadí mapy a seznam hudby lstí (známo z toho,
 jak hra funguje). Chybové zprávy RUSE Decoy jsou zatím jen anglicky.
 
+## Když se Vyzkoušet ve hře zastaví
+
+- **„Test se zastavil na … chybě/chybách ve vašich modech“:** každá chyba je v seznamu, s tlačítkem, které ji opraví, pokud takové je. Opravte ji tam a vyzkoušejte to znovu.
+- **R.U.S.E. ještě běží z posledního testu:** zavřete hru a vyzkoušejte to znovu. Když ji nevidíte, najde ji **Řešení potíží**.
+- **Hra se sama zavře:** vraťte poslední změnu a vyzkoušejte to znovu, abyste viděli, jestli to byla ona.
+- **Kód chyby, například `BLD-218`, nebo něco jiného:** [[Chybové kódy|Error-Codes]] a [[Když se něco pokazí|Když-se-něco-pokazí]].
+
 ---
 
 [[Polní příručka|Polní-příručka]] · [[English|Music-and-Sounds]]

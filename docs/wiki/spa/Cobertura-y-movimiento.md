@@ -43,6 +43,13 @@ Dos capas invisibles deciden cómo se juega un mapa: la **cobertura** (dónde se
 Las unidades planean su ruta rodeando el terreno bloqueado. Los edificios que colocas también bloquean a las unidades
 (ver [[Colocar edificios y árboles|Colocar-edificios-y-árboles]]).
 
+## Si Probar en el juego se detiene
+
+- **«La prueba se detuvo por … error(es) en tus mods»:** cada error está en la lista, con un botón que lo corrige cuando lo hay. Corrígelo ahí y prueba de nuevo.
+- **R.U.S.E. sigue abierto desde la última prueba:** cierra el juego y prueba de nuevo. Si no lo ves, **Solucionar problemas** lo encuentra.
+- **El juego se cierra solo:** deshaz tu último cambio y prueba de nuevo, para ver si era ese.
+- **Un código de error como `BLD-218`, u otra cosa:** [[Códigos de error|Error-Codes]] y [[Cuando algo sale mal|Cuando-algo-sale-mal]].
+
 **Siguiente:** [[Trazar carreteras|Trazar-carreteras]]
 
 ---

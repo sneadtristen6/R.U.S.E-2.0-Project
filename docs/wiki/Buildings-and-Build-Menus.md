@@ -73,3 +73,10 @@ that view. See [[Import a model|Import-a-Model]] for models in general.
 Seen: the board's changes (units added, moved, taken out, researched from another), a copied building, a building with
 units of its own and its tab on the build bar, a second and third one with the game patch, and a building's own model
 and picture.
+
+## If Test in game stops
+
+- **"The test stopped on … mistake(s) in your mods":** each mistake is listed, with a button that fixes it where there is one. Fix it there and test again.
+- **R.U.S.E. is still running from the last test:** close the game and test again. If you can't see it, **Troubleshoot** finds it.
+- **The game closes by itself:** undo your last change and test again, to see whether that change did it.
+- **An error code like `BLD-218`, or something else:** [[Error codes|Error-Codes]] and [[When something goes wrong|When-Something-Goes-Wrong]].

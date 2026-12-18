@@ -35,3 +35,10 @@ way to give it its own units back. Seen in the game (Italy's units hidden, China
 Seen (Italy made China): the new name in the lobby's nation list, the new flag beside the player's name in a match, no
 crash. The lobby's own nation button draws its flags inside the game's menu file, so it still shows the game's flag.
 Not seen yet: the new flag on the loading screen and in replays.
+
+## If Test in game stops
+
+- **"The test stopped on … mistake(s) in your mods":** each mistake is listed, with a button that fixes it where there is one. Fix it there and test again.
+- **R.U.S.E. is still running from the last test:** close the game and test again. If you can't see it, **Troubleshoot** finds it.
+- **The game closes by itself:** undo your last change and test again, to see whether that change did it.
+- **An error code like `BLD-218`, or something else:** [[Error codes|Error-Codes]] and [[When something goes wrong|When-Something-Goes-Wrong]].
