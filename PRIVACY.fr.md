@@ -2,6 +2,8 @@
 
 Ceci est le même texte que RUSE Studio et RUSE Launcher montrent au premier démarrage. Il est ici pour que chacun puisse le lire, y compris les joueurs qui n'utilisent pas les applications.
 
+Un point est plus récent que ce texte : à partir du Launcher 1.0.2.5 (décembre 2026), un code de partie contient aussi le numéro de build Steam du jeu et la branche Steam sur laquelle se trouve votre jeu (comme « public »), seulement pour dire ce qui diffère.
+
 Version 6, en vigueur à partir de la version 1.0 des applications (décembre 2026)
 
 ## Nouveautés de la version 6

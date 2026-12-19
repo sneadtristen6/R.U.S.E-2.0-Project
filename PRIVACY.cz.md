@@ -2,6 +2,8 @@
 
 Toto je stejný text, který RUSE Studio a RUSE Launcher ukazují při prvním spuštění. Je tady, aby si ho mohl přečíst kdokoli, i hráči, kteří aplikace nepoužívají.
 
+Jedna věc je novější než tento text: od Launcheru 1.0.2.5 (prosinec 2026) obsahuje kód hry také číslo sestavení hry ve službě Steam a větev Steamu, na které je vaše hra (například „public“), jen aby řekl, co se liší.
+
 Verze 6, platná od verze 1.0 aplikací (prosinec 2026)
 
 ## Co je nového ve verzi 6

@@ -2,6 +2,8 @@
 
 To ten sam tekst, który RUSE Studio i RUSE Launcher pokazują przy pierwszym uruchomieniu. Jest tutaj, aby każdy mógł go przeczytać, także gracze, którzy nie używają aplikacji.
 
+Jedna rzecz jest nowsza niż ten tekst: od Launchera 1.0.2.5 (grudzień 2026) kod dołączenia zawiera też numer kompilacji gry na Steamie i gałąź Steam, na której jest twoja gra (na przykład „public”), tylko po to, by powiedzieć, co się różni.
+
 Wersja 6, obowiązuje od wersji 1.0 aplikacji (grudzień 2026)
 
 ## Co nowego w wersji 6

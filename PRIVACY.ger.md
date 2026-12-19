@@ -2,6 +2,8 @@
 
 Das ist derselbe Text, den RUSE Studio und RUSE Launcher bei ihrem ersten Start zeigen. Er steht hier, damit ihn jeder lesen kann, auch Spieler, die die Apps nicht nutzen.
 
+Eines ist neuer als dieser Text: Ab Launcher 1.0.2.5 (Dezember 2026) enthält ein Beitrittscode auch die Steam-Build-Nummer des Spiels und den Steam-Zweig, auf dem dein Spiel ist (etwa „public“), nur um zu sagen, was abweicht.
+
 Version 6, gültig ab Version 1.0 der Apps (Dezember 2026)
 
 ## Was in Version 6 neu ist

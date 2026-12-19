@@ -2,6 +2,8 @@
 
 Este es el mismo texto que RUSE Studio y RUSE Launcher muestran en su primer inicio. Está aquí para que cualquiera pueda leerlo, incluidos los jugadores que no usan las aplicaciones.
 
+Una cosa es más reciente que este texto: desde el Launcher 1.0.2.5 (diciembre de 2026), un código de partida contiene también el número de compilación del juego en Steam y la rama de Steam en la que está tu juego (como «public»), solo para decir qué difiere.
+
 Versión 6, en vigor desde la versión 1.0 de las aplicaciones (diciembre de 2026)
 
 ## Novedades de la versión 6

@@ -2,6 +2,8 @@
 
 This is the same text RUSE Studio and RUSE Launcher show at their first start. It's here so anyone can read it, including players who don't use the apps.
 
+One thing is newer than this text: from Launcher 1.0.2.5 (December 2026), a join code also holds the game's Steam build number and the Steam branch your game is on (like "public"), only to say what differs.
+
 Version 6, effective from release 1.0 of the apps (December 2026)
 
 ## What's new in version 6
