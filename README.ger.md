@@ -2,6 +2,8 @@
 
 # R.U.S.E. 2.0: Mods und Mod-Manager
 
+**[RuseMods.com](https://rusemods.com/)** · Anleitungen und Demos auf Englisch
+
 **RUSE Launcher ist ein kostenloser RUSE-Mod-Manager für R.U.S.E. (2010).** Teile seiner Engine, RUSE Depot, sind in Lean geschrieben, bestimmte Regeln sind bewiesen, und ausgewählte Kartenraster und Geländehöhen wurden Byte für Byte mit den Dateien des Spiels verglichen.
 
 **Bau das Schlachtfeld, dann kämpf darauf: zwei kostenlose Apps, um Mods für R.U.S.E. (2010) zu spielen und zu machen.**

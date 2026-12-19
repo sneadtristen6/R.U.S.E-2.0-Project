@@ -1,10 +1,14 @@
 <div align="center">
 
-# R.U.S.E. 2.0: mods and mod manager
+# R.U.S.E. 2.0 | Mod Manager and Map Editor
 
-**RUSE Launcher is a free RUSE mod manager for R.U.S.E. (2010).** Its engine, RUSE Depot, has parts written in Lean with specific rules proven, and selected map grids and terrain heights were compared byte for byte with the game's files.
+**[RuseMods.com](https://rusemods.com/)** · [Install mods](https://rusemods.com/install-and-play) · [Browse mods](https://rusemods.com/mods) · [Make a map](https://rusemods.com/make-a-new-map) · [Try both apps in your browser](https://rusemods.com/demo)
 
-**Build the battlefield, then fight on it: two free apps to play and make mods for R.U.S.E. (2010).**
+[**RUSE Launcher**](https://rusemods.com/ruse-launcher) is a free mod manager for R.U.S.E. (2010). Pick your mods, put them in a set and press **Play**.
+
+[**RUSE Studio**](https://rusemods.com/ruse-studio) lets you change a unit, build a map or make a mission. Press **Test in game** to try it in R.U.S.E.
+
+Both Windows apps are part of a free fan project. You’ll need R.U.S.E. on Steam to play.
 
 **English** · [Français](README.fr.md) · [Deutsch](README.ger.md) · [Italiano](README.ita.md) · [Español](README.spa.md) · [Polski](README.pol.md) · [Русский](README.ru.md) · [Čeština](README.cz.md) · [日本語](README.jpn.md) · [简体中文](README.sc.md) · [فارسی](README.fa.md)
 
@@ -24,14 +28,14 @@
       <b>RUSE Studio</b><br>
       Change any unit, make new ones, build maps from a blank sheet, then press <b>Test in game</b>.<br><br>
       <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe"><img src=".github/page/download-studio.svg" height="32" alt="Download RUSE Studio"></a><br>
-      <sub>Studio 1.0.2.6 · start with <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Your-First-Mod">Your first mod</a></sub>
+      <sub>Studio 1.0.2.6 · start with <a href="https://rusemods.com/your-first-mod">Your first mod</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>Get mods</h3>
       <b>The mod list</b><br>
       75 community mods. Every one is a row in the Launcher's <b>All mods</b>: tick it and it comes in.<br><br>
-      <a href="https://github.com/sneadtristen6/Ruse-Mods"><img src=".github/page/mod-list.svg" height="32" alt="Open the mod list"></a><br>
-      <sub>75 mods · <a href="https://github.com/sneadtristen6/Ruse-Mods#whats-new">what's new on the list</a></sub>
+      <a href="https://rusemods.com/mods"><img src=".github/page/mod-list.svg" height="32" alt="Open the mod list"></a><br>
+      <sub><a href="https://github.com/sneadtristen6/Ruse-Mods">GitHub catalog</a> · <a href="https://github.com/sneadtristen6/Ruse-Mods#whats-new">What's new</a></sub>
     </td>
   </tr>
 </table>
@@ -172,10 +176,10 @@ What's new in this patch: **[Launcher 1.0.2.5 and Studio 1.0.2.6](docs/community
    of your own (tick the mods you want in **All mods**, then **Add these to a mod set**).
 5. Press **Play**.
 
-Every step, with what to do when something goes wrong: **[Install and play](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Install-and-Play)**.
+Follow the [installation guide](https://rusemods.com/install-and-play) or [look up an error code](https://rusemods.com/error-codes).
 To make mods, get the
 [RUSE Studio 1.0.2.6 installer](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe) and start with
-[Your first mod](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Your-First-Mod).
+[Your first mod](https://rusemods.com/your-first-mod).
 
 </details>
 

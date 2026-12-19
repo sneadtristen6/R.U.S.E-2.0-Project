@@ -2,6 +2,8 @@
 
 # R.U.S.E. 2.0: módy a správce módů
 
+**[RuseMods.com](https://rusemods.com/)** · Návody a ukázky v angličtině
+
 **RUSE Launcher je bezplatný správce módů RUSE pro R.U.S.E. (2010).** Části jeho jádra, RUSE Depot, jsou napsané v Leanu, konkrétní pravidla jsou dokázaná a vybrané mřížky map a výšky terénu byly porovnány bajt po bajtu se soubory hry.
 
 **Postavte bojiště a pak na něm bojujte: dvě bezplatné aplikace na hraní s módy a jejich tvorbu pro R.U.S.E. (2010).**
