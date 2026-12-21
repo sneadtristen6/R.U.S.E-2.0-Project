@@ -48,10 +48,10 @@ gives it in writing, and only for what it names.
 The apps carry libraries, 3D models, data and other works made by others. Each keeps
 its own licence, and nothing in this licence takes away a right those licences give
 you. They are listed, with their makers and licences, in THIRD_PARTY_NOTICES.md,
-which comes with the apps. Two files of the apps' own, blender_open.py and
-blender_menu.py, run inside Blender and are under the GNU General Public License,
-version 3 or any later version (its text is at the end of this file); everything
-else stays under this licence.
+which comes with the apps. Three files of the apps' own, blender_open.py,
+blender_menu.py and blender_model.py, run inside Blender and are under the GNU
+General Public License, version 3 or any later version (its text is at the end of
+this file); everything else stays under this licence.
 
 7. THE GAME
 R.U.S.E. is a game developed and published by Eugen Systems. The apps don't come
@@ -76,8 +76,8 @@ which the apps show at their first start (PRIVACY.md on the project page).
 
 
 ====================================================================================
-THE GNU GENERAL PUBLIC LICENSE, VERSION 3, for blender_open.py and blender_menu.py
-(section 6 above); nothing else in the apps is under it.
+THE GNU GENERAL PUBLIC LICENSE, VERSION 3, for blender_open.py, blender_menu.py and
+blender_model.py (section 6 above); nothing else in the apps is under it.
 ====================================================================================
 
 GNU GENERAL PUBLIC LICENSE
