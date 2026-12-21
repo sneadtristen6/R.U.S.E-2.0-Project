@@ -3490,6 +3490,12 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 - **What it means:** A check in starting the game: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
+### BLD-511
+
+- **The app says:** “a name outside the game's folder”
+- **What it means:** Steam's own list of the game's files names a file outside the game's folder. The apps then treat Steam's record as unreadable: PLAY-30 is the code you see, not this one.
+- **What to do:** Nothing in your mods causes this. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
+
 ## Codes no longer used
 
 Older versions of the apps gave these. Update the apps: the newest version doesn't meet them this way.
