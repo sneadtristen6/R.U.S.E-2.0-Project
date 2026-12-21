@@ -7,7 +7,7 @@ Spiel sehen.
 
 ## 1. RUSE Studio installieren
 
-1. Lade das Installationsprogramm von den [Studio-Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.6)
+1. Lade das Installationsprogramm von den [Studio-Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.7)
    herunter und führ es aus („Der Computer wurde durch Windows geschützt“: **Weitere Informationen**, **Trotzdem ausführen**).
 2. Beim ersten Start liest das Studio die Dateien des Spiels in einen Index ein: ein, zwei Minuten, einmal pro Spiel-Update.
 

@@ -18,15 +18,15 @@
       <h3>プレイ</h3>
       <b>RUSE Launcher</b><br>
       MODセットを選び、使いたい MOD にチェックを入れ、<b>プレイ</b>を押します。Steam のゲームはそのままです。<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe"><img src=".github/page/download-launcher.svg" height="32" alt="RUSE Launcher をダウンロード"></a><br>
-      <sub>Launcher 1.0.2.5 · Windows · Steam 版の R.U.S.E. が必要</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.6/RUSE-Launcher-Setup-1.0.2.6.exe"><img src=".github/page/download-launcher.svg" height="32" alt="RUSE Launcher をダウンロード"></a><br>
+      <sub>Launcher 1.0.2.6 · Windows · Steam 版の R.U.S.E. が必要</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>MOD を作る</h3>
       <b>RUSE Studio</b><br>
       どのユニットでも変更し、新しいユニットを作り、白紙からマップを作って、<b>ゲームでテスト</b>を押します。<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe"><img src=".github/page/download-studio.svg" height="32" alt="RUSE Studio をダウンロード"></a><br>
-      <sub>Studio 1.0.2.6 · まずは<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/はじめてのMOD">はじめてのMOD</a>から</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.7/RUSE-Studio-Setup-1.0.2.7.exe"><img src=".github/page/download-studio.svg" height="32" alt="RUSE Studio をダウンロード"></a><br>
+      <sub>Studio 1.0.2.7 · まずは<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/はじめてのMOD">はじめてのMOD</a>から</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>MOD を手に入れる</h3>
@@ -55,7 +55,7 @@
   </tr>
 </table>
 
-このアップデートの新しい点：**[Launcher 1.0.2.5 と Studio 1.0.2.6](docs/community/release-1.0.2.6.md)**。
+このアップデートの新しい点：**[Launcher 1.0.2.6 と Studio 1.0.2.7](docs/community/release-1.0.2.7.md)**。
 
 ## 以前と今
 
@@ -161,13 +161,13 @@
 <details>
 <summary><b>インストールして遊ぶ（5分）</b></summary>
 
-1. [RUSE Launcher 1.0.2.5 のインストーラー](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe)を入手します。
+1. [RUSE Launcher 1.0.2.6 のインストーラー](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.6/RUSE-Launcher-Setup-1.0.2.6.exe)を入手します。
 2. 実行します。Windows が「Windows によって PC が保護されました」と表示したら、**詳細情報**、次に**実行**を押します。
 3. **RUSE Launcher** を開きます。Steam から R.U.S.E. を自動で見つけます。
 4. 遊び方を選びます。**オリジナル**は手を加えていないゲーム、**R.U.S.E. 2.0** は Conquest モード入りのゲーム、または自分の MODセットです（**すべての MOD** で使いたい MOD にチェックを入れ、**MODセットに追加**を押します）。
 5. **プレイ**を押します。
 
-各手順と、うまくいかないときの対処：**[インストールとプレイ](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/インストールとプレイ)**。MOD を作るなら、[RUSE Studio 1.0.2.6 のインストーラー](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe)を入手し、[はじめてのMOD](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/はじめてのMOD)から始めてください。
+各手順と、うまくいかないときの対処：**[インストールとプレイ](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/インストールとプレイ)**。MOD を作るなら、[RUSE Studio 1.0.2.7 のインストーラー](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.7/RUSE-Studio-Setup-1.0.2.7.exe)を入手し、[はじめてのMOD](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/はじめてのMOD)から始めてください。
 
 </details>
 
@@ -179,7 +179,7 @@
 - **RUSE Launcher、プレイヤー向け。** 遊び方か MODセットを選んで**プレイ**を押すだけです。
 - **RUSE Studio、MOD 制作者向け。** どのユニットでも変更し、独自の 3D モデルで新しいユニットを作り、白紙からマップを作るかゲームのマップを作り変え、**ゲームでテスト**を押します。
 
-2つのアプリはどちらも**バージョン 1.0**（Launcher 1.0.2.5、Studio 1.0.2.6）です。まだ私たちの本格的な正式版ではありません。1.0 の多くは裏側の作業で、ここから先を積み上げる土台です。
+2つのアプリはどちらも**バージョン 1.0**（Launcher 1.0.2.6、Studio 1.0.2.7）です。まだ私たちの本格的な正式版ではありません。1.0 の多くは裏側の作業で、ここから先を積み上げる土台です。
 
 **RUSE Depot、作り直した MOD マネージャー。** Studio と Launcher は Depot を使って MOD 入りのコピーを作ります。見本の MODセットでは、ゲームデータを作る時間が以前よりおよそ3分の1短くなりました。最初のプレイは、Launcher がゲームの別のコピーを用意するあいだ、長くかかることがあります。MOD は `.rdepot` を使い、Launcher は古い `.rmod` ファイルも引き続き取り込み、元のファイルはそのまま残します。Depot にできない変更が MOD にあると、**プレイ**はその MOD と変更の名前を示し、**この MOD なしでプレイ**を提案します。
 
@@ -293,10 +293,10 @@ R.U.S.E. 2.0 は私の初めてのMOD プロジェクトで、空いた時間で
 <details>
 <summary><b>状況とドキュメント</b></summary>
 
-[![Launcher のリリース](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.5/RUSE-Launcher-Setup-1.0.2.5.exe)
-[![Studio のリリース](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.6/RUSE-Studio-Setup-1.0.2.6.exe)
+[![Launcher のリリース](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.2.6/RUSE-Launcher-Setup-1.0.2.6.exe)
+[![Studio のリリース](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.2.7/RUSE-Studio-Setup-1.0.2.7.exe)
 
-**Launcher** はプレイヤー向け（最新：1.0.2.5） &middot; **Studio** は MOD 制作者向け（最新：1.0.2.6） &middot; Windows &middot; Steam 版の R.U.S.E. が必要
+**Launcher** はプレイヤー向け（最新：1.0.2.6） &middot; **Studio** は MOD 制作者向け（最新：1.0.2.7） &middot; Windows &middot; Steam 版の R.U.S.E. が必要
 
 **[マニュアル（wiki）](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot; **[ディスカッション](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot; **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[協力する](CONTRIBUTING.md)** &middot; **[行動規範](CODE_OF_CONDUCT.md)** &middot; [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md)：MOD にできることのすべてを、ファイルごとに。
 

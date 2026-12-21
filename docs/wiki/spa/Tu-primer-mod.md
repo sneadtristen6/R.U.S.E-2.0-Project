@@ -6,7 +6,7 @@ Un recorrido completo: instala el Studio, crea un mod que hace que el M4 Sherman
 
 ## 1. Instala RUSE Studio
 
-1. Descarga el instalador desde las [versiones del Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.6)
+1. Descarga el instalador desde las [versiones del Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.7)
    y ejecútalo («Windows protegió su PC»: **Más información**, **Ejecutar de todas formas**).
 2. El primer arranque lee los archivos del juego en un índice: un minuto o dos, una vez por cada actualización del
    juego.

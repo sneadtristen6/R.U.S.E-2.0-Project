@@ -11,9 +11,9 @@ strony).
 
 ## Krok 1: Pobierz Launcher
 
-1. Otwórz stronę [wydań launchera](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.5).
-2. To *RUSE Launcher 1.0.2.5*, najnowszy Launcher.
-3. Przewiń w dół do **Assets** pod nim i kliknij **RUSE-Launcher-Setup-1.0.2.5.exe** (numer wersji się zmienia; weź plik
+1. Otwórz stronę [wydań launchera](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.6).
+2. To *RUSE Launcher 1.0.2.6*, najnowszy Launcher.
+3. Przewiń w dół do **Assets** pod nim i kliknij **RUSE-Launcher-Setup-1.0.2.6.exe** (numer wersji się zmienia; weź plik
    `.exe`, który zaczyna się od `RUSE-Launcher-Setup`). Twoja przeglądarka go pobierze.
 
 Pozostałe pliki (`RUSE-Launcher-notes.json`, *Source code*) nie są potrzebne.
@@ -124,9 +124,9 @@ gry i zamknij je, by zamknąć aplikację. Jeszcze nie testowane na Linuksie: na
 
 ## Tworzenie modów: RUSE Studio
 
-1. Otwórz stronę [wydań Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.6). To
-   *RUSE Studio 1.0.2.6*, najnowsze Studio.
-2. W **Assets** kliknij **RUSE-Studio-Setup-1.0.2.6.exe** (najnowsza wersja) i uruchom go jak w kroku 2.
+1. Otwórz stronę [wydań Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.7). To
+   *RUSE Studio 1.0.2.7*, najnowsze Studio.
+2. W **Assets** kliknij **RUSE-Studio-Setup-1.0.2.7.exe** (najnowsza wersja) i uruchom go jak w kroku 2.
 3. Uruchom **RUSE Studio**, potem postępuj według [[Twój pierwszy mod|Twój-pierwszy-mod]] (10 minut).
 
 **Dalej:** [[Gra ze znajomymi|Gra-ze-znajomymi]]

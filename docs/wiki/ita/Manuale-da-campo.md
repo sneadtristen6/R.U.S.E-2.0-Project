@@ -6,9 +6,9 @@ Guide passo passo per **RUSE Launcher** e **RUSE Studio**. Per sapere cos'è il 
 ## Sei nuovo? Inizia da qui
 
 - **Per giocare con le mod:** [[Installare e giocare|Installare-e-giocare]]. Scarica **RUSE-Launcher-Setup** dalle
-  [release del launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.5), avvialo, apri **RUSE
+  [release del launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.6), avvialo, apri **RUSE
   Launcher**, spunta le mod che vuoi in **Tutte le mod**, premi **Aggiungi a un set di mod**, poi **Gioca**. Cinque minuti.
-- **Per creare mod:** installa **RUSE Studio** (dalla sua [pagina di release](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.6)), poi [[La tua prima mod|La-tua-prima-mod]].
+- **Per creare mod:** installa **RUSE Studio** (dalla sua [pagina di release](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.7)), poi [[La tua prima mod|La-tua-prima-mod]].
 - **Bloccato?** [[Quando qualcosa va storto|Quando-qualcosa-va-storto]], oppure chiedi sul
   [Discord](https://discord.gg/h54t5baNsC).
 - **La tua copia:** entrambe le app funzionano solo con una copia di R.U.S.E. che possiedi su Steam. Una copia in scatola

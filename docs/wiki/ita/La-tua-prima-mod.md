@@ -6,7 +6,7 @@ Una guida completa: installa lo Studio, crea una mod che fa costare $1 l'M4 Sher
 
 ## 1. Installa RUSE Studio
 
-1. Scarica il programma di installazione dalle [release dello Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.6)
+1. Scarica il programma di installazione dalle [release dello Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.7)
    ed eseguilo («Windows ha protetto il PC»: **Ulteriori informazioni**, **Esegui comunque**).
 2. Il primo avvio legge i file del gioco in un indice: un minuto o due, una volta per ogni aggiornamento del gioco.
 

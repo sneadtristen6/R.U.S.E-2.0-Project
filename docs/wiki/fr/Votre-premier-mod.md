@@ -6,7 +6,7 @@ Un guide complet : installer le Studio, faire un mod où le M4 Sherman coûte 1 
 
 ## 1. Installer RUSE Studio
 
-1. Téléchargez l'installateur depuis les [versions du Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.6)
+1. Téléchargez l'installateur depuis les [versions du Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.7)
    et lancez-le (« Windows a protégé votre ordinateur » : **Informations complémentaires**, **Exécuter quand même**).
 2. Le premier démarrage lit les fichiers du jeu dans un index : une minute ou deux, une fois par mise à jour du jeu.
 

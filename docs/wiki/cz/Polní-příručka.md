@@ -6,9 +6,9 @@ Návody krok za krokem pro **RUSE Launcher** a **RUSE Studio**. Co je to za proj
 ## Jste tu noví? Začněte tady
 
 - **Chcete hrát mody:** [[Instalace a hraní|Instalace-a-hraní]]. Stáhněte **RUSE-Launcher-Setup** z
-  [vydání launcheru](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.5), spusťte ho, otevřete **RUSE
+  [vydání launcheru](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/launcher-v1.0.2.6), spusťte ho, otevřete **RUSE
   Launcher**, zaškrtněte módy ve **Všechny módy**, stiskněte **Přidat do sady módů** a pak **Hrát**. Pět minut.
-- **Chcete dělat mody:** nainstalujte **RUSE Studio** (ze [stránky jeho vydání](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.6)), pak [[Váš první mod|Váš-první-mod]].
+- **Chcete dělat mody:** nainstalujte **RUSE Studio** (ze [stránky jeho vydání](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.7)), pak [[Váš první mod|Váš-první-mod]].
 - **Nevíte si rady?** [[Když se něco pokazí|Když-se-něco-pokazí]], nebo se zeptejte na
   [Discordu](https://discord.gg/h54t5baNsC).
 - **Vaše kopie:** obě aplikace fungují jen s kopií R.U.S.E., kterou vlastníte na Steamu. Krabicová kopie z doby, kdy

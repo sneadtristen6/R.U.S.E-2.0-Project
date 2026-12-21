@@ -7,7 +7,7 @@ to ve hře.
 
 ## 1. Nainstalujte RUSE Studio
 
-1. Stáhněte instalátor z [vydání Studia](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.6)
+1. Stáhněte instalátor z [vydání Studia](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.7)
    a spusťte ho („Systém Windows ochránil váš počítač“: **Další informace**, **Přesto spustit**).
 2. První spuštění načte soubory hry do indexu: minutu nebo dvě, jednou po každé aktualizaci hry.
 

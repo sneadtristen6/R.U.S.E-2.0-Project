@@ -6,7 +6,7 @@
 
 ## 1. RUSE Studio をインストールする
 
-1. [Studio のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.6)からインストーラーをダウンロードして実行します（「Windows によって PC が保護されました」と出たら **詳細情報**、**実行**）。
+1. [Studio のリリース](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/studio-v1.0.2.7)からインストーラーをダウンロードして実行します（「Windows によって PC が保護されました」と出たら **詳細情報**、**実行**）。
 2. 最初の起動では、ゲームのファイルを読み込んで索引を作ります。1～2分かかり、ゲームの更新ごとに1回だけです。
 
 ## 2. MODを作る
