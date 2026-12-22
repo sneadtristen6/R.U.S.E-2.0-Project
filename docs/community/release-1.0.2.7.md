@@ -19,6 +19,11 @@ quiet.
 **Play follows your language at once.** Pick another language in Settings and the Play button changes with it right
 away, not only after you close Settings.
 
+**Open in Blender works again in the Studio.** In an installed Studio, Open in Blender on a model or a squad showed only a
+grey cube. Now Blender opens with your model or your soldiers, ready to change. A squad also opens much faster, and the
+message stays on the page until Blender is there. When you bring your changes back, the big 3D view shows the soldiers
+you changed, side by side with the others.
+
 In the Studio, **Settings shows your username** again. The box was always empty, though your name was kept. The **?
 help** is back on a unit's Weapons rows, its Upgrade rows and an ammunition's weapon class numbers, like on every other
 row.
