@@ -14,7 +14,8 @@ Operations. To add a nation beside the seven, see the next part.
 
 It is a whole copy, with every unit, building and card. Up to 9 can be added, 16 with the game's seven. Only one mod of a
 set can add nations, and only the last added one can be taken out. **Ruse cards**, on the same tab, says which ruses each
-nation gets, and makes cards of your own: up to 8 effects a card, up to 3 own cards a nation.
+nation gets, and makes cards of your own: up to 8 effects a card, up to 3 own cards a nation. Known bug in 1.0.3.0: more
+than 2 effects on one card can go wrong in a match, so keep it to 2 for now.
 
 ## Its name and flag
 

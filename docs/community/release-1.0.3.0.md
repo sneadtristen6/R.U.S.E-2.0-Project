@@ -16,6 +16,8 @@ from, and give it a title, a picture and a price. Each nation has room for up to
 turned on or off nation by nation too. Played so far: an added nation against the computer, and an own card that pays
 $1,000. If another effect doesn't do what its card says, tell us.
 
+**Known bug:** more than 2 effects stacked on one card can go wrong in a match. Keep it to 2 for now, we're working on it.
+
 **A ring that fills up.** Play and Test in game now show how far the build is, with a percentage and the step it is at.
 
 The Launcher's update is a required one: it installs by itself the next time you open the Launcher, and Play waits until
