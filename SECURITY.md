@@ -8,7 +8,7 @@ modded copy since Launcher 0.4.8.10 and Studio 0.9.8.10.
 
 Only the newest release of each app gets security fixes. Each app offers its updates when it starts, once its terms are
 accepted, so staying up to date is one click, and an update that matters to everyone can be marked required: the apps
-then install it by themselves, but only an update that carries our signature. Both apps are at version 1.0 (Launcher 1.0.2.6, Studio 1.0.2.7);
+then install it by themselves, but only an update that carries our signature. Both apps are at version 1.0 (Launcher 1.0.3.0, Studio 1.0.3.0);
 Conquest Mode in them is in alpha.
 
 ## Report a security problem

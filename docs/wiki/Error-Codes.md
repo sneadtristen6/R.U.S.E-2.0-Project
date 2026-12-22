@@ -3496,6 +3496,102 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 - **What it means:** Steam's own list of the game's files names a file outside the game's folder. The apps then treat Steam's record as unreadable: PLAY-30 is the code you see, not this one.
 - **What to do:** Nothing in your mods causes this. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
 
+### BLD-512
+
+- **The app says:** (none of its own: the app says the words of the error it happened with)
+- **What it means:** A mod's ruses.toml has a mistake.
+- **What to do:** If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-513
+
+- **The app says:** (the name of what it found and the problem, in the build's own words)
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-514
+
+- **The app says:** “The ruse cards' scripts can't be added: …”
+- **What it means:** A check in building the mods into the game's files: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-515
+
+- **The app says:** “The game has no … or …, so the ruse cards' scripts can't go in: build without the mods that have a ruses.toml.”
+- **What it means:** A check in building the mods into the game's files: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-516
+
+- **The app says:** “there's no nation …: the game has …, 0 to …”
+- **What it means:** A check in nations: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-517
+
+- **The app says:** “…: effect … (…): the game and the mods have no unit …”
+- **What it means:** A check in effects: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-518
+
+- **The app says:** “…: no game card … (the cards are …)”
+- **What it means:** A check in ruses: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-519
+
+- **The app says:** “…: position is a whole number, 0 to 999 (the game's own cards: 5 to 100)”
+- **What it means:** A check in ruses: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-520
+
+- **The app says:** “…: look names a card the game's bar shows (…)”
+- **What it means:** A check in ruses: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-521
+
+- **The app says:** “the added nations: …”
+- **What it means:** A check in addednations: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-522
+
+- **The app says:** “added nations are taken in by rusemod.build.build_and_write, not by build_pack alone”
+- **What it means:** A check in addednations: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-523
+
+- **The app says:** “…: the nations it adds: …”
+- **What it means:** A check in building the mods into the game's files: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-524
+
+- **The app says:** “this app's own files … are missing, and ruse cards do nothing in a match without them: install the app again, or build without the mods that have a ruses.toml”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-525
+
+- **The app says:** “… both add nations, and both begin at number …: take one of them out”
+- **What it means:** A check in morenations: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-526
+
+- **The app says:** “the added nations' tables, pictures and scripts aren't in this build: the apps' build goes another way now”
+- **What it means:** A check in morenations: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-527
+
+- **The app says:** “this copy would have added nations in its data and the game's own program, which stops at their numbers: nothing was written”
+- **What it means:** A check in morenations: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
 ## Codes no longer used
 
 Older versions of the apps gave these. Update the apps: the newest version doesn't meet them this way.

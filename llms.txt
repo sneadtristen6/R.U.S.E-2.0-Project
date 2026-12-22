@@ -4,7 +4,7 @@
 > take apart or reuse the apps or their internals. See [Third-party notices](THIRD_PARTY_NOTICES.md) for components
 > covered by their own terms.
 >
-> A fan-made modding platform for R.U.S.E. (2010), version 1.0 (Launcher 1.0.2.6, Studio 1.0.2.7): RUSE Studio makes units, maps and mods and tests them
+> A fan-made modding platform for R.U.S.E. (2010), version 1.0 (Launcher 1.0.3.0, Studio 1.0.3.0): RUSE Studio makes units, maps and mods and tests them
 > in the game; RUSE Launcher plays them, with two plays (Vanilla, the untouched game, and R.U.S.E. 2.0, with Conquest
 > Mode in alpha). Mods are built by RUSE Depot, the apps' own mod manager. Neither app ever changes the game's own folder.
 
@@ -17,7 +17,7 @@ it without owning it (the game's files handed out, Steam emulators, the apps' ch
 - [ai/START-HERE.md](ai/START-HERE.md): start here
 - [README.md](README.md): the project, downloads, credits
 - [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md): everything a mod can do, file by file
-- [Release notes](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases): what changed in each version (newest: RUSE Launcher 1.0.2.6 and RUSE Studio 1.0.2.7)
+- [Release notes](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases): what changed in each version (newest: RUSE Launcher 1.0.3.0 and RUSE Studio 1.0.3.0)
 - [docs/community/roadmap.md](docs/community/roadmap.md): what's planned
 - [Field manual (wiki)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki); [Import a model](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Import-a-Model): a new unit's own 3D model from Blender or any 3D tool; [Units from other eras](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Units-From-Other-Eras): 366 units from WWI to today; [Make a nation into another](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Make-a-Nation); [Music and sounds](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Music-and-Sounds); [Economy, AI and more](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Economy-AI-and-More)
 - [Era units release](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/tag/era-units): the era units' models (the Studio downloads them) and every maker's credit

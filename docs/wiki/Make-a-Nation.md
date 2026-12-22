@@ -3,8 +3,18 @@
 > **For:** modders · **You need:** RUSE Studio 0.9.8.1 or later and a mod · **Takes:** a few minutes
 
 The **Nations** tab gives one of the game's seven nations a new name and flag, to make it another nation: China in
-Italy's place, say. The game keeps seven nations: the one you change keeps its place in the lobby, its build menus,
-and its campaign chapters and Operations.
+Italy's place, say. The one you change keeps its place in the lobby, its build menus, and its campaign chapters and
+Operations. To add a nation beside the seven, see the next part.
+
+## Add a new nation (Studio 1.0.3.0 or later)
+
+1. Open **Nations**, then **Names and flags**, and find **Nations this mod adds**.
+2. Pick the nation to copy, a name and a colour, and click **Add nation**.
+3. Click **Test in game**: it stands in the lobby beside the seven.
+
+It is a whole copy, with every unit, building and card. Up to 9 can be added, 16 with the game's seven. Only one mod of a
+set can add nations, and only the last added one can be taken out. **Ruse cards**, on the same tab, says which ruses each
+nation gets, and makes cards of your own: up to 8 effects a card, up to 3 own cards a nation.
 
 ## Its name and flag
 

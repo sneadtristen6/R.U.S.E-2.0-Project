@@ -28,8 +28,8 @@ body:
     id: version
     attributes:
       label: Version
-      description: The app shows it beside its name, top left (for example v1.0.2.6).
-      placeholder: "1.0.2.6"
+      description: The app shows it beside its name, top left (for example v1.0.3.0).
+      placeholder: "1.0.3.0"
     validations:
       required: true
   - type: dropdown

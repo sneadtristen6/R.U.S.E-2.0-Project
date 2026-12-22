@@ -24,7 +24,7 @@ body:
     id: app
     attributes:
       label: Which app and version
-      placeholder: RUSE Launcher 1.0.2.6
+      placeholder: RUSE Launcher 1.0.3.0
   - type: dropdown
     id: how
     attributes:
