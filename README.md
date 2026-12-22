@@ -33,7 +33,7 @@ Both Windows apps are part of a free fan project. You’ll need R.U.S.E. on Stea
     <td width="33%" valign="top" align="center">
       <h3>Get mods</h3>
       <b>The mod list</b><br>
-      75 community mods. Every one is a row in the Launcher's <b>All mods</b>: tick it and it comes in.<br><br>
+      76 community mods. Every one is a row in the Launcher's <b>All mods</b>: tick it and it comes in.<br><br>
       <a href="https://rusemods.com/mods"><img src=".github/page/mod-list.svg" height="32" alt="Open the mod list"></a><br>
       <sub><a href="https://github.com/sneadtristen6/Ruse-Mods">GitHub catalog</a> · <a href="https://github.com/sneadtristen6/Ruse-Mods#whats-new">What's new</a></sub>
     </td>
@@ -45,7 +45,7 @@ Both Windows apps are part of a free fan project. You’ll need R.U.S.E. on Stea
 <table>
   <tr>
     <td width="25%" valign="top" align="center"><h2>1.0</h2>Both apps out on 13 December 2026, then <b>completely redesigned</b> on 18 December: Launcher 1.0.2.4, Studio 1.0.2.5</td>
-    <td width="25%" valign="top" align="center"><h2>75</h2>mods on the community list, each a row in the Launcher</td>
+    <td width="25%" valign="top" align="center"><h2>76</h2>mods on the community list, each a row in the Launcher</td>
     <td width="25%" valign="top" align="center"><h2>366</h2>units from the First World War to today: free 3D models, each maker credited</td>
     <td width="25%" valign="top" align="center"><h2>11</h2>languages: the game's ten, and Persian</td>
   </tr>
@@ -429,7 +429,7 @@ It's early, and there's much more to come. Thank you to everyone below, without 
 - **RUSE Guard was DomesticNukes' idea, and the name is his**, with his first design. sneadtristen6 and Claude built it into the apps and online; he and sneadtristen6 are its review team.
 - **A good chunk of the toughest testing:** he pushes what we build to its limits. RUSE Guard's first multiplayer matches, where the lock was proven, an imported model that found an importer bug, and the bridges on Diplomats and Vesuvio.
 - **The map maker's groundwork:** the ground units walk on, where every building, tree and prop stands, and the recipe the terrain brushes follow; the water brushes (lakes and drained rivers) from his own pull request; the game's real 3D models in the Studio's map view; and his notes on unit flags and bridge floors, now in the build's checks.
-- **The community mods:** 35 of the 75 mods on our list of supported mods are his.
+- **The community mods:** 35 of the 76 mods on our list of supported mods are his, and part of Foreign Volunteers.
 
 ### The era units' model makers
 
