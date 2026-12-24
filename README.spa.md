@@ -277,7 +277,7 @@ El crédito es opcional: tras tu pago, envía un mensaje de Patreon con el nombr
 
 Todo lo que hacemos aquí es para ayudar a la comunidad y llevar este juego a un lugar mejor. R.U.S.E. es uno de mis juegos favoritos de siempre, y solo quiero hacerlo mejor.
 
-**¿Quieres ayudar?** Las aplicaciones son cerradas, pero la ayuda es bienvenida. Escribe a sneadtristen6 en [Discord](https://discord.gg/h54t5baNsC) o por correo (sneadtristen6@gmail.com); el permiso para trabajar en las aplicaciones se da por escrito. Los informes de errores y las ideas son bienvenidos siempre: [CONTRIBUTING.md](CONTRIBUTING.md).
+**¿Quieres ayudar?** Las aplicaciones son cerradas, pero la ayuda es bienvenida. Escribe a XUL6x3 en [Discord](https://discord.gg/h54t5baNsC) o por correo (sneadtristen6@gmail.com); el permiso para trabajar en las aplicaciones se da por escrito. Los informes de errores y las ideas son bienvenidos siempre: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 </details>
 
@@ -286,7 +286,7 @@ Todo lo que hacemos aquí es para ayudar a la comunidad y llevar este juego a un
 
 **Solo copias propias.** El proyecto R.U.S.E. 2.0 solo admite R.U.S.E. si lo posees. El juego en sí solo arranca para una cuenta de Steam que lo posee, y nuestras herramientas nunca lo eluden: encuentran el juego a través de tu biblioteca de Steam, ponen los mods en una copia aparte y nunca incluyen los archivos del juego. No admitimos emuladores de Steam, copias piratas ni nada más que permita jugar sin poseer el juego. Si no lo posees, estas herramientas no te funcionarán y no son para ti.
 
-¿Lo tienes de otra forma, como en caja de antes de que R.U.S.E. estuviera en Steam, o las aplicaciones se equivocaron? La ventana de la aplicación tiene tu código y dos botones: abre un ticket en Discord o en GitHub, y te enviaremos un código de desbloqueo para tu PC. Los tickets de GitHub son públicos, así que puedes enviar el código a sneadtristen6 en un mensaje privado de Discord.
+¿Lo tienes de otra forma, como en caja de antes de que R.U.S.E. estuviera en Steam, o las aplicaciones se equivocaron? La ventana de la aplicación tiene tu código y dos botones: abre un ticket en Discord o en GitHub, y te enviaremos un código de desbloqueo para tu PC. Los tickets de GitHub son públicos, así que puedes enviar el código a XUL6x3 en un mensaje privado de Discord.
 
 </details>
 

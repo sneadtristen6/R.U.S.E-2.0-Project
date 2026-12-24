@@ -277,7 +277,7 @@ Die Nennung ist freiwillig: Schick nach der Zahlung eine Patreon-Nachricht mit d
 
 Alles, was wir hier tun, soll der Community helfen und dieses Spiel voranbringen. R.U.S.E. ist eines meiner Lieblingsspiele überhaupt, und ich will es einfach besser machen.
 
-**Willst du helfen?** Die Apps sind geschlossen, aber Hilfe ist willkommen. Melde dich bei sneadtristen6 auf [Discord](https://discord.gg/h54t5baNsC) oder per E-Mail (sneadtristen6@gmail.com); die Erlaubnis, an den Apps zu arbeiten, wird schriftlich gegeben. Fehlerberichte und Ideen sind jederzeit willkommen: [CONTRIBUTING.md](CONTRIBUTING.md).
+**Willst du helfen?** Die Apps sind geschlossen, aber Hilfe ist willkommen. Melde dich bei XUL6x3 auf [Discord](https://discord.gg/h54t5baNsC) oder per E-Mail (sneadtristen6@gmail.com); die Erlaubnis, an den Apps zu arbeiten, wird schriftlich gegeben. Fehlerberichte und Ideen sind jederzeit willkommen: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 </details>
 
@@ -286,7 +286,7 @@ Alles, was wir hier tun, soll der Community helfen und dieses Spiel voranbringen
 
 **Nur eigene Kopien.** Das R.U.S.E. 2.0 Project unterstützt R.U.S.E. nur, wenn es dir gehört. Das Spiel selbst startet nur für ein Steam-Konto, dem es gehört, und unsere Werkzeuge umgehen das nie: Sie finden das Spiel über deine Steam-Bibliothek, modden eine eigene Kopie davon und liefern nie die Dateien des Spiels mit. Wir unterstützen keine Steam-Emulatoren, keine Raubkopien und nichts anderes, womit man ohne eigenes Spiel spielt. Wenn es dir nicht gehört, funktionieren diese Werkzeuge bei dir nicht und sind nicht für dich.
 
-Gehört es dir auf anderem Weg, etwa als Box aus der Zeit, bevor R.U.S.E. auf Steam war, oder haben sich die Apps geirrt? Das Fenster der App enthält deinen Code und zwei Knöpfe: Öffne ein Ticket auf Discord oder auf GitHub, und wir schicken dir einen Freischaltcode für deinen PC. GitHub-Tickets sind öffentlich; du kannst den Code stattdessen in einer privaten Nachricht auf Discord an sneadtristen6 schicken.
+Gehört es dir auf anderem Weg, etwa als Box aus der Zeit, bevor R.U.S.E. auf Steam war, oder haben sich die Apps geirrt? Das Fenster der App enthält deinen Code und zwei Knöpfe: Öffne ein Ticket auf Discord oder auf GitHub, und wir schicken dir einen Freischaltcode für deinen PC. GitHub-Tickets sind öffentlich; du kannst den Code stattdessen in einer privaten Nachricht auf Discord an XUL6x3 schicken.
 
 </details>
 

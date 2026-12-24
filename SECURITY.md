@@ -121,7 +121,7 @@ rules:
    programs while they run.
 7. **No automatic bans.** If something looks wrong, sneadtristen6 looks at the evidence, and at the replay when there is
    one, and decides; Anthropic's Claude helps him read the records. Appeals, within 30 days of a decision: a private
-   message to sneadtristen6 on Discord, or a ticket on our GitHub (tickets are public, so please keep evidence out of
+   message to XUL6x3 on Discord, or a ticket on our GitHub (tickets are public, so please keep evidence out of
    them); he decides appeals himself too. Confirmed cheating puts your username on our list of flagged players; the apps
    don't act on it yet. RUSE Guard never touches your Steam account; how Steam treats a modded copy online is Valve's
    call, so playing online with one is at your own risk.

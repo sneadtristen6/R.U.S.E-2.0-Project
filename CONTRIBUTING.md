@@ -38,7 +38,7 @@ name.
 
 ## Work on the apps themselves
 
-Want to help with the apps themselves (code, translations, art)? Reach out to sneadtristen6 on
+Want to help with the apps themselves (code, translations, art)? Reach out to XUL6x3 on
 [Discord](https://discord.gg/h54t5baNsC) or by e-mail (sneadtristen6@gmail.com). Permission to work on the apps is
 given in writing, by sneadtristen6, for what it names.
 

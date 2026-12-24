@@ -277,7 +277,7 @@ Podziękowanie jest dobrowolne: po wpłacie wyślij wiadomość na Patreonie z w
 
 Wszystko, co tu robimy, ma pomóc społeczności i uczynić tę grę lepszą. R.U.S.E. to jedna z moich ulubionych gier w ogóle i po prostu chcę ją ulepszyć.
 
-**Chcesz pomóc?** Aplikacje są zamknięte, ale pomoc jest mile widziana. Napisz do sneadtristen6 na [Discordzie](https://discord.gg/h54t5baNsC) albo e-mailem (sneadtristen6@gmail.com); zgoda na pracę przy aplikacjach jest dawana na piśmie. Zgłoszenia błędów i pomysły są zawsze mile widziane: [CONTRIBUTING.md](CONTRIBUTING.md).
+**Chcesz pomóc?** Aplikacje są zamknięte, ale pomoc jest mile widziana. Napisz do XUL6x3 na [Discordzie](https://discord.gg/h54t5baNsC) albo e-mailem (sneadtristen6@gmail.com); zgoda na pracę przy aplikacjach jest dawana na piśmie. Zgłoszenia błędów i pomysły są zawsze mile widziane: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 </details>
 
@@ -286,7 +286,7 @@ Wszystko, co tu robimy, ma pomóc społeczności i uczynić tę grę lepszą. R.
 
 **Tylko posiadane kopie.** Projekt R.U.S.E. 2.0 wspiera R.U.S.E. tylko wtedy, gdy grę posiadasz. Sama gra uruchamia się tylko dla konta Steam, które ją posiada, a nasze narzędzia nigdy tego nie obchodzą: znajdują grę przez twoją bibliotekę Steam, modyfikują jej osobną kopię i nigdy nie rozprowadzają plików gry. Nie wspieramy emulatorów Steama, pirackich kopii ani niczego innego, co pozwala grać bez posiadania gry. Jeśli jej nie posiadasz, te narzędzia u ciebie nie zadziałają i nie są dla ciebie.
 
-Masz ją inaczej, na przykład w pudełku z czasów, zanim R.U.S.E. trafiło na Steama, albo aplikacje się pomyliły? Okno w aplikacji ma twój kod i dwa przyciski: otwórz zgłoszenie na Discordzie albo na GitHubie, a wyślemy ci kod odblokowania na twój komputer. Zgłoszenia na GitHubie są publiczne, więc możesz zamiast tego wysłać kod do sneadtristen6 w prywatnej wiadomości na Discordzie.
+Masz ją inaczej, na przykład w pudełku z czasów, zanim R.U.S.E. trafiło na Steama, albo aplikacje się pomyliły? Okno w aplikacji ma twój kod i dwa przyciski: otwórz zgłoszenie na Discordzie albo na GitHubie, a wyślemy ci kod odblokowania na twój komputer. Zgłoszenia na GitHubie są publiczne, więc możesz zamiast tego wysłać kod do XUL6x3 w prywatnej wiadomości na Discordzie.
 
 </details>
 

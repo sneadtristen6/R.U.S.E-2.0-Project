@@ -336,7 +336,7 @@ the terms of use and privacy notice, and the credits and third-party notices. Th
 Everything we do here is to help the community and bring this game to a better place. R.U.S.E. is one of my favorite
 games ever, and I just want to make it better.
 
-**Want to help?** The apps are closed, but help is welcome. Reach out to sneadtristen6 on
+**Want to help?** The apps are closed, but help is welcome. Reach out to XUL6x3 on
 [Discord](https://discord.gg/h54t5baNsC) or by e-mail (sneadtristen6@gmail.com); permission to work on the apps is
 given in writing. Bug reports and ideas are welcome any time: [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -352,7 +352,7 @@ that lets people play without owning the game. If you don't own it, these tools 
 
 Own it another way, like a boxed copy from before R.U.S.E. was on Steam, or the apps got it wrong? The box in the app
 has your code and two buttons: open a ticket on Discord or on GitHub, and we'll send you an unlock code for your PC.
-GitHub tickets are public, so you can send the code to sneadtristen6 in a private message on Discord instead.
+GitHub tickets are public, so you can send the code to XUL6x3 in a private message on Discord instead.
 
 </details>
 

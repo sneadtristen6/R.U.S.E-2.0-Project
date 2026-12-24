@@ -277,7 +277,7 @@ Uvedení jména je dobrovolné: po platbě pošlete zprávu na Patreonu se zvole
 
 Všechno, co tu děláme, má pomoci komunitě a posunout tuhle hru k lepšímu. R.U.S.E. je jedna z mých nejoblíbenějších her vůbec a já ji chci prostě vylepšit.
 
-**Chcete pomoct?** Aplikace jsou uzavřené, ale pomoc je vítána. Napište sneadtristen6 na [Discordu](https://discord.gg/h54t5baNsC) nebo e-mailem (sneadtristen6@gmail.com); svolení pracovat na aplikacích se dává písemně. Hlášení chyb a nápady jsou vítány kdykoli: [CONTRIBUTING.md](CONTRIBUTING.md).
+**Chcete pomoct?** Aplikace jsou uzavřené, ale pomoc je vítána. Napište XUL6x3 na [Discordu](https://discord.gg/h54t5baNsC) nebo e-mailem (sneadtristen6@gmail.com); svolení pracovat na aplikacích se dává písemně. Hlášení chyb a nápady jsou vítány kdykoli: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 </details>
 
@@ -286,7 +286,7 @@ Všechno, co tu děláme, má pomoci komunitě a posunout tuhle hru k lepšímu.
 
 **Jen vlastněné kopie.** Projekt R.U.S.E. 2.0 podporuje R.U.S.E. jen tehdy, když hru vlastníte. Samotná hra se spustí jen pro účet Steam, který ji vlastní, a naše nástroje to nikdy neobcházejí: najdou hru přes vaši knihovnu Steam, módy dají do její samostatné kopie a soubory hry nikdy nešíří. Nepodporujeme emulátory Steamu, pirátské kopie ani nic jiného, co umožňuje hrát bez vlastnictví hry. Pokud ji nevlastníte, tyto nástroje vám nebudou fungovat a nejsou pro vás.
 
-Vlastníte ji jinak, třeba v krabici z doby, než se R.U.S.E. dostala na Steam, nebo se aplikace spletly? V okně aplikace je váš kód a dvě tlačítka: otevřete tiket na Discordu nebo na GitHubu a pošleme vám odemykací kód pro váš počítač. Tikety na GitHubu jsou veřejné, takže kód můžete místo toho poslat uživateli sneadtristen6 v soukromé zprávě na Discordu.
+Vlastníte ji jinak, třeba v krabici z doby, než se R.U.S.E. dostala na Steam, nebo se aplikace spletly? V okně aplikace je váš kód a dvě tlačítka: otevřete tiket na Discordu nebo na GitHubu a pošleme vám odemykací kód pro váš počítač. Tikety na GitHubu jsou veřejné, takže kód můžete místo toho poslat uživateli XUL6x3 v soukromé zprávě na Discordu.
 
 </details>
 

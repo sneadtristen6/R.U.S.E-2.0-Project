@@ -277,7 +277,7 @@ Il credito è facoltativo: dopo il pagamento, manda un messaggio su Patreon con 
 
 Tutto quello che facciamo qui serve ad aiutare la comunità e a portare questo gioco in un posto migliore. R.U.S.E. è uno dei miei giochi preferiti di sempre, e voglio solo renderlo migliore.
 
-**Vuoi aiutare?** Le app sono chiuse, ma l'aiuto è benvenuto. Contatta sneadtristen6 su [Discord](https://discord.gg/h54t5baNsC) o via e-mail (sneadtristen6@gmail.com); il permesso di lavorare sulle app viene dato per iscritto. Segnalazioni di bug e idee sono sempre benvenute: [CONTRIBUTING.md](CONTRIBUTING.md).
+**Vuoi aiutare?** Le app sono chiuse, ma l'aiuto è benvenuto. Contatta XUL6x3 su [Discord](https://discord.gg/h54t5baNsC) o via e-mail (sneadtristen6@gmail.com); il permesso di lavorare sulle app viene dato per iscritto. Segnalazioni di bug e idee sono sempre benvenute: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 </details>
 
@@ -286,7 +286,7 @@ Tutto quello che facciamo qui serve ad aiutare la comunità e a portare questo g
 
 **Solo copie possedute.** Il progetto R.U.S.E. 2.0 supporta R.U.S.E. solo se lo possiedi. Il gioco stesso parte solo per un account Steam che lo possiede, e i nostri strumenti non lo aggirano mai: trovano il gioco nella tua libreria di Steam, applicano le mod a una copia separata, e non distribuiscono mai i file del gioco. Non supportiamo emulatori di Steam, copie pirata né altro che permetta di giocare senza possedere il gioco. Se non lo possiedi, questi strumenti non funzioneranno per te e non fanno per te.
 
-Lo possiedi in un altro modo, per esempio in una scatola di prima che R.U.S.E. arrivasse su Steam, o le app hanno sbagliato? La finestra dell'app ha il tuo codice e due pulsanti: apri un ticket su Discord o su GitHub, e ti manderemo un codice di sblocco per il tuo PC. I ticket di GitHub sono pubblici, quindi puoi invece mandare il codice a sneadtristen6 in un messaggio privato su Discord.
+Lo possiedi in un altro modo, per esempio in una scatola di prima che R.U.S.E. arrivasse su Steam, o le app hanno sbagliato? La finestra dell'app ha il tuo codice e due pulsanti: apri un ticket su Discord o su GitHub, e ti manderemo un codice di sblocco per il tuo PC. I ticket di GitHub sono pubblici, quindi puoi invece mandare il codice a XUL6x3 in un messaggio privato su Discord.
 
 </details>
 

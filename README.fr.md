@@ -277,7 +277,7 @@ Le crédit est facultatif : après votre paiement, envoyez un message Patreon av
 
 Tout ce que nous faisons ici, c'est pour aider la communauté et emmener ce jeu vers mieux. R.U.S.E. est l'un de mes jeux préférés de tous les temps, et je veux juste le rendre meilleur.
 
-**Envie d'aider ?** Les applications sont fermées, mais l'aide est bienvenue. Contactez sneadtristen6 sur [Discord](https://discord.gg/h54t5baNsC) ou par e-mail (sneadtristen6@gmail.com) ; l'autorisation de travailler sur les applications est donnée par écrit. Rapports de bugs et idées sont bienvenus à tout moment : [CONTRIBUTING.md](CONTRIBUTING.md).
+**Envie d'aider ?** Les applications sont fermées, mais l'aide est bienvenue. Contactez XUL6x3 sur [Discord](https://discord.gg/h54t5baNsC) ou par e-mail (sneadtristen6@gmail.com) ; l'autorisation de travailler sur les applications est donnée par écrit. Rapports de bugs et idées sont bienvenus à tout moment : [CONTRIBUTING.md](CONTRIBUTING.md).
 
 </details>
 
@@ -286,7 +286,7 @@ Tout ce que nous faisons ici, c'est pour aider la communauté et emmener ce jeu 
 
 **Copies possédées seulement.** Le projet R.U.S.E. 2.0 ne prend en charge R.U.S.E. que si vous le possédez. Le jeu lui-même ne démarre que pour un compte Steam qui le possède, et nos outils ne contournent jamais cela : ils trouvent le jeu dans votre bibliothèque Steam, en moddent une copie séparée, et ne livrent jamais les fichiers du jeu. Nous ne prenons pas en charge les émulateurs Steam, les copies piratées ni rien d'autre qui permette de jouer sans posséder le jeu. Si vous ne le possédez pas, ces outils ne marcheront pas pour vous et ne sont pas pour vous.
 
-Vous le possédez autrement, par exemple en boîte d'avant l'arrivée de R.U.S.E. sur Steam, ou les applications se sont trompées ? La fenêtre de l'application contient votre code et deux boutons : ouvrez un ticket sur Discord ou sur GitHub, et nous vous enverrons un code de déblocage pour votre PC. Les tickets GitHub sont publics : vous pouvez donc plutôt envoyer le code à sneadtristen6 en message privé sur Discord.
+Vous le possédez autrement, par exemple en boîte d'avant l'arrivée de R.U.S.E. sur Steam, ou les applications se sont trompées ? La fenêtre de l'application contient votre code et deux boutons : ouvrez un ticket sur Discord ou sur GitHub, et nous vous enverrons un code de déblocage pour votre PC. Les tickets GitHub sont publics : vous pouvez donc plutôt envoyer le code à XUL6x3 en message privé sur Discord.
 
 </details>
 
