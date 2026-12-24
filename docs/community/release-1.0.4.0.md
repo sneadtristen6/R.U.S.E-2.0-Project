@@ -10,8 +10,12 @@ the Studio is in the order you work, and both apps take better care of your file
 it to see and change its units. **New unit…** works there too, and the new unit goes into that nation's build menus. RUSE
 Decoy, the voices and the battle dates know the nation as well.
 
+![RUSE Studio: the units of an added nation, Canada, on the Units tab](https://raw.githubusercontent.com/sneadtristen6/R.U.S.E-2.0-Project/main/docs/images/studio-1.0.4.0-added-nation-units.jpg)
+
 **Add new country.** This button is now at the top of **Nations**. Add up to 9 new nations on top of the game's existing 7.
 **Change…** opens a nation in six numbered parts: Name, Voices, Starting units, Colour and flag, Units, Ruse cards.
+
+![RUSE Studio: an added nation, China, open in its six parts](https://raw.githubusercontent.com/sneadtristen6/R.U.S.E-2.0-Project/main/docs/images/studio-1.0.4.0-nation-in-six-parts.jpg)
 
 **A Studio in the order you work.** The tabs go Home, Nations, Units, RUSE Decoy, Battle rules, Maps. **Files and settings**
 at the top right holds the settings, every value and every file of the game. Mission scripts moved to Maps. On a unit's
