@@ -130,8 +130,7 @@ c'è più lo dice qui e nella barra dei controlli, e la build si ferma su di ess
 Un'unità mostrata nel suo menu di costruzione deve essere ricercata da un'unità mostrata anche lì: quella che puoi costruire
 viene prima, la ricerca dopo. Un'unità mostrata in una data di battaglia in cui l'unità da cui viene ricercata è nascosta
 ferma il gioco quando si apre quel menu di costruzione (visto in gioco), quindi la barra dei controlli la nomina e la build si
-ferma su di essa. Mostra di nuovo l'altra unità, oppure scegli un'altra unità da cui ricercarla, o nessuna. **Nazioni >
-Nascondi tutte** lo fa per te: un'unità rimasta ricercata da una nascosta diventa acquistabile dall'inizio.
+ferma su di essa. Mostra di nuovo l'altra unità, oppure scegli un'altra unità da cui ricercarla, o nessuna. **Nazioni > Unità iniziali > Iniziala vuota** lo fa per te: un'unità rimasta ricercata da una nascosta diventa acquistabile dall'inizio.
 
 ## Unità di altre epoche
 

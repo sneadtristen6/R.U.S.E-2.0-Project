@@ -139,7 +139,7 @@ Eine Einheit, die in ihrem Baumenü erscheint, muss von einer Einheit aus erfors
 die, die du bauen kannst, kommt zuerst, die Forschung danach. Eine Einheit, die an einem Schlachtdatum erscheint, an dem
 die Einheit, von der aus sie erforscht wird, verborgen ist, hält das Spiel an, wenn sich dieses Baumenü öffnet (im
 Spiel gesehen), deshalb nennt die Prüfleiste sie und der Build stoppt an ihr. Zeig die andere Einheit wieder an, oder
-wähle eine andere Einheit, von der aus sie erforscht wird, oder keine. **Nationen > Alle ausblenden** erledigt das für
+wähle eine andere Einheit, von der aus sie erforscht wird, oder keine. **Nationen > Starteinheiten > Leer beginnen** erledigt das für
 dich: eine Einheit, die noch von einer verborgenen erforscht wird, wird von Anfang an kaufbar.
 
 ## Einheiten aus anderen Epochen

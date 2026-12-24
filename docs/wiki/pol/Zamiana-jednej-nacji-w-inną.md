@@ -3,8 +3,18 @@
 > **Dla:** modderów · **Potrzebujesz:** RUSE Studio 0.9.8.1 lub nowszego i moda · **Zajmuje:** kilka minut
 
 Zakładka **Nacje** daje jednej z siedmiu nacji gry nową nazwę i flagę, by zrobić z niej inną nację: na przykład Chiny
-w miejsce Włoch. Gra zachowuje siedem nacji: ta, którą zmieniasz, zachowuje swoje miejsce w lobby, swoje menu budowy
+w miejsce Włoch. Ta, którą zmieniasz, zachowuje swoje miejsce w lobby, swoje menu budowy
 oraz swoje rozdziały kampanii i Operacje.
+
+## Dodaj nową nację (Studio 1.0.4.0 lub nowsze)
+
+Nowe nacje dochodzą do 7 nacji z gry, najwyżej 9.
+
+1. Otwórz **Nacje** i kliknij na samej górze **Dodaj nowy kraj**.
+2. Wpisz nazwę, wybierz nację do skopiowania i kolor, i kliknij **Dodaj nację**.
+3. Kliknij **Testuj w grze**: stoi w lobby obok tych siedmiu.
+
+To cała kopia, z każdą jednostką, budynkiem i kartą. Tylko jeden mod w zestawie może dodawać nacje, a usunąć można tylko ostatnio dodaną.
 
 ## Jej nazwa i flaga
 
@@ -22,10 +32,9 @@ oraz swoje rozdziały kampanii i Operacje.
 
 Jej jednostki zmienia się w zakładce **Jednostki**, jak zawsze: **Nowa jednostka…** wstawia kopię dowolnej jednostki
 do jej menu budowy, a [[jednostki z innych epok|Jednostki-z-innych-epok]] mogą do nich dołączyć. To, co mówi jednostka,
-jest na jej stronie, pod **Głos** (zobacz [[Muzyka i dźwięki|Muzyka-i-dźwięki]]).
+jest na jej stronie, pod **Wygląd i dźwięk** (zobacz [[Muzyka i dźwięki|Muzyka-i-dźwięki]]).
 
-**Jego jednostki, wszystkie naraz** (w zakładce Nacje): **Ukryj wszystkie jednostki: <nation>** usuwa je z jej menu
-budowy (jej budynki zostają), **Pokaż je znowu** je przywraca, a jej menu można jednym ruchem wypełnić jednostkami
+**Jej jednostki, wszystkie naraz:** kliknij **Zmień…** obok nacji. W części 3, **Jednostki na start**, **Zacznij pusty** usuwa je z jej menu budowy (jej budynki zostają), a **Zachowaj jednostki** je przywraca. W części 5, **Jednostki**, jej menu można jednym ruchem wypełnić jednostkami
 epoki innej nacji (każda jednostka zaznaczona, z wybranym budynkiem; odznacz dowolne, potem dodaj). Jednostka badana
 od ukrytej staje się dostępna do kupienia od startu, a strona mówi, które to są. Budynek, któremu nie zostało nic do
 budowania, jest wymieniony z nazwy, ze sposobem, by oddać mu jego własne jednostki. Widziane w grze (jednostki Włoch

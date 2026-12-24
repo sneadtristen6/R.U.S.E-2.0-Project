@@ -5,9 +5,9 @@
 Diese Werkzeuge sind im Studio, jedes in
 deinem eigenen Mod: eine Änderung wird dort sofort gespeichert, und die Dateien des Spiels werden nie angerührt.
 
-## Reiter KI- und Spielereinstellungen
+## Der Reiter Schlachtregeln
 
-Ein Reiter in drei Teilen: **Spielereinstellungen**, **Spielregeln** und **Computerspieler**.
+Zwei Teile: **Regeln der Schlacht** (die Spielereinstellungen und die Spielregeln) und **Computerspieler**.
 
 ### Spielereinstellungen
 
@@ -43,7 +43,7 @@ angreift, seine Attrappen...).
 Im Spiel gesehen: eine Täuschungskarte aus dem Menü genommen, eine darin verschoben, die Dauer einer Karte, und wann
 Leicht anzugreifen beginnt. Der Rest ist im Spiel noch nicht ausprobiert.
 
-**Karten- und Missionsskripte**, darunter: die Skripte, die das Spiel auf seinen Karten ausführt (die Kapitel der
+**Missionsskripte**, im Reiter **Karten**: die Skripte, die das Spiel auf seinen Karten ausführt (die Kapitel der
 Kampagne, Herausforderungen, Operationen), als Python zum Lesen angezeigt. **Kopieren** kopiert eines.
 
 ## Das Feld Verbesserung und Forschung einer Einheit
@@ -52,9 +52,9 @@ Auf der Seite einer Einheit: die Einheit, deren Verbesserung sie ist (**Verbesse
 Verbesserungen, und ihr Forschungspreis und ihre Forschungszeit. Wähle eine andere Einheit oder **Keine: eine eigene
 Einheit**. Siehe [[Einheiten bearbeiten|Einheiten-bearbeiten]].
 
-## Reiter Alle Werte und Dateien
+## Alle Werte und Dateien
 
-Zwei Teile, gewählt mit dem Schalter oben in der Liste.
+Beide sind unter **Dateien und Einstellungen**, oben rechts im Studio.
 
 **Alle Werte:** jedes Objekt und jeder Wert des Spiels, geändert in deinem Mod: einen Wert hinzufügen oder herausnehmen,
 ein Objekt anlegen oder löschen, einem Textwert eigene Wörter geben. Im Spiel noch nicht ausprobiert.

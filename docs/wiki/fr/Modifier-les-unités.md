@@ -140,7 +140,7 @@ Une unité affichée dans son menu de construction doit être recherchée depuis
 que vous pouvez construire vient d'abord, la recherche après. Une unité affichée à une date de bataille où l'unité depuis
 laquelle elle est recherchée est cachée arrête le jeu quand ce menu de construction s'ouvre (vu en jeu), donc la barre de
 vérification la nomme et la construction s'arrête dessus. Affichez de nouveau l'autre unité, ou choisissez une autre
-unité depuis laquelle la rechercher, ou aucune. **Nations > Tout masquer** le fait pour vous : une unité restée recherchée
+unité depuis laquelle la rechercher, ou aucune. **Nations > Unités de départ > La vider** le fait pour vous : une unité restée recherchée
 depuis une unité cachée devient achetable dès le début.
 
 ## Unités des autres époques

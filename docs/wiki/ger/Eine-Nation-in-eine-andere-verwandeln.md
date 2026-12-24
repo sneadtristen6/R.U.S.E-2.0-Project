@@ -3,8 +3,17 @@
 > **Für:** Modder · **Du brauchst:** RUSE Studio 0.9.8.1 oder neuer und einen Mod · **Dauer:** ein paar Minuten
 
 Der Reiter **Nationen** gibt einer der sieben Nationen des Spiels einen neuen Namen und eine neue Flagge, um sie zu einer anderen
-Nation zu machen: China an Italiens Stelle, zum Beispiel. Das Spiel behält sieben Nationen: die, die du änderst, behält ihren Platz
-in der Lobby, ihre Baumenüs und ihre Kampagnenkapitel und Operationen.
+Nation zu machen: China an Italiens Stelle, zum Beispiel. Die, die du änderst, behält ihren Platz in der Lobby, ihre Baumenüs und ihre Kampagnenkapitel und Operationen.
+
+## Eine neue Nation hinzufügen (Studio 1.0.4.0 oder neuer)
+
+Neue Nationen kommen zu den 7 des Spiels hinzu, bis zu 9.
+
+1. Öffne **Nationen** und klick ganz oben auf **Neues Land hinzufügen**.
+2. Gib einen Namen ein, wähle die Nation, die kopiert wird, und eine Farbe, und klick auf **Nation hinzufügen**.
+3. Klick auf **Im Spiel testen**: Sie steht in der Lobby neben den sieben.
+
+Sie ist eine ganze Kopie, mit jeder Einheit, jedem Gebäude und jeder Karte. Nur ein Mod in einem Set kann Nationen hinzufügen, und nur die zuletzt hinzugefügte lässt sich wieder herausnehmen.
 
 ## Ihr Name und ihre Flagge
 
@@ -22,10 +31,9 @@ in der Lobby, ihre Baumenüs und ihre Kampagnenkapitel und Operationen.
 
 Ihre Einheiten werden wie immer im Reiter **Einheiten** geändert: **Neue Einheit…** setzt eine Kopie einer beliebigen Einheit in
 ihre Baumenüs, und [[Einheiten aus anderen Epochen|Einheiten-aus-anderen-Epochen]] können dazukommen. Was eine Einheit sagt, steht auf
-ihrer Seite unter **Stimme** (siehe [[Musik und Klänge|Musik-und-Klänge]]).
+ihrer Seite unter **Aussehen und Klang** (siehe [[Musik und Klänge|Musik-und-Klänge]]).
 
-**Alle ihre Einheiten auf einmal** (im Reiter Nationen): **Alle Einheiten von <nation> ausblenden** nimmt sie aus ihren Baumenüs
-(ihre Gebäude bleiben), **Wieder anzeigen** bringt sie zurück, und du kannst ihre Menüs in einem Schritt mit den Epocheneinheiten
+**Alle ihre Einheiten auf einmal:** Klick neben der Nation auf **Ändern…**. In Teil 3, **Starteinheiten**, nimmt **Leer beginnen** sie aus ihren Baumenüs (ihre Gebäude bleiben), und **Einheiten behalten** bringt sie zurück. In Teil 5, **Einheiten**, kannst du ihre Menüs in einem Schritt mit den Epocheneinheiten
 einer anderen Nation füllen (jede Einheit angehakt, mit gewähltem Gebäude; nimm beliebige Häkchen weg, dann hinzufügen). Eine
 Einheit, die aus einer ausgeblendeten erforscht wird, ist von Anfang an kaufbar, und die Seite sagt, welche. Ein Gebäude, dem
 nichts zum Bauen bleibt, wird genannt, mit einer Möglichkeit, ihm seine eigenen Einheiten zurückzugeben. Im Spiel gesehen

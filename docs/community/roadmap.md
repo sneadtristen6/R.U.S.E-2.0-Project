@@ -3,8 +3,8 @@ title: "Roadmap: what's done, what's next"
 category: Announcements
 order: 2
 ---
-Where things stand, and what's next. Tested-in-game features are marked ✅. Latest: **RUSE Studio 1.0.3.0** and
-**RUSE Launcher 1.0.3.0**, in [Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases).
+Where things stand, and what's next. Tested-in-game features are marked ✅. Latest: **RUSE Studio 1.0.4.0** and
+**RUSE Launcher 1.0.4.0**, in [Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases).
 1.0 is the base we build on; it isn't our full grand release yet.
 
 ### Done

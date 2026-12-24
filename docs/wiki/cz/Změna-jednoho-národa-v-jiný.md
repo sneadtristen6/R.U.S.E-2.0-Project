@@ -3,8 +3,18 @@
 > **Pro:** moddery · **Potřebujete:** RUSE Studio 0.9.8.1 nebo novější a mod · **Zabere:** pár minut
 
 Záložka **Národy** dá jednomu ze sedmi národů hry nový název a vlajku, aby se z něj stal jiný národ: třeba Čína
-místo Itálie. Hra si ponechá sedm národů: ten, který změníte, si ponechá své místo v lobby, své nabídky výroby
+místo Itálie. Ten, který změníte, si ponechá své místo v lobby, své nabídky výroby
 a své kapitoly kampaně a Operace.
+
+## Přidat nový národ (Studio 1.0.4.0 nebo novější)
+
+Nové národy se přidávají k 7 národům hry, nejvýš 9.
+
+1. Otevřete **Národy** a klikněte úplně nahoře na **Přidat novou zemi**.
+2. Zadejte název, vyberte národ ke zkopírování a barvu a klikněte na **Přidat národ**.
+3. Klikněte na **Vyzkoušet ve hře**: stojí v lobby vedle těch sedmi.
+
+Je to celá kopie, s každou jednotkou, budovou a kartou. Národy může přidávat jen jeden mod v sadě a odebrat jde jen ten naposledy přidaný.
 
 ## Jeho název a vlajka
 
@@ -22,10 +32,9 @@ a své kapitoly kampaně a Operace.
 
 Jeho jednotky se mění v záložce **Jednotky** jako vždy: **Nová jednotka…** dá kopii jakékoli jednotky do jeho nabídek
 výroby a mohou se k nim přidat [[jednotky z jiných období|Jednotky-z-jiných-období]]. Co jednotka říká, je na její
-stránce v sekci **Hlas** (viz [[Hudba a zvuky|Hudba-a-zvuky]]).
+stránce v sekci **Vzhled a zvuk** (viz [[Hudba a zvuky|Hudba-a-zvuky]]).
 
-**Její jednotky, všechny najednou** (v záložce Národy): **Skrýt všechny jednotky: <nation>** je odebere z jeho nabídek
-výroby (jeho budovy zůstanou), **Znovu zobrazit** je vrátí a jeho nabídky můžete jedním krokem naplnit jednotkami
+**Jeho jednotky, všechny najednou:** klikněte na **Změnit…** vedle národa. V části 3, **Počáteční jednotky**, je **Začít prázdný** odebere z jeho nabídek výroby (jeho budovy zůstanou) a **Ponechat jednotky** je vrátí. V části 5, **Jednotky**, můžete jeho nabídky jedním krokem naplnit jednotkami
 z jedné éry jiného národa (každá jednotka zaškrtnutá a s vybranou budovou; kteroukoli odškrtněte, pak přidejte).
 Jednotka zkoumaná ze skryté jednotky jde koupit hned od začátku a stránka uvádí které. Budova, které nezbude nic ke
 stavění, se jmenovitě uvede, i se způsobem, jak jí vrátit její vlastní jednotky. Viděno ve hře (jednotky Itálie

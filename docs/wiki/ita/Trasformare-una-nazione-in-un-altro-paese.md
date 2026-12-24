@@ -3,8 +3,18 @@
 > **Per:** modder · **Ti serve:** RUSE Studio 0.9.8.1 o successivo e una mod · **Tempo:** pochi minuti
 
 La scheda **Nazioni** dà a una delle sette nazioni del gioco un nuovo nome e una nuova bandiera, per farne un'altra
-nazione: la Cina al posto dell'Italia, per esempio. Il gioco tiene sette nazioni: quella che cambi mantiene il suo posto
+nazione: la Cina al posto dell'Italia, per esempio. Quella che cambi mantiene il suo posto
 nella lobby, i suoi menu di costruzione, e i suoi capitoli della campagna e le sue Operazioni.
+
+## Aggiungere una nuova nazione (Studio 1.0.4.0 o successivo)
+
+Le nuove nazioni si aggiungono alle 7 del gioco, fino a 9 in più.
+
+1. Apri **Nazioni** e clicca **Aggiungi un nuovo paese**, in cima.
+2. Scrivi un nome, scegli la nazione da copiare e un colore, e clicca **Aggiungi nazione**.
+3. Clicca **Prova in gioco**: è nella lobby accanto alle sette.
+
+È una copia intera, con ogni unità, edificio e carta. Una sola mod di un set può aggiungere nazioni, e si può togliere solo l'ultima aggiunta.
 
 ## Il suo nome e la sua bandiera
 
@@ -23,10 +33,9 @@ nella lobby, i suoi menu di costruzione, e i suoi capitoli della campagna e le s
 
 Le sue unità si cambiano nella scheda **Unità**, come sempre: **Nuova unità…** mette una copia di qualsiasi unità nei suoi
 menu di costruzione, e le [[unità di altre epoche|Unità-di-altre-epoche]] possono unirsi a loro. Ciò che dice un'unità è
-nella sua pagina, sotto **Voce** (vedi [[Musica e suoni|Musica-e-suoni]]).
+nella sua pagina, sotto **Aspetto e suono** (vedi [[Musica e suoni|Musica-e-suoni]]).
 
-**Le sue unità, tutte insieme** (nella scheda Nazioni): **Nascondi tutte le unità di <nation>** le toglie dai suoi menu di
-costruzione (i suoi edifici restano), **Mostrale di nuovo** le rimette, e puoi riempire i suoi menu con le unità d'epoca di
+**Le sue unità, tutte insieme:** clicca **Cambia…** accanto alla nazione. Nella parte 3, **Unità iniziali**, **Iniziala vuota** le toglie dai suoi menu di costruzione (i suoi edifici restano) e **Tieni le sue unità** le rimette. Nella parte 5, **Unità**, puoi riempire i suoi menu con le unità d'epoca di
 un'altra nazione in un colpo solo (ogni unità spuntata con il suo edificio scelto; togli la spunta a quelle che vuoi, poi
 aggiungi). Un'unità ricercata da una nascosta diventa acquistabile dall'inizio, e la pagina dice quali. Un edificio
 rimasto senza niente da costruire viene nominato, con un modo per ridargli le sue unità. Visto in gioco (le unità

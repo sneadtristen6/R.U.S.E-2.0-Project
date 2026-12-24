@@ -5,9 +5,9 @@
 These tools are in the Studio, each in your own mod: a change
 is saved there at once, and the game's files are never touched.
 
-## AI and player settings tab
+## The Battle rules tab
 
-One tab in three parts: **Player settings**, **Game rules** and **Computer players**.
+Two parts: **Rules of the battle** (the player settings and the game rules) and **Computer players**.
 
 ### Player settings
 
@@ -41,7 +41,7 @@ holds for every computer player (the army worth that makes it attack, its decoys
 Seen in the game: a ruse card taken out of the menu, one moved in it, a card's length, and when Easy starts attacking.
 The rest not tried in the game yet.
 
-**Map and mission scripts**, below it: the scripts the game runs on its maps (the campaign's chapters, challenges,
+**Mission scripts**, on the **Maps** tab: the scripts the game runs on its maps (the campaign's chapters, challenges,
 Operations), shown as Python to read. **Copy** copies one.
 
 ## A unit's Upgrade and research box
@@ -49,9 +49,9 @@ Operations), shown as Python to read. **Copy** copies one.
 On a unit's page: the unit it's an upgrade of (**Upgrade of**), its own upgrades, and its research price and time.
 Pick another unit, or **None: a unit of its own**. See [[Edit units|Edit-Units]].
 
-## All values and files tab
+## All values and Files
 
-Two parts, picked with the switch at the top of the list.
+Both are under **Files and settings**, at the top right of the Studio.
 
 **All values:** any object and value of the game's, changed in your mod: add or take out a value, make or delete an
 object, give a text value words of its own. Not tried in the game yet.

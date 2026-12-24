@@ -5,9 +5,9 @@
 Te narzędzia są w Studio, każde w twoim własnym modzie:
 zmiana jest tam zapisywana od razu, a pliki gry nigdy nie są ruszane.
 
-## Zakładka Ustawienia SI i graczy
+## Zakładka Zasady bitwy
 
-Jedna zakładka w trzech częściach: **Ustawienia graczy**, **Zasady gry** i **Gracze komputerowi**.
+Dwie części: **Zasady bitwy** (ustawienia graczy i zasady gry) i **Gracze komputerowi**.
 
 ### Ustawienia graczy
 
@@ -42,7 +42,7 @@ to, co obowiązuje każdego gracza komputerowego (wartość armii, przy której 
 Widziane w grze: karta podstępu usunięta z menu, inna przesunięta w nim, czas trwania karty i to, kiedy Łatwy zaczyna
 atakować. Reszta jeszcze nie testowana w grze.
 
-**Skrypty map i misji**, pod spodem: skrypty, które gra uruchamia na swoich mapach (rozdziały kampanii, wyzwania,
+**Skrypty misji**, w zakładce **Mapy**: skrypty, które gra uruchamia na swoich mapach (rozdziały kampanii, wyzwania,
 Operacje), pokazane jako Python do czytania. **Kopiuj** kopiuje jeden z nich.
 
 ## Pole Ulepszenie i badania jednostki
@@ -50,9 +50,9 @@ Operacje), pokazane jako Python do czytania. **Kopiuj** kopiuje jeden z nich.
 Na stronie jednostki: jednostka, której jest ulepszeniem (**Ulepszenie jednostki**), jej własne ulepszenia oraz cena i czas
 jej badania. Wybierz inną jednostkę albo **Żadna: osobna jednostka**. Zobacz [[Edycja jednostek|Edycja-jednostek]].
 
-## Zakładka Wszystkie wartości i pliki
+## Wszystkie wartości i Pliki
 
-Dwie części, wybierane przełącznikiem nad listą.
+Oba są w **Pliki i ustawienia**, w prawym górnym rogu Studia.
 
 **Wszystkie wartości:** dowolny obiekt i dowolna wartość gry, zmienione w twoim modzie: dodaj lub usuń wartość, utwórz lub
 usuń obiekt, daj wartości tekstowej własne słowa. Jeszcze nie testowane w grze.

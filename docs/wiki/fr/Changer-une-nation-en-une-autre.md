@@ -4,8 +4,17 @@
 > minutes
 
 L'onglet **Nations** donne à l'une des sept nations du jeu un nouveau nom et un nouveau drapeau, pour en faire une
-autre nation : la Chine à la place de l'Italie, par exemple. Le jeu garde sept nations : celle que vous changez garde sa
-place dans le salon, ses menus de construction, et ses chapitres de campagne et Opérations.
+autre nation : la Chine à la place de l'Italie, par exemple. Celle que vous changez garde sa place dans le salon, ses menus de construction, et ses chapitres de campagne et Opérations.
+
+## Ajouter une nouvelle nation (Studio 1.0.4.0 ou plus récent)
+
+Une nouvelle nation s'ajoute aux 7 du jeu, jusqu'à 9 en plus.
+
+1. Ouvrez **Nations** et cliquez sur **Ajouter un nouveau pays**, tout en haut.
+2. Donnez un nom, choisissez la nation à copier et une couleur, puis cliquez sur **Ajouter la nation**.
+3. Cliquez sur **Tester en jeu** : elle est dans le salon à côté des sept.
+
+C'est une copie entière, avec chaque unité, bâtiment et carte. Un seul mod d'un ensemble peut ajouter des nations, et seule la dernière ajoutée peut être retirée.
 
 ## Son nom et son drapeau
 
@@ -23,10 +32,9 @@ place dans le salon, ses menus de construction, et ses chapitres de campagne et 
 
 Ses unités se changent dans l'onglet **Unités**, comme toujours : **Nouvelle unité…** met une copie de n'importe quelle
 unité dans ses menus de construction, et des [[unités des autres époques|Unités-des-autres-époques]] peuvent les rejoindre.
-Ce que dit une unité se trouve sur sa page, sous **Voix** (voir [[Musique et sons|Musique-et-sons]]).
+Ce que dit une unité se trouve sur sa page, sous **Apparence et son** (voir [[Musique et sons|Musique-et-sons]]).
 
-**Ses unités, toutes d'un coup** (dans l'onglet Nations) : **Cacher toutes les unités de <nation>** les retire de ses
-menus de construction (ses bâtiments restent), **Les remontrer** les remet, et vous pouvez remplir ses menus avec les
+**Ses unités, toutes d'un coup :** cliquez sur **Changer…** à côté de la nation. Dans la partie 3, **Unités de départ**, **La vider** les retire de ses menus de construction (ses bâtiments restent) et **Garder ses unités** les remet. Dans la partie 5, **Unités**, vous pouvez remplir ses menus avec les
 unités d'une époque d'une autre nation en une fois (chaque unité cochée avec son bâtiment choisi ; décochez celles que vous voulez,
 puis ajoutez). Une unité recherchée depuis une unité cachée devient achetable dès le départ, et la page dit lesquelles. Un
 bâtiment qui n'a plus rien à construire est nommé, avec un moyen de lui rendre ses propres unités. Vu en jeu (unités de

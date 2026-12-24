@@ -5,9 +5,9 @@
 Ces outils sont dans le Studio, chacun
 dans votre propre mod : un changement y est enregistré tout de suite, et les fichiers du jeu ne sont jamais touchés.
 
-## L'onglet Réglages de l'IA et des joueurs
+## L'onglet Règles de bataille
 
-Un onglet en trois parties : **Réglages des joueurs**, **Règles du jeu** et **Joueurs ordinateur**.
+Deux parties : **Règles de la bataille** (les réglages des joueurs et les règles du jeu) et **Joueurs ordinateur**.
 
 ### Réglages des joueurs
 
@@ -44,7 +44,7 @@ le fait attaquer, ses leurres...).
 Vu en jeu : une carte de ruse retirée du menu, une autre déplacée dedans, la durée d'une carte, et quand Facile commence
 à attaquer. Le reste pas encore essayé en jeu.
 
-**Scripts des cartes et des missions**, en dessous : les scripts que le jeu fait tourner sur ses cartes (les chapitres de
+**Scripts de mission**, dans l'onglet **Cartes** : les scripts que le jeu fait tourner sur ses cartes (les chapitres de
 la campagne, les défis, les Opérations), affichés en Python pour être lus. **Copier** en copie un.
 
 ## La case Amélioration et recherche d'une unité
@@ -53,9 +53,9 @@ Sur la page d'une unité : l'unité dont elle est une amélioration (**Améliora
 son prix et son temps de recherche. Choisissez une autre unité, ou **Aucune : une unité à part entière**. Voir
 [[Modifier les unités|Modifier-les-unités]].
 
-## L'onglet Toutes les valeurs et fichiers
+## Toutes les valeurs et Fichiers
 
-Deux parties, choisies avec l'interrupteur en haut de la liste.
+Les deux sont sous **Fichiers et réglages**, en haut à droite du Studio.
 
 **Toutes les valeurs :** n'importe quel objet et n'importe quelle valeur du jeu, changés dans votre mod : ajoutez ou
 retirez une valeur, créez ou supprimez un objet, donnez à une valeur de texte ses propres mots. Pas encore essayé en jeu.

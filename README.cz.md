@@ -18,15 +18,15 @@
       <h3>Hrát</h3>
       <b>RUSE Launcher</b><br>
       Vyberte sadu módů, zaškrtněte módy, které chcete, a stiskněte <b>Hrát</b>. Vaše hra ve Steamu zůstane, jak je.<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.3.0/RUSE-Launcher-Setup-1.0.3.0.exe"><img src=".github/page/download-launcher.svg" height="32" alt="Stáhnout RUSE Launcher"></a><br>
-      <sub>Launcher 1.0.3.0 · Windows · potřebuje R.U.S.E. ve Steamu</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe"><img src=".github/page/download-launcher.svg" height="32" alt="Stáhnout RUSE Launcher"></a><br>
+      <sub>Launcher 1.0.4.0 · Windows · potřebuje R.U.S.E. ve Steamu</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>Tvořit módy</h3>
       <b>RUSE Studio</b><br>
       Změňte jakoukoli jednotku, vytvořte nové, stavějte mapy od čistého listu a pak stiskněte <b>Vyzkoušet ve hře</b>.<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.3.0/RUSE-Studio-Setup-1.0.3.0.exe"><img src=".github/page/download-studio.svg" height="32" alt="Stáhnout RUSE Studio"></a><br>
-      <sub>Studio 1.0.3.0 · začněte stránkou <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Váš-první-mod">Váš první mód</a></sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe"><img src=".github/page/download-studio.svg" height="32" alt="Stáhnout RUSE Studio"></a><br>
+      <sub>Studio 1.0.4.0 · začněte stránkou <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Váš-první-mod">Váš první mód</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>Získat módy</h3>
@@ -55,7 +55,7 @@
   </tr>
 </table>
 
-Co je v této aktualizaci nového: **[Launcher 1.0.3.0 a Studio 1.0.3.0](docs/community/release-1.0.3.0.md)**.
+Co je v této aktualizaci nového: **[Launcher 1.0.4.0 a Studio 1.0.4.0](docs/community/release-1.0.4.0.md)**.
 
 ## Před a po
 
@@ -161,13 +161,13 @@ Co je v této aktualizaci nového: **[Launcher 1.0.3.0 a Studio 1.0.3.0](docs/co
 <details>
 <summary><b>Instalace a hraní (5 minut)</b></summary>
 
-1. Stáhněte si [instalátor RUSE Launcher 1.0.3.0](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.3.0/RUSE-Launcher-Setup-1.0.3.0.exe).
+1. Stáhněte si [instalátor RUSE Launcher 1.0.4.0](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe).
 2. Spusťte ho. Pokud Windows napíše „Systém Windows ochránil váš počítač“: **Další informace**, pak **Přesto spustit**.
 3. Otevřete **RUSE Launcher**: sám najde R.U.S.E. přes Steam.
 4. Vyberte, co hrát: **Původní hra** je nedotčená hra, **R.U.S.E. 2.0** je hra s režimem Conquest, nebo vlastní sada módů (zaškrtněte módy, které chcete, ve **Všechny módy**, pak **Přidat do sady módů**).
 5. Stiskněte **Hrát**.
 
-Každý krok a co dělat, když se něco pokazí: **[Instalace a hraní](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Instalace-a-hraní)**. Chcete-li tvořit módy, stáhněte si [instalátor RUSE Studio 1.0.3.0](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.3.0/RUSE-Studio-Setup-1.0.3.0.exe) a začněte stránkou [Váš první mód](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Váš-první-mod).
+Každý krok a co dělat, když se něco pokazí: **[Instalace a hraní](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Instalace-a-hraní)**. Chcete-li tvořit módy, stáhněte si [instalátor RUSE Studio 1.0.4.0](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe) a začněte stránkou [Váš první mód](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Váš-první-mod).
 
 </details>
 
@@ -179,7 +179,7 @@ Každý krok a co dělat, když se něco pokazí: **[Instalace a hraní](https:/
 - **RUSE Launcher, pro hráče.** Vyberte, co hrát, nebo sadu módů a stiskněte **Hrát**. To je vše.
 - **RUSE Studio, pro moddery.** Změňte jakoukoli jednotku, vytvořte nové s vlastními 3D modely, stavějte mapy od čistého listu nebo předělávejte mapy hry, a pak stiskněte **Vyzkoušet ve hře**.
 
-Obě aplikace jsou ve **verzi 1.0** (Launcher 1.0.3.0, Studio 1.0.3.0). To ještě není naše velké plné vydání: velká část 1.0 je práce v zákulisí, a je to základ, na kterém odsud stavíme.
+Obě aplikace jsou ve **verzi 1.0** (Launcher 1.0.4.0, Studio 1.0.4.0). To ještě není naše velké plné vydání: velká část 1.0 je práce v zákulisí, a je to základ, na kterém odsud stavíme.
 
 **RUSE Depot, přestavěný správce módů.** Studio i Launcher sestavují své kopie s módy pomocí Depotu. U našich ukázkových sad módů trvá sestavení herních dat asi o třetinu kratší dobu než dřív. První Hrát může trvat déle, než Launcher připraví samostatnou kopii hry. Módy používají `.rdepot` a Launcher stále importuje starší soubory `.rmod` a originály zachovává. Pokud mód obsahuje změnu, kterou Depot neumí provést, **Hrát** pojmenuje mód i změnu a nabídne **Hrát bez tohoto módu**.
 
@@ -293,10 +293,10 @@ Vlastníte ji jinak, třeba v krabici z doby, než se R.U.S.E. dostala na Steam,
 <details>
 <summary><b>Stav a dokumentace</b></summary>
 
-[![Vydání Launcheru](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.3.0/RUSE-Launcher-Setup-1.0.3.0.exe)
-[![Vydání Studia](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.3.0/RUSE-Studio-Setup-1.0.3.0.exe)
+[![Vydání Launcheru](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe)
+[![Vydání Studia](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe)
 
-**Launcher** pro hráče (nejnovější: 1.0.3.0) &middot; **Studio** pro moddery (nejnovější: 1.0.3.0) &middot; Windows &middot; potřebuje R.U.S.E. ve Steamu
+**Launcher** pro hráče (nejnovější: 1.0.4.0) &middot; **Studio** pro moddery (nejnovější: 1.0.4.0) &middot; Windows &middot; potřebuje R.U.S.E. ve Steamu
 
 **[Příručka (wiki)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot; **[Diskuse](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot; **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[Jak přispět](CONTRIBUTING.md)** &middot; **[Pravidla chování](CODE_OF_CONDUCT.md)** &middot; [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md): všechno, co mód umí, soubor po souboru.
 

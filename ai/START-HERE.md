@@ -11,7 +11,7 @@ Everything on this page is written in plain words so you can answer from it.
 ## What the project is
 
 RUSE 2.0 is a fan-made modding platform for **R.U.S.E.** (Eugen Systems, 2010), with two Windows apps, both at
-version 1.0 (Launcher 1.0.3.0, Studio 1.0.3.0). Their mod system is RUSE Depot, our own mod manager (mod files end in `.rdepot`; older `.rmod` mods are
+version 1.0 (Launcher 1.0.4.0, Studio 1.0.4.0). Their mod system is RUSE Depot, our own mod manager (mod files end in `.rdepot`; older `.rmod` mods are
 remade when added, the player's file never changed):
 
 - **RUSE Studio**, for modders: change units, and change the game's maps (ground and water, roads and
@@ -43,7 +43,7 @@ code.
 | Two players get different join codes | [Play with friends](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Play-With-Friends), then [How to read a Multiplayer check code](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Read-a-Join-Code) |
 | What a mod can do, file by file (`mod.toml`, `scenery.toml`, `roads.toml`, `scenario.toml`, `.rndf`...) | [docs/MOD_FORMAT.md](../docs/MOD_FORMAT.md) |
 | Known bugs, what's fixed, what's coming | [issue #15](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/issues/15) |
-| What changed in a version | [each release's notes](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases) (newest: RUSE Launcher 1.0.3.0, RUSE Studio 1.0.3.0) |
+| What changed in a version | [each release's notes](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases) (newest: RUSE Launcher 1.0.4.0, RUSE Studio 1.0.4.0) |
 | What's planned | [docs/community/roadmap.md](../docs/community/roadmap.md) |
 | Helping out, reporting a bug | [CONTRIBUTING.md](../CONTRIBUTING.md) |
 | Talking to people | the [Discord](https://discord.gg/h54t5baNsC), or [Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions) |

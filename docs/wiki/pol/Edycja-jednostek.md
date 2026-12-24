@@ -131,8 +131,7 @@ wybierzesz innej.
 Jednostka pokazana w swoim menu budowy musi być badana z jednostki, która też jest tam pokazana: najpierw ta, którą możesz
 zbudować, po niej badanie. Jednostka pokazana w dacie bitwy, w której jednostka, z której jest badana, jest ukryta,
 zatrzymuje grę, gdy to menu budowy się otwiera (widziane w grze), więc pasek kontroli ją wymienia, a budowanie się na niej
-zatrzymuje. Pokaż znowu tę drugą jednostkę albo wybierz inną, z której ma być badana, albo żadną. **Nacje > Ukryj
-wszystkie** robi to za ciebie: jednostka badana z ukrytej staje się dostępna do kupienia od początku.
+zatrzymuje. Pokaż znowu tę drugą jednostkę albo wybierz inną, z której ma być badana, albo żadną. **Nacje > Jednostki na start > Zacznij pusty** robi to za ciebie: jednostka badana z ukrytej staje się dostępna do kupienia od początku.
 
 ## Jednostki z innych epok
 

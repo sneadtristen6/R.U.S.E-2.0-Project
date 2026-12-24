@@ -5,9 +5,9 @@
 Estas herramientas están en el Studio, cada una en tu
 propio mod: un cambio se guarda ahí al momento, y los archivos del juego nunca se tocan.
 
-## Pestaña Ajustes de la IA y de los jugadores
+## Pestaña Reglas de batalla
 
-Una pestaña en tres partes: **Ajustes de los jugadores**, **Reglas del juego** y **Jugadores del ordenador**.
+Dos partes: **Reglas de la batalla** (los ajustes de los jugadores y las reglas del juego) y **Jugadores del ordenador**.
 
 ### Ajustes de los jugadores
 
@@ -45,7 +45,7 @@ Visto en el juego: una carta de engaño quitada del menú, otra movida dentro de
 empieza a atacar el nivel Fácil.
 El resto, aún no probado en el juego.
 
-**Scripts de mapas y misiones**, debajo: los scripts que el juego ejecuta en sus mapas (los capítulos de la campaña,
+**Scripts de misión**, en la pestaña **Mapas**: los scripts que el juego ejecuta en sus mapas (los capítulos de la campaña,
 los desafíos, las Operaciones), mostrados como Python para leerlos. **Copiar** copia uno.
 
 ## El cuadro Mejora e investigación de una unidad
@@ -53,9 +53,9 @@ los desafíos, las Operaciones), mostrados como Python para leerlos. **Copiar** 
 En la página de una unidad: la unidad de la que es una mejora (**Mejora de**), sus propias mejoras, y su precio y su
 tiempo de investigación. Elige otra unidad, o **Ninguna: una unidad propia**. Consulta [[Editar unidades|Editar-unidades]].
 
-## Pestaña Todos los valores y Archivos
+## Todos los valores y Archivos
 
-Dos partes, que se eligen con el interruptor de arriba de la lista.
+Los dos están en **Archivos y ajustes**, arriba a la derecha del Studio.
 
 **Todos los valores:** cualquier objeto y valor del juego, cambiado en tu mod: añade o quita un valor, crea o borra un
 objeto, da a un valor de texto sus propias palabras. Aún no probado en el juego.

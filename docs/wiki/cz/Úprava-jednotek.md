@@ -129,7 +129,7 @@ Jednotka zobrazená ve své nabídce stavby musí být zkoumaná z jednotky, kte
 postavit, je první, výzkum až po ní. Jednotka zobrazená v datu bitvy, ve kterém je jednotka, ze které se zkoumá,
 skrytá, zastaví hru, když se ta nabídka stavby otevře (viděno ve hře), proto ji lišta kontroly jmenuje a sestavení se
 na ní zastaví. Zobrazte tu druhou jednotku znovu, nebo vyberte jinou jednotku, ze které se bude zkoumat, nebo žádnou.
-**Národy > Skrýt všechny jednotky** to udělá za vás: jednotka, která zůstane zkoumaná ze skryté, se dá koupit hned od
+**Národy > Počáteční jednotky > Začít prázdný** to udělá za vás: jednotka, která zůstane zkoumaná ze skryté, se dá koupit hned od
 začátku.
 
 ## Jednotky z jiných období

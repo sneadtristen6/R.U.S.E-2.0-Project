@@ -136,7 +136,7 @@ Una unidad que se muestra en su menú de producción debe investigarse desde una
 que puedes construir va primero, y la investigación después. Una unidad que se muestra en una fecha de batalla en la
 que la unidad desde la que se investiga está oculta detiene el juego cuando se abre ese menú de producción (visto en el
 juego), así que la barra de comprobación la nombra y la construcción se detiene en ella. Vuelve a mostrar la otra
-unidad, o elige otra unidad desde la que investigarla, o ninguna. **Naciones > Ocultar todo** lo hace por ti: una unidad
+unidad, o elige otra unidad desde la que investigarla, o ninguna. **Naciones > Unidades iniciales > Empezarla vacía** lo hace por ti: una unidad
 que se queda investigada desde una oculta pasa a poder comprarse desde el principio.
 
 ## Unidades de otras épocas

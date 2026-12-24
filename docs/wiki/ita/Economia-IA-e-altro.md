@@ -5,9 +5,9 @@
 Questi strumenti sono nello Studio, ognuno nella tua mod: una
 modifica viene salvata lì subito, e i file del gioco non vengono mai toccati.
 
-## La scheda Impostazioni IA e giocatori
+## La scheda Regole di battaglia
 
-Una scheda in tre parti: **Impostazioni dei giocatori**, **Regole del gioco** e **Giocatori del computer**.
+Due parti: **Regole della battaglia** (le impostazioni dei giocatori e le regole del gioco) e **Giocatori del computer**.
 
 ### Impostazioni dei giocatori
 
@@ -42,7 +42,7 @@ esche...).
 Visto in gioco: una carta d'inganno tolta dal menu, una spostata al suo interno, la durata di una carta, e quando Facile
 inizia ad attaccare. Il resto non ancora provato in gioco.
 
-**Script delle mappe e delle missioni**, più sotto: gli script che il gioco esegue sulle sue mappe (i capitoli della
+**Script delle missioni**, nella scheda **Mappe**: gli script che il gioco esegue sulle sue mappe (i capitoli della
 campagna, le sfide, le Operazioni), mostrati come Python da leggere. **Copia** ne copia uno.
 
 ## Il riquadro Potenziamento e ricerca di un'unità
@@ -50,9 +50,9 @@ campagna, le sfide, le Operazioni), mostrati come Python da leggere. **Copia** n
 Nella pagina di un'unità: l'unità di cui è un potenziamento (**Potenziamento di**), i suoi potenziamenti, e il prezzo e il
 tempo della sua ricerca. Scegli un'altra unità, oppure **Nessuna: un'unità a sé**. Vedi [[Modificare le unità|Modificare-le-unità]].
 
-## La scheda Tutti i valori e i file
+## Tutti i valori e File
 
-Due parti, scelte con l'interruttore in cima all'elenco.
+Entrambi sono sotto **File e impostazioni**, in alto a destra nello Studio.
 
 **Tutti i valori:** qualsiasi oggetto e valore del gioco, cambiato nella tua mod: aggiungi o togli un valore, crea o elimina
 un oggetto, dai a un valore di testo parole sue. Non ancora provato in gioco.

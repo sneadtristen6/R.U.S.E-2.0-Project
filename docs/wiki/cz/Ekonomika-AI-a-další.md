@@ -5,9 +5,9 @@
 Tyto nástroje jsou ve Studiu, každý ve vašem vlastním modu:
 změna se tam uloží hned a soubory hry se nikdy nemění.
 
-## Záložka Nastavení počítače a hráčů
+## Záložka Pravidla bitvy
 
-Jedna záložka ve třech částech: **Nastavení hráčů**, **Pravidla hry** a **Počítačoví hráči**.
+Dvě části: **Pravidla bitvy** (nastavení hráčů a pravidla hry) a **Počítačoví hráči**.
 
 ### Nastavení hráčů
 
@@ -42,7 +42,7 @@ všechny počítačové hráče (hodnota armády, při které zaútočí, jeho m
 Viděno ve hře: karta lsti vyjmutá z nabídky, jiná v ní přesunutá, jak dlouho karta trvá a kdy začne útočit obtížnost
 Snadná. Zbytek zatím nevyzkoušen ve hře.
 
-**Skripty map a misí**, pod tím: skripty, které hra spouští na svých mapách (kapitoly kampaně, výzvy, operace),
+**Skripty misí**, na záložce **Mapy**: skripty, které hra spouští na svých mapách (kapitoly kampaně, výzvy, operace),
 zobrazené jako Python ke čtení. **Kopírovat** jeden zkopíruje.
 
 ## Pole Vylepšení a výzkum na stránce jednotky
@@ -50,9 +50,9 @@ zobrazené jako Python ke čtení. **Kopírovat** jeden zkopíruje.
 Na stránce jednotky: jednotka, jejímž je vylepšením (**Vylepšení jednotky**), její vlastní vylepšení a její cena a doba
 výzkumu. Vyberte jinou jednotku, nebo **Žádná: samostatná jednotka**. Viz [[Úprava jednotek|Úprava-jednotek]].
 
-## Záložka Všechny hodnoty a soubory
+## Všechny hodnoty a Soubory
 
-Dvě části, mezi kterými přepínáte přepínačem nahoře nad seznamem.
+Obojí je pod **Soubory a nastavení**, vpravo nahoře ve Studiu.
 
 **Všechny hodnoty:** jakýkoli objekt a hodnota hry, změněné ve vašem modu: přidejte nebo vyjměte hodnotu, vytvořte nebo
 smažte objekt, dejte textové hodnotě vlastní slova. Zatím nevyzkoušeno ve hře.

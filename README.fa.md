@@ -20,15 +20,15 @@
       <h3>بازی</h3>
       <b>RUSE Launcher</b><br>
       یک مجموعهٔ ماد انتخاب کنید، مادهای دلخواه را تیک بزنید، <b>بازی</b> را بزنید. بازی Steam شما همان‌طور که هست می‌ماند.<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.3.0/RUSE-Launcher-Setup-1.0.3.0.exe"><img src=".github/page/download-launcher.svg" height="32" alt="دانلود RUSE Launcher"></a><br>
-      <sub>Launcher 1.0.3.0 · Windows · به R.U.S.E.‎ روی Steam نیاز دارد</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe"><img src=".github/page/download-launcher.svg" height="32" alt="دانلود RUSE Launcher"></a><br>
+      <sub>Launcher 1.0.4.0 · Windows · به R.U.S.E.‎ روی Steam نیاز دارد</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>ساختن ماد</h3>
       <b>RUSE Studio</b><br>
       هر یگانی را تغییر دهید، یگان‌های تازه بسازید، از یک برگهٔ سفید نقشه بسازید، سپس <b>آزمایش در بازی</b> را بزنید.<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.3.0/RUSE-Studio-Setup-1.0.3.0.exe"><img src=".github/page/download-studio.svg" height="32" alt="دانلود RUSE Studio"></a><br>
-      <sub>Studio 1.0.3.0 · با <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/اولین-ماد-شما">اولین ماد شما</a> شروع کنید</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe"><img src=".github/page/download-studio.svg" height="32" alt="دانلود RUSE Studio"></a><br>
+      <sub>Studio 1.0.4.0 · با <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/اولین-ماد-شما">اولین ماد شما</a> شروع کنید</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>گرفتن ماد</h3>
@@ -57,7 +57,7 @@
   </tr>
 </table>
 
-تازه‌های این به‌روزرسانی: **[Launcher 1.0.3.0 و Studio 1.0.3.0](docs/community/release-1.0.3.0.md)**.
+تازه‌های این به‌روزرسانی: **[Launcher 1.0.4.0 و Studio 1.0.4.0](docs/community/release-1.0.4.0.md)**.
 
 ## پیش و پس
 
@@ -163,13 +163,13 @@
 <details>
 <summary><b>نصب و بازی (۵ دقیقه)</b></summary>
 
-1. [نصب‌کنندهٔ RUSE Launcher 1.0.3.0](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.3.0/RUSE-Launcher-Setup-1.0.3.0.exe) را بگیرید.
+1. [نصب‌کنندهٔ RUSE Launcher 1.0.4.0](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe) را بگیرید.
 2. آن را اجرا کنید. اگر ویندوز گفت «Windows از رایانهٔ شما محافظت کرد»: **اطلاعات بیشتر**، سپس **در هر صورت اجرا شود**.
 3. **RUSE Launcher** را باز کنید: خودش R.U.S.E.‎ را از طریق Steam پیدا می‌کند.
 4. یک نوع بازی انتخاب کنید: **بازی اصلی** برای بازی دست‌نخورده، **R.U.S.E. 2.0** برای بازی با حالت Conquest، یا یک مجموعهٔ ماد از خودتان (مادهای دلخواه را در **همهٔ مادها** تیک بزنید، سپس **افزودن به یک مجموعهٔ ماد**).
 5. **بازی** را بزنید.
 
-همهٔ گام‌ها، و اینکه اگر مشکلی پیش آمد چه کنید: **[نصب و بازی](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/نصب-و-بازی)**. برای ساختن ماد، [نصب‌کنندهٔ RUSE Studio 1.0.3.0](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.3.0/RUSE-Studio-Setup-1.0.3.0.exe) را بگیرید و با [اولین ماد شما](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/اولین-ماد-شما) شروع کنید.
+همهٔ گام‌ها، و اینکه اگر مشکلی پیش آمد چه کنید: **[نصب و بازی](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/نصب-و-بازی)**. برای ساختن ماد، [نصب‌کنندهٔ RUSE Studio 1.0.4.0](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe) را بگیرید و با [اولین ماد شما](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/اولین-ماد-شما) شروع کنید.
 
 </details>
 
@@ -181,7 +181,7 @@
 - **RUSE Launcher، برای بازیکنان.** یک نوع بازی یا مجموعه‌ای از مادها را انتخاب کنید و **بازی** را بزنید. همین.
 - **RUSE Studio، برای سازندگان ماد.** هر یگانی را تغییر دهید، یگان‌های تازه با مدل‌های سه‌بعدی خودشان بسازید، نقشه‌ها را از یک برگهٔ سفید بسازید یا نقشه‌های خود بازی را دوباره شکل دهید، سپس **آزمایش در بازی** را بزنید.
 
-هر دو برنامه در **نسخهٔ 1.0** (Launcher 1.0.3.0, Studio 1.0.3.0) هستند. این هنوز انتشار بزرگ و کامل ما نیست: بخش زیادی از 1.0 کار پشت صحنه است، و پایه‌ای است که از اینجا به بعد روی آن می‌سازیم.
+هر دو برنامه در **نسخهٔ 1.0** (Launcher 1.0.4.0, Studio 1.0.4.0) هستند. این هنوز انتشار بزرگ و کامل ما نیست: بخش زیادی از 1.0 کار پشت صحنه است، و پایه‌ای است که از اینجا به بعد روی آن می‌سازیم.
 
 **RUSE Depot، مدیر ماد بازسازی‌شده.** Studio و Launcher نسخه‌های مادشدهٔ خود را با Depot می‌سازند. در مجموعه‌های ماد نمونهٔ ما، ساختن داده‌های بازی حدود یک‌سوم کمتر از پیش زمان می‌برد. نخستین بازی ممکن است بیشتر طول بکشد، چون Launcher نسخهٔ جداگانهٔ بازی را آماده می‌کند. مادها از ‎`.rdepot` استفاده می‌کنند، و Launcher همچنان پرونده‌های قدیمی‌تر ‎`.rmod` را وارد می‌کند و اصل آن‌ها را نگه می‌دارد. اگر یک ماد تغییری داشته باشد که Depot نتواند انجام دهد، **بازی** نام ماد و تغییر را می‌گوید و **بازی بدون این ماد** را پیشنهاد می‌کند.
 
@@ -295,10 +295,10 @@ R.U.S.E. 2.0 نخستین پروژهٔ ماد من است که در وقت آز�
 <details>
 <summary><b>وضعیت و مستندات</b></summary>
 
-[![انتشار Launcher](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.3.0/RUSE-Launcher-Setup-1.0.3.0.exe)
-[![انتشار Studio](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.3.0/RUSE-Studio-Setup-1.0.3.0.exe)
+[![انتشار Launcher](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe)
+[![انتشار Studio](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe)
 
-**Launcher** برای بازیکنان (تازه‌ترین: 1.0.3.0) &middot; **Studio** برای سازندگان ماد (تازه‌ترین: 1.0.3.0) &middot; Windows &middot; به R.U.S.E.‎ روی Steam نیاز دارد
+**Launcher** برای بازیکنان (تازه‌ترین: 1.0.4.0) &middot; **Studio** برای سازندگان ماد (تازه‌ترین: 1.0.4.0) &middot; Windows &middot; به R.U.S.E.‎ روی Steam نیاز دارد
 
 **[راهنما (ویکی)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot; **[گفت‌وگوها](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot; **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[مشارکت](CONTRIBUTING.md)** &middot; **[آیین رفتار](CODE_OF_CONDUCT.md)** &middot; [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md): هر کاری که یک ماد می‌تواند بکند، پرونده به پرونده.
 
