@@ -23,7 +23,7 @@ Cada país, los siete del juego y los que añadas, tiene las mismas seis partes.
 1. **Nombre en la sala** (parte 1): en cada uno de los diez idiomas del juego. Un idioma que dejes igual conserva el nombre del juego; en un país añadido, una casilla vacía muestra el nombre inglés.
 2. **Nombre del ejército**: el nombre de su ejército donde una Operación pregunta cuál tomar. Japón y los países añadidos no tienen.
 3. **Bandera y emblema** (parte 4): **Elegir una imagen…**, o suelta una allí. Una sola imagen hace las dos, la bandera en la partida y el emblema de la sala. Se ajusta sola, y la forma redonda sigue siendo la del juego. **Quitar mi imagen** devuelve lo que había.
-4. **Color de las imágenes de sus unidades** (parte 4): al principio ninguno. Añade un color, cámbialo o quítalo, en cualquier país. Una imagen que tú diste a una unidad se queda.
+4. **Color** (parte 4): **Elegir un color…** muestra cómo se verá antes de pulsar **Usar este color**. En uno de los siete del juego va en las imágenes de las unidades, que empiezan sin color. En un país añadido va en la bandera y el emblema, en las imágenes de las unidades o en ambas, y **Quitar el color** le devuelve el aspecto del país del que es copia. Una imagen que tú hayas dado conserva sus colores.
 5. Haz clic en **Probar en el juego** para verlo.
 
 **Dejarlo todo como estaba** devuelve nombre, bandera, imágenes, unidades e investigación. Primero dice qué se va, y no pasa nada hasta que digas que sí.
@@ -36,7 +36,7 @@ Sus unidades se cambian en la pestaña **Unidades**, como siempre: **Nueva unida
 en sus menús de construcción, y las [[unidades de otras épocas|Unidades-de-otras-épocas]] pueden unirse a ellas. Lo que
 dice una unidad está en su página, bajo **Aspecto y sonido** (ver [[Música y sonidos|Música-y-sonidos]]).
 
-**Todas sus unidades a la vez:** haz clic en **Cambiar…** junto a la nación. En la parte 3, **Unidades iniciales**, **Empezarla vacía** las saca de sus menús de construcción (sus edificios se quedan) y **Conservar sus unidades** las devuelve. En la parte 5, **Unidades**, puedes llenar sus menús con
+**Todas sus unidades a la vez:** haz clic en **Cambiar…** junto a la nación. En la parte 3, **Unidades iniciales**, **Empezarla vacía** las saca de sus menús de construcción (sus edificios se quedan) y **Conservar las unidades de …** las devuelve. En la parte 5, **Unidades**, puedes llenar sus menús con
 las unidades de época de otra nación de una sola vez (cada unidad marcada con su edificio elegido; desmarca las que
 quieras y luego añade). Una unidad que se investiga desde una oculta pasa a poder comprarse desde el principio, y la
 página dice cuáles. Un edificio que se queda sin nada que construir aparece nombrado, con una forma de devolverle sus

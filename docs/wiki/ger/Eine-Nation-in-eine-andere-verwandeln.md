@@ -22,7 +22,7 @@ Jedes Land, die sieben des Spiels und die hinzugefügten, hat dieselben sechs Te
 1. **Name in der Lobby** (Teil 1): in jeder der zehn Sprachen des Spiels. Eine unveränderte Sprache behält den Namen des Spiels; bei einem hinzugefügten Land zeigt ein leeres Feld den englischen Namen.
 2. **Name der Armee**: der Name seiner Armee, wo eine Operation nach der Armee fragt. Japan und hinzugefügte Länder haben keinen.
 3. **Flagge und Emblem** (Teil 4): **Bild wählen…**, oder ein Bild dort ablegen. Ein Bild ergibt beides, die Flagge in der Partie und das Emblem in der Lobby. Es wird eingepasst, die runde Form bleibt die des Spiels. **Mein Bild herausnehmen** holt zurück, was vorher da war.
-4. **Farbe seiner Einheitenbilder** (Teil 4): anfangs keine. Fügen Sie bei jedem Land eine Farbe hinzu, ändern oder entfernen Sie sie. Ein Bild, das Sie einer Einheit selbst gegeben haben, bleibt.
+4. **Farbe** (Teil 4): **Farbe wählen…** zeigt vorher, wie es aussehen wird, bevor Sie **Diese Farbe verwenden** drücken. Bei einem der sieben des Spiels kommt sie auf die Einheitenbilder, die zuerst keine haben. Bei einem hinzugefügten Land kommt sie auf Flagge und Emblem, auf die Einheitenbilder oder auf beides, und mit **Farbe entfernen** sieht es wieder aus wie das Land, dessen Kopie es ist. Ein Bild, das Sie selbst gegeben haben, behält seine Farben.
 5. Klicken Sie auf **Im Spiel testen**, um es zu sehen.
 
 **Alles zurücksetzen** setzt Name, Flagge, Einheitenbilder, Einheiten und Forschung zurück. Zuerst steht da, was verloren geht, und nichts geschieht ohne Ihre Zustimmung.
@@ -35,7 +35,7 @@ Ihre Einheiten werden wie immer im Reiter **Einheiten** geändert: **Neue Einhei
 ihre Baumenüs, und [[Einheiten aus anderen Epochen|Einheiten-aus-anderen-Epochen]] können dazukommen. Was eine Einheit sagt, steht auf
 ihrer Seite unter **Aussehen und Klang** (siehe [[Musik und Klänge|Musik-und-Klänge]]).
 
-**Alle ihre Einheiten auf einmal:** Klick neben der Nation auf **Ändern…**. In Teil 3, **Starteinheiten**, nimmt **Leer beginnen** sie aus ihren Baumenüs (ihre Gebäude bleiben), und **Einheiten behalten** bringt sie zurück. In Teil 5, **Einheiten**, kannst du ihre Menüs in einem Schritt mit den Epocheneinheiten
+**Alle ihre Einheiten auf einmal:** Klick neben der Nation auf **Ändern…**. In Teil 3, **Starteinheiten**, nimmt **Leer beginnen** sie aus ihren Baumenüs (ihre Gebäude bleiben), und **Die Einheiten von … behalten** bringt sie zurück. In Teil 5, **Einheiten**, kannst du ihre Menüs in einem Schritt mit den Epocheneinheiten
 einer anderen Nation füllen (jede Einheit angehakt, mit gewähltem Gebäude; nimm beliebige Häkchen weg, dann hinzufügen). Eine
 Einheit, die aus einer ausgeblendeten erforscht wird, ist von Anfang an kaufbar, und die Seite sagt, welche. Ein Gebäude, dem
 nichts zum Bauen bleibt, wird genannt, mit einer Möglichkeit, ihm seine eigenen Einheiten zurückzugeben. Im Spiel gesehen

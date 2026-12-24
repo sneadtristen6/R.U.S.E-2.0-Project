@@ -23,7 +23,7 @@ Ogni paese, i sette del gioco e quelli che aggiungi, ha le stesse sei parti. Apr
 1. **Nome nella lobby** (parte 1): in ognuna delle dieci lingue del gioco. Una lingua lasciata com'è mantiene il nome del gioco; per un paese aggiunto, una casella vuota mostra il nome inglese.
 2. **Nome dell'esercito**: il nome del suo esercito dove un'Operazione chiede quale prendere. Il Giappone e i paesi aggiunti non ne hanno.
 3. **Bandiera ed emblema** (parte 4): **Scegli un'immagine…**, o trascinane una lì. Una sola immagine fa entrambe, la bandiera in partita e l'emblema nella lobby. Viene adattata, e la forma rotonda resta quella del gioco. **Togli la mia immagine** riporta ciò che c'era.
-4. **Colore delle immagini delle sue unità** (parte 4): all'inizio nessuno. Aggiungi un colore, cambialo o toglilo, su qualsiasi paese. Un'immagine data da te a un'unità resta.
+4. **Colore** (parte 4): **Scegli un colore…** mostra come sarà prima che tu prema **Usa questo colore**. Per uno dei sette del gioco va sulle immagini delle unità, che all'inizio non ne hanno. Per un paese aggiunto va su bandiera ed emblema, sulle immagini delle unità o su entrambe, e **Togli il colore** gli ridà l'aspetto del paese di cui è la copia. Un'immagine che hai dato tu mantiene i suoi colori.
 5. Fai clic su **Prova in gioco** per vederlo.
 
 **Rimetti tutto com'era** riporta nome, bandiera, immagini, unità e ricerca. Prima dice cosa va via, e non succede nulla finché non dici di sì.
@@ -36,7 +36,7 @@ Le sue unità si cambiano nella scheda **Unità**, come sempre: **Nuova unità�
 menu di costruzione, e le [[unità di altre epoche|Unità-di-altre-epoche]] possono unirsi a loro. Ciò che dice un'unità è
 nella sua pagina, sotto **Aspetto e suono** (vedi [[Musica e suoni|Musica-e-suoni]]).
 
-**Le sue unità, tutte insieme:** clicca **Cambia…** accanto alla nazione. Nella parte 3, **Unità iniziali**, **Iniziala vuota** le toglie dai suoi menu di costruzione (i suoi edifici restano) e **Tieni le sue unità** le rimette. Nella parte 5, **Unità**, puoi riempire i suoi menu con le unità d'epoca di
+**Le sue unità, tutte insieme:** clicca **Cambia…** accanto alla nazione. Nella parte 3, **Unità iniziali**, **Iniziala vuota** le toglie dai suoi menu di costruzione (i suoi edifici restano) e **Tieni le unità di …** le rimette. Nella parte 5, **Unità**, puoi riempire i suoi menu con le unità d'epoca di
 un'altra nazione in un colpo solo (ogni unità spuntata con il suo edificio scelto; togli la spunta a quelle che vuoi, poi
 aggiungi). Un'unità ricercata da una nascosta diventa acquistabile dall'inizio, e la pagina dice quali. Un edificio
 rimasto senza niente da costruire viene nominato, con un modo per ridargli le sue unità. Visto in gioco (le unità

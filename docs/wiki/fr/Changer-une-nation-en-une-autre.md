@@ -23,7 +23,7 @@ Chaque pays, les sept du jeu et ceux que vous ajoutez, a les mêmes six parties.
 1. **Nom dans le salon** (partie 1) : dans chacune des dix langues du jeu. Une langue laissée telle quelle garde le nom du jeu ; pour un pays ajouté, une case vide montre le nom anglais.
 2. **Nom de l'armée** : le nom de son armée là où une Opération demande quelle armée prendre. Le Japon et les pays ajoutés n'en ont pas.
 3. **Drapeau et emblème** (partie 4) : **Choisir une image…**, ou déposez une image à cet endroit. Une seule image fait les deux, le drapeau en partie et l'emblème du salon. Elle est ajustée pour vous, et la forme ronde reste celle du jeu. **Retirer mon image** remet ce qu'il y avait.
-4. **Couleur des images de ses unités** (partie 4) : aucune au départ. Ajoutez une couleur, changez-la ou retirez-la, pour n'importe quel pays. Une image que vous avez donnée à une unité reste.
+4. **Couleur** (partie 4) : **Choisir une couleur…** montre le résultat avant que vous cliquiez sur **Utiliser cette couleur**. Pour un des sept du jeu, elle va sur les images des unités, sans couleur au départ. Pour un pays ajouté, elle va sur le drapeau et l'emblème, sur les images des unités ou sur les deux, et **Retirer la couleur** lui rend l'aspect du pays dont il est la copie. Une image que vous avez donnée vous-même garde ses couleurs.
 5. Cliquez sur **Tester en jeu** pour le voir.
 
 **Tout remettre** remet le nom, le drapeau, les images, les unités et la recherche. Le Studio dit d'abord ce qui disparaît, et rien ne se fait sans votre accord.
@@ -36,7 +36,7 @@ Ses unités se changent dans l'onglet **Unités**, comme toujours : **Nouvelle u
 unité dans ses menus de construction, et des [[unités des autres époques|Unités-des-autres-époques]] peuvent les rejoindre.
 Ce que dit une unité se trouve sur sa page, sous **Apparence et son** (voir [[Musique et sons|Musique-et-sons]]).
 
-**Ses unités, toutes d'un coup :** cliquez sur **Changer…** à côté de la nation. Dans la partie 3, **Unités de départ**, **La vider** les retire de ses menus de construction (ses bâtiments restent) et **Garder ses unités** les remet. Dans la partie 5, **Unités**, vous pouvez remplir ses menus avec les
+**Ses unités, toutes d'un coup :** cliquez sur **Changer…** à côté de la nation. Dans la partie 3, **Unités de départ**, **La vider** les retire de ses menus de construction (ses bâtiments restent) et **Garder les unités de …** les remet. Dans la partie 5, **Unités**, vous pouvez remplir ses menus avec les
 unités d'une époque d'une autre nation en une fois (chaque unité cochée avec son bâtiment choisi ; décochez celles que vous voulez,
 puis ajoutez). Une unité recherchée depuis une unité cachée devient achetable dès le départ, et la page dit lesquelles. Un
 bâtiment qui n'a plus rien à construire est nommé, avec un moyen de lui rendre ses propres unités. Vu en jeu (unités de

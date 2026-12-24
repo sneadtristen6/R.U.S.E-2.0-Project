@@ -23,7 +23,7 @@ Každá země, sedm ze hry i ty přidané, má stejných šest částí. Otevře
 1. **Název v lobby** (část 1): v každém z deseti jazyků hry. Jazyk ponechaný beze změny si nechává název ze hry; u přidané země ukáže prázdné pole anglický název.
 2. **Název armády**: název její armády tam, kde se Operace ptá, kterou vzít. Japonsko a přidané země ho nemají.
 3. **Vlajka a znak** (část 4): **Vybrat obrázek…**, nebo obrázek přetáhněte tam. Jeden obrázek vytvoří obojí, vlajku v zápase i znak v lobby. Přizpůsobí se sám a kulatý tvar zůstává ze hry. **Odebrat můj obrázek** vrátí to, co bylo.
-4. **Barva obrázků jednotek** (část 4): na začátku žádná. U každé země můžete barvu přidat, změnit nebo odebrat. Obrázek, který jste jednotce dali sami, zůstane.
+4. **Barva** (část 4): **Vybrat barvu…** ukáže výsledek dřív, než kliknete na **Použít tuto barvu**. U jedné ze sedmi zemí hry jde na obrázky jednotek, které jsou na začátku bez barvy. U přidané země jde na vlajku a znak, na obrázky jednotek nebo na obojí, a **Odebrat barvu** jí vrátí vzhled země, jejíž je kopií. Obrázek, který jste dali sami, si nechává své barvy.
 5. Uvidíte to po kliknutí na **Vyzkoušet ve hře**.
 
 **Vrátit vše** vrátí název, vlajku, obrázky, jednotky i výzkum. Nejdřív řekne, co zmizí, a nic se nestane bez vašeho souhlasu.
@@ -36,7 +36,7 @@ Jeho jednotky se mění v záložce **Jednotky** jako vždy: **Nová jednotka…
 výroby a mohou se k nim přidat [[jednotky z jiných období|Jednotky-z-jiných-období]]. Co jednotka říká, je na její
 stránce v sekci **Vzhled a zvuk** (viz [[Hudba a zvuky|Hudba-a-zvuky]]).
 
-**Jeho jednotky, všechny najednou:** klikněte na **Změnit…** vedle národa. V části 3, **Počáteční jednotky**, je **Začít prázdný** odebere z jeho nabídek výroby (jeho budovy zůstanou) a **Ponechat jednotky** je vrátí. V části 5, **Jednotky**, můžete jeho nabídky jedním krokem naplnit jednotkami
+**Jeho jednotky, všechny najednou:** klikněte na **Změnit…** vedle národa. V části 3, **Počáteční jednotky**, je **Začít prázdný** odebere z jeho nabídek výroby (jeho budovy zůstanou) a **Ponechat jednotky: …** je vrátí. V části 5, **Jednotky**, můžete jeho nabídky jedním krokem naplnit jednotkami
 z jedné éry jiného národa (každá jednotka zaškrtnutá a s vybranou budovou; kteroukoli odškrtněte, pak přidejte).
 Jednotka zkoumaná ze skryté jednotky jde koupit hned od začátku a stránka uvádí které. Budova, které nezbude nic ke
 stavění, se jmenovitě uvede, i se způsobem, jak jí vrátit její vlastní jednotky. Viděno ve hře (jednotky Itálie

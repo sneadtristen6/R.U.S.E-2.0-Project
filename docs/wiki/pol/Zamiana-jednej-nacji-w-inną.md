@@ -23,7 +23,7 @@ Każdy kraj, siedem z gry i te dodane, ma te same sześć części. Otwórz **Na
 1. **Nazwa w lobby** (część 1): w każdym z dziesięciu języków gry. Język zostawiony bez zmian zachowuje nazwę z gry; w dodanym kraju puste pole pokazuje nazwę angielską.
 2. **Nazwa armii**: nazwa armii tam, gdzie Operacja pyta, którą wziąć. Japonia i dodane kraje jej nie mają.
 3. **Flaga i emblemat** (część 4): **Wybierz obraz…** albo upuść obraz w tym miejscu. Jeden obraz tworzy oba, flagę w meczu i emblemat w poczekalni. Zostanie dopasowany, a okrągły kształt pozostaje z gry. **Usuń mój obraz** przywraca to, co było.
-4. **Kolor obrazów jednostek** (część 4): na początku brak. W każdym kraju możesz dodać kolor, zmienić go lub usunąć. Obraz, który sam nadałeś jednostce, zostaje.
+4. **Kolor** (część 4): **Wybierz kolor…** pokazuje efekt, zanim klikniesz **Użyj tego koloru**. U jednego z siedmiu krajów gry trafia na obrazy jednostek, które na początku nie mają koloru. U dodanego kraju trafia na flagę i emblemat, na obrazy jednostek albo na oba, a **Usuń kolor** przywraca wygląd kraju, którego jest kopią. Obraz, który sam nadałeś, zachowuje swoje kolory.
 5. Kliknij **Testuj w grze**, aby to zobaczyć.
 
 **Przywróć wszystko** przywraca nazwę, flagę, obrazy, jednostki i badania. Najpierw mówi, co zniknie, i nic się nie dzieje bez twojej zgody.
@@ -36,7 +36,7 @@ Jej jednostki zmienia się w zakładce **Jednostki**, jak zawsze: **Nowa jednost
 do jej menu budowy, a [[jednostki z innych epok|Jednostki-z-innych-epok]] mogą do nich dołączyć. To, co mówi jednostka,
 jest na jej stronie, pod **Wygląd i dźwięk** (zobacz [[Muzyka i dźwięki|Muzyka-i-dźwięki]]).
 
-**Jej jednostki, wszystkie naraz:** kliknij **Zmień…** obok nacji. W części 3, **Jednostki na start**, **Zacznij pusty** usuwa je z jej menu budowy (jej budynki zostają), a **Zachowaj jednostki** je przywraca. W części 5, **Jednostki**, jej menu można jednym ruchem wypełnić jednostkami
+**Jej jednostki, wszystkie naraz:** kliknij **Zmień…** obok nacji. W części 3, **Jednostki na start**, **Zacznij pusty** usuwa je z jej menu budowy (jej budynki zostają), a **Zachowaj jednostki: …** je przywraca. W części 5, **Jednostki**, jej menu można jednym ruchem wypełnić jednostkami
 epoki innej nacji (każda jednostka zaznaczona, z wybranym budynkiem; odznacz dowolne, potem dodaj). Jednostka badana
 od ukrytej staje się dostępna do kupienia od startu, a strona mówi, które to są. Budynek, któremu nie zostało nic do
 budowania, jest wymieniony z nazwy, ze sposobem, by oddać mu jego własne jednostki. Widziane w grze (jednostki Włoch

@@ -23,7 +23,7 @@ Every country, the game's seven and the ones you add, has the same six parts. Op
 1. **Name in the lobby** (part 1): in each of the game's ten languages. A language left as it is keeps the game's name; for a country you added, an empty box shows the English name.
 2. **Army name**: its army's name where an Operation asks which army to take. Japan and the countries you add have none.
 3. **Flag and emblem** (part 4): **Choose a picture…**, or drop one there. One picture makes both, the flag in a match and the emblem in the lobby. It is fitted for you, and the round shape stays the game's. **Take my picture out** brings back what it had.
-4. **Colour of its unit pictures** (part 4): none to start with. Add a colour, change it or remove it, on any country. A picture you gave a unit yourself stays.
+4. **Colour** (part 4): **Choose a colour…** shows what it will look like before you press **Use this colour**. On one of the game's seven it goes on the unit pictures, which have none to start with. On a country you added it goes on the flag and emblem, the unit pictures or both, and **Remove the colour** makes it look like the country it is a copy of again. A picture you gave it or a unit yourself keeps its own colours.
 5. Click **Test in game** to see it.
 
 **Put it all back** puts name, flag, unit pictures, units and research back. It first says what will go, and nothing happens until you say yes.
@@ -36,7 +36,7 @@ Its units are changed on the **Units** tab, as always: **New unit…** puts a co
 [[units from other eras|Units-From-Other-Eras]] can join them. What a unit says is on its page, under **Look and sound** (see
 [[Music and sounds|Music-and-Sounds]]).
 
-**All its units at once:** click **Change…** beside the nation. In part 3, **Starting units**, **Start it empty** takes them out of its build menus (its buildings stay) and **Keep its units** puts them back. In part 5, **Units**, you can fill its menus with an era's units of another
+**All its units at once:** click **Change…** beside the nation. In part 3, **Starting units**, **Start it empty** takes them out of its build menus (its buildings stay) and **Keep the units of …** puts them back. In part 5, **Units**, you can fill its menus with an era's units of another
 nation in one go (every unit ticked with its building picked; untick any, then add). A unit researched from a hidden
 one becomes buyable from the start, and the page says which. A building left with nothing to build is named, with a
 way to give it its own units back. Seen in the game (Italy's units hidden, China's era units in its menus).

@@ -677,21 +677,21 @@ r2.unit.us_marines.name,R2MARINE,US Marines,Marines US,US-Marines,Marines USA,Ma
   `key` a country has in `nations.toml`.
   - `nations.toml`, beside `mod.toml`: the countries a mod adds, at most nine, each a whole copy of one of the seven:
     `[[nation]]` with `number` (from 8 on, no gap), `key`, `name` (1 to 24 letters), `from` (0 to 6) and `colour` (a name or
-    `[red, green, blue]`, its flag's); and `[nation.names]`, its name in other languages (`fr = "..."`; a language left out
+    `[red, green, blue]`, its flag's, or `"none"`: the flag and emblem of the country it is a copy of, as they are); and `[nation.names]`, its name in other languages (`fr = "..."`; a language left out
     shows `name`). The Studio makes `src/nations.rndf` and `text/nations.flash_txt.csv` from it. Only one mod of a set can
     add countries. Quick match and Ranked offer the seven only.
   - `files/nations/<key>.png`, 256 x 256: the country's own flag and emblem. The build makes both of the game's sizes from
     it, the flag (28 x 28: the loading screen, the plate over a headquarters, replays) and the emblem (64 x 64: the lobby and
     the end of a match), each with the game's own round shape. Of two mods with a picture for one country the later one's is
     used, and that is said. Without one, one of the seven keeps the game's, and an added country has its original's in its
-    colour. An app before 1.0.4.0 doesn't know the file; for one of the seven the Studio also writes the flag to
+    colour. The colour never changes a picture of the mod's own. An app before 1.0.4.0 doesn't know the file; for one of the seven the Studio also writes the flag to
     `files/replace` as above. Read back out of the built files; the emblem of a mod's own not seen in the game yet.
   - `files/nations/countries.toml`: what the Studio notes of the colour of a country's unit pictures (`[unit-pictures]`
     `germany = [30, 140, 40]`, or `"none"`). The pictures themselves are ordinary ones: `files/replace` for the seven's
     units, `files/cards/<unit>_N08.png` for an added country's. The build reads one thing from it: a colour is that country's
     alone, so a unit of another country that shows the same picture (a copy, a new unit made from it) keeps the game's.
   - The mod's format number is 4 with a `nations.toml`, and 5 when it also has new units made from an added country's own, a
-    picture or a name in another language for one: Studio and Launcher before 1.0.4.0 refuse a 5.
+    picture, a name in another language or no colour (`"none"`) for one: Studio and Launcher before 1.0.4.0 refuse a 5.
 - `files/add/mods/<mod id>/<name>.<source ext>` adds a new file, referenced from `.rndf` by its game path.
 - **Any game file, whole (2026-10-08, `rusemod.gamefiles`; not tried in the game yet):** the Studio's **All values and
   files** tab (its Files part) shows every file in the game's packs; *Change it with a file of mine…* puts a file of the modder's in place of the
