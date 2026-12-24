@@ -8,7 +8,8 @@ the Studio is in the order you work, and both apps take better care of your file
 
 **Units for the nations you add.** An added nation now has its button on the **Units** tab, like the USA or Germany. Pick
 it to see and change its units. **New unit…** works there too, and the new unit goes into that nation's build menus. RUSE
-Decoy, the voices and the battle dates know the nation as well.
+Decoy, the voices and the battle dates know the nation as well. Friends who play such a mod with you need this version
+of the Launcher too: the older one says so.
 
 ![RUSE Studio: the units of an added nation, Canada, on the Units tab](https://raw.githubusercontent.com/sneadtristen6/R.U.S.E-2.0-Project/main/docs/images/studio-1.0.4.0-added-nation-units.jpg)
 
