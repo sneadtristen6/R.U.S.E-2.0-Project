@@ -18,15 +18,17 @@ To cała kopia, z każdą jednostką, budynkiem i kartą. Tylko jeden mod w zest
 
 ## Jej nazwa i flaga
 
-1. Otwórz zakładkę **Nacje** i kliknij **Zmień…** obok nacji.
-2. **Nazwa w lobby**: jak nazywa ją lista nacji w lobby, w każdym z dziesięciu języków gry. Język pozostawiony bez
-   zmian zachowuje nazwę z gry.
-3. **Nazwa armii**: nazwa jej armii tam, gdzie Operacja pyta, którą armię wziąć.
-4. **Flaga**: **Wybierz obraz…** albo upuść obraz na pole. Dowolny obraz flagi: zostaje dopasowany do flagi gry, a
-   okrągły kształt pozostaje taki jak w grze. **Flaga z gry** ją przywraca.
-5. Kliknij **Testuj w grze**, by to zobaczyć.
+Każdy kraj, siedem z gry i te dodane, ma te same sześć części. Otwórz **Nacje** i kliknij obok niego **Zmień…**.
 
-**Przywróć wszystko** sprawia, że nacja znów jest taka jak w grze.
+1. **Nazwa w lobby** (część 1): w każdym z dziesięciu języków gry. Język zostawiony bez zmian zachowuje nazwę z gry; w dodanym kraju puste pole pokazuje nazwę angielską.
+2. **Nazwa armii**: nazwa armii tam, gdzie Operacja pyta, którą wziąć. Japonia i dodane kraje jej nie mają.
+3. **Flaga i emblemat** (część 4): **Wybierz obraz…** albo upuść obraz w tym miejscu. Jeden obraz tworzy oba, flagę w meczu i emblemat w poczekalni. Zostanie dopasowany, a okrągły kształt pozostaje z gry. **Usuń mój obraz** przywraca to, co było.
+4. **Kolor obrazów jednostek** (część 4): na początku brak. W każdym kraju możesz dodać kolor, zmienić go lub usunąć. Obraz, który sam nadałeś jednostce, zostaje.
+5. Kliknij **Testuj w grze**, aby to zobaczyć.
+
+**Przywróć wszystko** przywraca nazwę, flagę, obrazy, jednostki i badania. Najpierw mówi, co zniknie, i nic się nie dzieje bez twojej zgody.
+
+Dodany kraj mówi kwestie tego, z którego jest skopiowany: kwestię zmienioną tam słychać w obu.
 
 ## Jej jednostki
 
@@ -42,9 +44,7 @@ ukryte, jednostki epok Chin w jej menu).
 
 ## Co widziano w grze
 
-Widziane (z Włoch zrobiono Chiny): nowa nazwa na liście nacji w lobby, nowa flaga obok nazwy gracza w meczu, brak
-crasha. Własny przycisk nacji w lobby rysuje swoje flagi wewnątrz pliku menu gry, więc wciąż pokazuje flagę z gry.
-Jeszcze nie widziane: nowa flaga na ekranie ładowania i w powtórkach.
+Widziane (Włochy zmienione w Chiny): nowa nazwa na liście nacji w poczekalni, nowa flaga obok nazwy gracza w meczu, bez awarii. Jeszcze nie widziane: własny obraz jako emblemat w poczekalni i na końcu meczu oraz nowa flaga na ekranie ładowania i w powtórkach.
 
 ## Gdy Testuj w grze się zatrzyma
 

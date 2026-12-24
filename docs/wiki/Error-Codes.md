@@ -3658,6 +3658,36 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 - **What it means:** A check in adding a mod's nations to the game: it stops the build.
 - **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
 
+### BLD-539
+
+- **The app says:** “nation …: its names are a table, a name for each language”
+- **What it means:** A check in reading the nations a mod adds: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-540
+
+- **The app says:** “nation …: the game has no language …: …”
+- **What it means:** A check in reading the nations a mod adds: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-541
+
+- **The app says:** “it is … x …, and a country's picture is … x …”
+- **What it means:** A check in countrypics: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-542
+
+- **The app says:** “not the plain picture of one level expected of a flag (…, … levels, …)”
+- **What it means:** A check in countrypics: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-543
+
+- **The app says:** “ZZ_Win.dat has no …”
+- **What it means:** A check in countrypics: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
 ## Codes no longer used
 
 Older versions of the apps gave these. Update the apps: the newest version doesn't meet them this way.

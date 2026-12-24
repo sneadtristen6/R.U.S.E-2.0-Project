@@ -17,15 +17,17 @@ Sie ist eine ganze Kopie, mit jeder Einheit, jedem Gebäude und jeder Karte. Nur
 
 ## Ihr Name und ihre Flagge
 
-1. Öffne den Reiter **Nationen** und klick neben der Nation auf **Ändern…**.
-2. **Name in der Lobby**: wie die Nationenliste der Lobby sie nennt, in jeder der zehn Sprachen des Spiels. Eine Sprache, die so
-   bleibt, wie sie ist, behält den Namen des Spiels.
-3. **Name der Armee**: der Name ihrer Armee, wo eine Operation fragt, welche Armee du nehmen willst.
-4. **Flagge**: **Bild wählen…**, oder leg eins im Feld ab. Jedes Bild der Flagge geht: es wird an die Flagge des Spiels angepasst,
-   und die runde Form bleibt die des Spiels. **Flagge des Spiels** holt sie zurück.
-5. Klick auf **Im Spiel testen**, um sie zu sehen.
+Jedes Land, die sieben des Spiels und die hinzugefügten, hat dieselben sechs Teile. Öffnen Sie **Nationen** und klicken Sie daneben auf **Ändern…**.
 
-**Alles zurücksetzen** macht die Nation wieder zu der des Spiels.
+1. **Name in der Lobby** (Teil 1): in jeder der zehn Sprachen des Spiels. Eine unveränderte Sprache behält den Namen des Spiels; bei einem hinzugefügten Land zeigt ein leeres Feld den englischen Namen.
+2. **Name der Armee**: der Name seiner Armee, wo eine Operation nach der Armee fragt. Japan und hinzugefügte Länder haben keinen.
+3. **Flagge und Emblem** (Teil 4): **Bild wählen…**, oder ein Bild dort ablegen. Ein Bild ergibt beides, die Flagge in der Partie und das Emblem in der Lobby. Es wird eingepasst, die runde Form bleibt die des Spiels. **Mein Bild herausnehmen** holt zurück, was vorher da war.
+4. **Farbe seiner Einheitenbilder** (Teil 4): anfangs keine. Fügen Sie bei jedem Land eine Farbe hinzu, ändern oder entfernen Sie sie. Ein Bild, das Sie einer Einheit selbst gegeben haben, bleibt.
+5. Klicken Sie auf **Im Spiel testen**, um es zu sehen.
+
+**Alles zurücksetzen** setzt Name, Flagge, Einheitenbilder, Einheiten und Forschung zurück. Zuerst steht da, was verloren geht, und nichts geschieht ohne Ihre Zustimmung.
+
+Ein hinzugefügtes Land sagt die Sätze des Landes, von dem es kopiert ist: Ein dort geänderter Satz ist bei beiden zu hören.
 
 ## Ihre Einheiten
 
@@ -41,9 +43,7 @@ nichts zum Bauen bleibt, wird genannt, mit einer Möglichkeit, ihm seine eigenen
 
 ## Was im Spiel gesehen wurde
 
-Gesehen (Italien zu China gemacht): der neue Name in der Nationenliste der Lobby, die neue Flagge neben dem Namen des Spielers in
-einer Partie, kein Absturz. Der eigene Nationen-Knopf der Lobby zeichnet seine Flaggen in der Menüdatei des Spiels, darum zeigt er
-noch die Flagge des Spiels. Noch nicht gesehen: die neue Flagge auf dem Ladebildschirm und in Wiederholungen.
+Gesehen (Italien zu China gemacht): der neue Name in der Nationenliste der Lobby, die neue Flagge neben dem Spielernamen in einer Partie, kein Absturz. Noch nicht gesehen: ein eigenes Bild als Emblem in der Lobby und am Ende einer Partie sowie die neue Flagge im Ladebildschirm und in Wiederholungen.
 
 ## Wenn Im Spiel testen anhält
 

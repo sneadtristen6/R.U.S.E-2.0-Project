@@ -18,15 +18,17 @@ Je to celá kopie, s každou jednotkou, budovou a kartou. Národy může přidá
 
 ## Jeho název a vlajka
 
-1. Otevřete záložku **Národy** a klikněte na **Změnit…** vedle národa.
-2. **Název v lobby**: jak ho nazývá seznam národů v lobby, v každém z deseti jazyků hry. Jazyk, který necháte, jak
-   je, si ponechá název ze hry.
-3. **Název armády**: název jeho armády tam, kde se Operace ptá, kterou armádu vzít.
-4. **Vlajka**: **Vybrat obrázek…**, nebo ho přetáhněte na pole. Jakýkoli obrázek vlajky: přizpůsobí se vlajce hry a
-   kulatý tvar zůstane ze hry. **Vlajka ze hry** ji vrátí.
-5. Klikněte na **Vyzkoušet ve hře** a podívejte se.
+Každá země, sedm ze hry i ty přidané, má stejných šest částí. Otevřete **Národy** a klikněte vedle ní na **Změnit…**.
 
-**Vrátit vše** udělá z národa znovu ten ze hry.
+1. **Název v lobby** (část 1): v každém z deseti jazyků hry. Jazyk ponechaný beze změny si nechává název ze hry; u přidané země ukáže prázdné pole anglický název.
+2. **Název armády**: název její armády tam, kde se Operace ptá, kterou vzít. Japonsko a přidané země ho nemají.
+3. **Vlajka a znak** (část 4): **Vybrat obrázek…**, nebo obrázek přetáhněte tam. Jeden obrázek vytvoří obojí, vlajku v zápase i znak v lobby. Přizpůsobí se sám a kulatý tvar zůstává ze hry. **Odebrat můj obrázek** vrátí to, co bylo.
+4. **Barva obrázků jednotek** (část 4): na začátku žádná. U každé země můžete barvu přidat, změnit nebo odebrat. Obrázek, který jste jednotce dali sami, zůstane.
+5. Uvidíte to po kliknutí na **Vyzkoušet ve hře**.
+
+**Vrátit vše** vrátí název, vlajku, obrázky, jednotky i výzkum. Nejdřív řekne, co zmizí, a nic se nestane bez vašeho souhlasu.
+
+Přidaná země říká hlášky té, ze které je zkopírovaná: hláška změněná tam zazní u obou.
 
 ## Jeho jednotky
 
@@ -42,9 +44,7 @@ skryté, jednotky z ér Číny v jejích nabídkách).
 
 ## Co už bylo vidět ve hře
 
-Viděno (z Itálie Čína): nový název v seznamu národů v lobby, nová vlajka vedle jména hráče v zápase, žádný pád hry.
-Vlastní tlačítko národa v lobby kreslí své vlajky uvnitř souboru nabídky hry, takže dál ukazuje vlajku ze hry.
-Zatím neviděno: nová vlajka na obrazovce načítání a v záznamech.
+Viděno (z Itálie Čína): nový název v seznamu národů v lobby, nová vlajka vedle jména hráče v zápase, bez pádu. Ještě neviděno: vlastní obrázek jako znak v lobby a na konci zápasu a nová vlajka na načítací obrazovce a v záznamech.
 
 ## Když se Vyzkoušet ve hře zastaví
 

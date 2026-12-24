@@ -18,16 +18,17 @@ Le nuove nazioni si aggiungono alle 7 del gioco, fino a 9 in più.
 
 ## Il suo nome e la sua bandiera
 
-1. Apri la scheda **Nazioni** e clicca **Cambia…** accanto alla nazione.
-2. **Nome nella lobby**: come la chiama l'elenco delle nazioni della lobby, in ognuna delle dieci lingue del gioco. Una
-   lingua lasciata com'è mantiene il nome del gioco.
-3. **Nome dell'esercito**: il nome del suo esercito dove un'Operazione chiede quale esercito prendere.
-4. **Bandiera**: **Scegli un'immagine…**, oppure trascinane una sul riquadro. Va bene qualsiasi immagine della bandiera:
-   viene adattata alla bandiera del gioco, e la forma rotonda resta quella del gioco. **Bandiera del gioco** la rimette
-   com'era.
-5. Clicca **Prova in gioco** per vederla.
+Ogni paese, i sette del gioco e quelli che aggiungi, ha le stesse sei parti. Apri **Nazioni** e fai clic su **Cambia…** accanto.
 
-**Rimetti tutto com'era** fa tornare la nazione quella del gioco.
+1. **Nome nella lobby** (parte 1): in ognuna delle dieci lingue del gioco. Una lingua lasciata com'è mantiene il nome del gioco; per un paese aggiunto, una casella vuota mostra il nome inglese.
+2. **Nome dell'esercito**: il nome del suo esercito dove un'Operazione chiede quale prendere. Il Giappone e i paesi aggiunti non ne hanno.
+3. **Bandiera ed emblema** (parte 4): **Scegli un'immagine…**, o trascinane una lì. Una sola immagine fa entrambe, la bandiera in partita e l'emblema nella lobby. Viene adattata, e la forma rotonda resta quella del gioco. **Togli la mia immagine** riporta ciò che c'era.
+4. **Colore delle immagini delle sue unità** (parte 4): all'inizio nessuno. Aggiungi un colore, cambialo o toglilo, su qualsiasi paese. Un'immagine data da te a un'unità resta.
+5. Fai clic su **Prova in gioco** per vederlo.
+
+**Rimetti tutto com'era** riporta nome, bandiera, immagini, unità e ricerca. Prima dice cosa va via, e non succede nulla finché non dici di sì.
+
+Un paese aggiunto dice le battute di quello da cui è copiato: una battuta cambiata lì si sente da entrambi.
 
 ## Le sue unità
 
@@ -43,10 +44,7 @@ dell'Italia nascoste, le unità d'epoca della Cina nei suoi menu).
 
 ## Cosa si è visto in gioco
 
-Visto (l'Italia trasformata in Cina): il nuovo nome nell'elenco delle nazioni della lobby, la nuova bandiera accanto al nome
-del giocatore in una partita, nessun crash. Il pulsante delle nazioni della lobby disegna le sue bandiere dentro il file
-dei menu del gioco, quindi mostra ancora la bandiera del gioco. Non ancora visto: la nuova bandiera nella schermata di
-caricamento e nei replay.
+Visto (l'Italia diventata Cina): il nuovo nome nell'elenco delle nazioni della lobby, la nuova bandiera accanto al nome del giocatore in partita, nessun crash. Non ancora visti: una tua immagine come emblema nella lobby e a fine partita, e la nuova bandiera nella schermata di caricamento e nei replay.
 
 ## Se Prova in gioco si ferma
 

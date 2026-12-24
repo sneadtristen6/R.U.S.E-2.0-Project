@@ -18,15 +18,17 @@ C'est une copie entière, avec chaque unité, bâtiment et carte. Un seul mod d'
 
 ## Son nom et son drapeau
 
-1. Ouvrez l'onglet **Nations** et cliquez sur **Changer…** à côté de la nation.
-2. **Nom dans le salon** : le nom que lui donne la liste des nations du salon, dans chacune des dix langues du jeu. Une
-   langue laissée telle quelle garde le nom du jeu.
-3. **Nom de l'armée** : le nom de son armée là où une Opération demande quelle armée prendre.
-4. **Drapeau** : **Choisir une image…**, ou déposez-en une sur le cadre. N'importe quelle image du drapeau : elle est
-   ajustée au drapeau du jeu, et la forme ronde reste celle du jeu. **Drapeau du jeu** le remet.
+Chaque pays, les sept du jeu et ceux que vous ajoutez, a les mêmes six parties. Ouvrez **Nations** et cliquez sur **Changer…** à côté de lui.
+
+1. **Nom dans le salon** (partie 1) : dans chacune des dix langues du jeu. Une langue laissée telle quelle garde le nom du jeu ; pour un pays ajouté, une case vide montre le nom anglais.
+2. **Nom de l'armée** : le nom de son armée là où une Opération demande quelle armée prendre. Le Japon et les pays ajoutés n'en ont pas.
+3. **Drapeau et emblème** (partie 4) : **Choisir une image…**, ou déposez une image à cet endroit. Une seule image fait les deux, le drapeau en partie et l'emblème du salon. Elle est ajustée pour vous, et la forme ronde reste celle du jeu. **Retirer mon image** remet ce qu'il y avait.
+4. **Couleur des images de ses unités** (partie 4) : aucune au départ. Ajoutez une couleur, changez-la ou retirez-la, pour n'importe quel pays. Une image que vous avez donnée à une unité reste.
 5. Cliquez sur **Tester en jeu** pour le voir.
 
-**Tout remettre** rend la nation à nouveau celle du jeu.
+**Tout remettre** remet le nom, le drapeau, les images, les unités et la recherche. Le Studio dit d'abord ce qui disparaît, et rien ne se fait sans votre accord.
+
+Un pays ajouté dit les répliques de celui dont il est la copie : une réplique changée là s'entend chez les deux.
 
 ## Ses unités
 
@@ -42,10 +44,7 @@ l'Italie cachées, unités d'époque de la Chine dans ses menus).
 
 ## Ce qui a été vu en jeu
 
-Vu (l'Italie devenue la Chine) : le nouveau nom dans la liste des nations du salon, le nouveau drapeau à côté du nom du
-joueur pendant une partie, aucun plantage. Le bouton de nation du salon dessine ses drapeaux dans le fichier de menu du
-jeu, donc il montre encore le drapeau du jeu. Pas encore vu : le nouveau drapeau sur l'écran de chargement et dans les
-replays.
+Vu (l'Italie devenue la Chine) : le nouveau nom dans la liste des nations du salon, le nouveau drapeau à côté du nom du joueur en partie, aucun plantage. Pas encore vu : votre image comme emblème dans le salon et en fin de partie, et le nouveau drapeau sur l'écran de chargement et dans les replays.
 
 ## Si Tester en jeu s'arrête
 

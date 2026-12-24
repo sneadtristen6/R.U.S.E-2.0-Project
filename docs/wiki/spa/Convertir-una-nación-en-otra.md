@@ -18,15 +18,17 @@ Es una copia entera, con cada unidad, edificio y carta. Solo un mod de un conjun
 
 ## Su nombre y su bandera
 
-1. Abre la pestaña **Naciones** y haz clic en **Cambiar…** junto a la nación.
-2. **Nombre en la sala**: cómo la llama la lista de naciones de la sala, en cada uno de los diez idiomas del juego. Un
-   idioma que se deja como está conserva el nombre del juego.
-3. **Nombre del ejército**: el nombre de su ejército donde una Operación pregunta qué ejército llevar.
-4. **Bandera**: **Elegir una imagen…**, o suelta una en el recuadro. Cualquier imagen de la bandera: se ajusta a la
-   bandera del juego, y la forma redonda sigue siendo la del juego. **Bandera del juego** la devuelve.
-5. Haz clic en **Probar en el juego** para verla.
+Cada país, los siete del juego y los que añadas, tiene las mismas seis partes. Abre **Naciones** y haz clic en **Cambiar…** a su lado.
 
-**Dejarlo todo como estaba** vuelve a hacer de la nación la del juego.
+1. **Nombre en la sala** (parte 1): en cada uno de los diez idiomas del juego. Un idioma que dejes igual conserva el nombre del juego; en un país añadido, una casilla vacía muestra el nombre inglés.
+2. **Nombre del ejército**: el nombre de su ejército donde una Operación pregunta cuál tomar. Japón y los países añadidos no tienen.
+3. **Bandera y emblema** (parte 4): **Elegir una imagen…**, o suelta una allí. Una sola imagen hace las dos, la bandera en la partida y el emblema de la sala. Se ajusta sola, y la forma redonda sigue siendo la del juego. **Quitar mi imagen** devuelve lo que había.
+4. **Color de las imágenes de sus unidades** (parte 4): al principio ninguno. Añade un color, cámbialo o quítalo, en cualquier país. Una imagen que tú diste a una unidad se queda.
+5. Haz clic en **Probar en el juego** para verlo.
+
+**Dejarlo todo como estaba** devuelve nombre, bandera, imágenes, unidades e investigación. Primero dice qué se va, y no pasa nada hasta que digas que sí.
+
+Un país añadido dice las frases de aquel del que es copia: una frase cambiada allí se oye en los dos.
 
 ## Sus unidades
 
@@ -42,10 +44,7 @@ propias unidades. Visto en el juego (las unidades de Italia ocultas, las unidade
 
 ## Lo que se ha visto en el juego
 
-Visto (Italia convertida en China): el nombre nuevo en la lista de naciones de la sala, la bandera nueva junto al
-nombre del jugador en una partida, ningún cierre del juego. El propio botón de nación de la sala dibuja sus banderas
-dentro del archivo de menús del juego, así que sigue mostrando la bandera del juego. Aún no visto: la bandera nueva en
-la pantalla de carga y en las repeticiones.
+Visto (Italia convertida en China): el nuevo nombre en la lista de naciones de la sala, la nueva bandera junto al nombre del jugador en la partida, sin cierres. Aún no visto: una imagen tuya como emblema en la sala y al final de la partida, y la nueva bandera en la pantalla de carga y en las repeticiones.
 
 ## Si Probar en el juego se detiene
 

@@ -18,15 +18,17 @@ nation gets, and makes cards of your own: up to 8 effects a card, up to 3 own ca
 
 ## Its name and flag
 
-1. Open the **Nations** tab and click **Change…** beside the nation.
-2. **Name in the lobby**: what the lobby's nation list calls it, in each of the game's ten languages. A language left as
-   it is keeps the game's name.
-3. **Army name**: its army's name where an Operation asks which army to take.
-4. **Flag**: **Choose a picture…**, or drop one on the box. Any picture of the flag: it's fitted to the game's flag, and
-   the round shape stays the game's. **Game's flag** takes it back.
+Every country, the game's seven and the ones you add, has the same six parts. Open **Nations** and click **Change…** beside it.
+
+1. **Name in the lobby** (part 1): in each of the game's ten languages. A language left as it is keeps the game's name; for a country you added, an empty box shows the English name.
+2. **Army name**: its army's name where an Operation asks which army to take. Japan and the countries you add have none.
+3. **Flag and emblem** (part 4): **Choose a picture…**, or drop one there. One picture makes both, the flag in a match and the emblem in the lobby. It is fitted for you, and the round shape stays the game's. **Take my picture out** brings back what it had.
+4. **Colour of its unit pictures** (part 4): none to start with. Add a colour, change it or remove it, on any country. A picture you gave a unit yourself stays.
 5. Click **Test in game** to see it.
 
-**Put it all back** makes the nation the game's again.
+**Put it all back** puts name, flag, unit pictures, units and research back. It first says what will go, and nothing happens until you say yes.
+
+A country you added says the lines of the one it was copied from: a line changed there is heard from both.
 
 ## Its units
 
@@ -41,9 +43,7 @@ way to give it its own units back. Seen in the game (Italy's units hidden, China
 
 ## What's been seen in the game
 
-Seen (Italy made China): the new name in the lobby's nation list, the new flag beside the player's name in a match, no
-crash. The lobby's own nation button draws its flags inside the game's menu file, so it still shows the game's flag.
-Not seen yet: the new flag on the loading screen and in replays.
+Seen (Italy made China): the new name in the lobby's nation list, the new flag beside the player's name in a match, no crash. Not seen yet: a picture of your own as the emblem in the lobby and at the end of a match, and the new flag on the loading screen and in replays.
 
 ## If Test in game stops
 
