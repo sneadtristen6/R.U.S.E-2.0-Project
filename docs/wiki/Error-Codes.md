@@ -3553,13 +3553,13 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 ### BLD-521
 
 - **The app says:** “the added nations: …”
-- **What it means:** A check in addednations: it stops the build.
+- **What it means:** A check in reading the nations a mod adds: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-522
 
 - **The app says:** “added nations are taken in by rusemod.build.build_and_write, not by build_pack alone”
-- **What it means:** A check in addednations: it stops the build.
+- **What it means:** A check in reading the nations a mod adds: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-523
@@ -3577,20 +3577,86 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 ### BLD-525
 
 - **The app says:** “… both add nations, and both begin at number …: take one of them out”
-- **What it means:** A check in morenations: it stops the build.
-- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
 
 ### BLD-526
 
 - **The app says:** “the added nations' tables, pictures and scripts aren't in this build: the apps' build goes another way now”
-- **What it means:** A check in morenations: it stops the build.
-- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
 
 ### BLD-527
 
 - **The app says:** “this copy would have added nations in its data and the game's own program, which stops at their numbers: nothing was written”
-- **What it means:** A check in morenations: it stops the build.
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
+
+### BLD-528
+
+- **The app says:** “nation …: its key is 2 to 24 small letters, digits and '-', beginning with a letter, and not a game nation's, not …”
+- **What it means:** A check in reading the nations a mod adds: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-529
+
+- **The app says:** “…: it is a copy of one of the game's seven, 0 to 6 (…), not …”
+- **What it means:** A check in reading the nations a mod adds: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-530
+
+- **The app says:** “… isn't the game: it hasn't got … and ZZ_Win.dat”
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
+
+### BLD-531
+
+- **The app says:** “the game's ZZ_Win.dat has no …”
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
+
+### BLD-532
+
+- **The app says:** “the game's scripts have no …”
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
+
+### BLD-533
+
+- **The app says:** “… is in none of the game's flag packs”
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
+
+### BLD-534
+
+- **The app says:** “not an uncompressed film of the game's menus”
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
+
+### BLD-535
+
+- **The app says:** “quick match's or ranked's nation list isn't where it is expected”
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
+
+### BLD-536
+
+- **The app says:** “added nations are given as whole numbers, number and game nation: …”
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
+
+### BLD-537
+
+- **The app says:** “nation … says it is a copy of nation …, and the game's own seven are 0 to 6”
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
+
+### BLD-538
+
+- **The app says:** “this RUSE.exe doesn't hold the game's own bytes where the nations' change goes, so nothing was changed. It is another version, or it is changed already. Different: ……”
+- **What it means:** A check in adding a mod's nations to the game: it stops the build.
+- **What to do:** The game's files aren't as adding a nation needs them. In Steam, check R.U.S.E.'s files (Library, right-click R.U.S.E., Properties, Installed Files, Verify integrity of game files), then press Play again. If it happens again, report it with the code (Help, Report a problem).
 
 ## Codes no longer used
 
