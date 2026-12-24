@@ -1995,12 +1995,23 @@ The builder sorts every file a mod set changes into one of two groups. Authors n
 
 ## 11. Game updates
 
-- At build time, the builder records a **base hash** for every object or file a mod touches.
-- On a new game build:
-  - unchanged targets rebase automatically
-  - changed targets are flagged for a 3-way review (old base, new base, mod)
-  - missing targets are errors
-- `game.builds` in the manifest is updated when the author confirms.
+What the apps do today when the game gets a new build:
+
+- Play and Test in game build again, and put each mod's changes on the game's files as they are now.
+- **Objects and values** (§5) are found by name. A target that is gone stops the build, with an error that says the mod
+  needs a rebase. A target that is still there, but that the update changed, isn't noticed: the mod's change goes on top
+  without a word. So test a mod again after a game update.
+- **A game file changed whole** (§7) is kept with the SHA-256 of the file it was made from. When the update changed that file,
+  the build stops and says to make the change again.
+- `game.builds` in the manifest names the build the mod was exported on: Export writes it. Play doesn't read it. The Launcher
+  doesn't take a mod update made for another game build than the player's.
+
+Planned, not built yet:
+
+- a **base hash** kept in the mod for every object it changes, not only for whole files
+- on a new game build, targets that stayed the same go through, and changed ones are shown to the author beside each other
+  (old, new, the mod's) to decide
+- `game.builds` gets the new build when the author confirms
 
 ## 12. Mod sets, lockfiles, fingerprints and join codes
 
