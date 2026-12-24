@@ -42,6 +42,9 @@ from our list count as cheat mods however you add them, so a copy you added by h
 
 **Letters like ë or И in your Windows name** no longer stop a mod that paints a map.
 
+**The window loads whole.** On a busy PC an app could open without some of its pages, so a tab or a list was missing. Both apps
+wait for every page now.
+
 **Known bug, still there:** more than 2 effects on one ruse card can go wrong in a match. Keep it to 2 for now.
 
 The installers are on [Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases).
