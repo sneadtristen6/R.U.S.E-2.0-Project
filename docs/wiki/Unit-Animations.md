@@ -76,7 +76,7 @@ A unit copied from one with animations of its own plays the same ones.
      says how many).
    - **Your copy** and its name: shown when this unit plays a copy of yours (below); it's then picked to start with.
 4. Change it:
-   - **Speed**: 100% is the game's, 200% twice as fast, 50% half as fast. Saved when you let go.
+   - **Speed**: 100% is the game's, 200% twice as fast, 50% half as fast. Its sounds and effects move along (Studio 1.1.0.0). Saved when you let go.
    - **Use instead**: another animation of the same body in its place (riflemen could run the way they flee).
    - **A bone**, with **Size**, **Turn about** and **Turn**: one part of the body made bigger, or turned, all along the
      animation.

@@ -7,7 +7,8 @@
 
 | What | Where |
 |---|---|
-| The Studio's mods | `Documents\RUSE 2.0\Mods\<mod>`; map changes in `Maps`, exported files in `Exports`, backups in `Backups`. In the Studio, **Settings → Where your files are** opens each one, and the mod menu's **Show this mod's folder** opens the one you're editing |
+| The Studio's mods | `Documents\RUSE 2.0\Mods\<mod>`, one folder for everything: units, nations, sounds, rules, maps and battles. Exported files are in `Exports`, backups in `Backups`. In the Studio, **Settings → Where your files are** opens each one, and **Show this mod's folder** on Home opens the one you're editing |
+| Map projects from before | `Documents\RUSE 2.0\Maps\<name>`: until one mod held everything, maps had folders of their own. They are in the same list, and the Studio offers once to join the two you had open. **Bring in from another mod…** does it any time. Both only copy: the folder you bring in stays as it is, and yours is backed up first |
 | The launcher's installed mods | `%LOCALAPPDATA%\RUSE Mod Platform\library` |
 | Modded copies of the game | The folder you choose in Settings (**Where modded copies go**, in either app); the recommended place is `RUSE-Instances` on the same drive as the game (for example `D:\RUSE-Instances`), where a copy shares the game's files. On another drive each copy is a full copy of the game: slower and bigger. The game's clean backup (`RUSE-Backup`) goes beside it. |
 | The game itself | Never changed by the apps, unless you ask either app to restore it from its clean backup |

@@ -18,7 +18,7 @@ Step-by-step guides for **RUSE Launcher** and **RUSE Studio**. For what the proj
   right holds **Language**; the manual's other languages are on the top line of the sidebar.
 
 > [!WARNING]
-> **Still buggy, use at your own discretion:** Map Paint's textures, and both blank maps (Blank Terrain and Blank
+> **Still buggy, use at your own discretion:** the textures of **Paint** on a map, and both blank maps (Blank Terrain and Blank
 > Ocean).
 
 **For rights holders:** if you represent Eugen Systems, or anyone else whose rights you think this project affects,
@@ -49,6 +49,7 @@ starts a quick test copy on its own, to check your work as you go.
 | I want to... | Guide |
 |---|---|
 | Make my first mod (10 minutes, start here) | [[Your first mod|Your-First-Mod]] |
+| See a finished battle and how it was made | [[The example: D-Day|Example-D-Day]] |
 | Change a unit, make a new one, swap its ammo | [[Edit units|Edit-Units]] |
 | Give a new unit or building a 3D model from Blender or any 3D tool, or put one on a map | [[Import a model|Import-a-Model]] |
 | Change a squad's soldiers: the whole squad at once in Blender, or one soldier from a model file | [[Change a squad|Change-a-Squad]] |
@@ -58,6 +59,7 @@ starts a quick test copy on its own, to check your work as you go.
 | Add units from WWI to today (WWI, WWII+, Cold War, modern), at their real size and behind research | [[Units from other eras|Units-From-Other-Eras]] |
 | Give one of the game's nations a new name and flag (China in Italy's place) | [[Make a nation into another|Make-a-Nation]] |
 | Change what each building builds and in what order, research, add buildings of my own with their own look | [[Buildings and build menus|Buildings-and-Build-Menus]] |
+| Make ruse cards of my own, and buildings that change ruses or unlock them | [[Ruse cards and buildings for them|Ruse-Cards-and-Buildings]] |
 | Replace any sound or song, add songs, change and motion-capture animations (RUSE Decoy) | [[Music and sounds|Music-and-Sounds]] |
 | Change the economy, the computer players, any value or file of the game | [[Economy, AI and more|Economy-AI-and-More]] |
 | Raise hills, dig craters, make ramps, add lakes | [[Shape the ground|Shape-the-Ground]] |

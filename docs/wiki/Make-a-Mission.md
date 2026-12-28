@@ -3,23 +3,23 @@
 > **For:** modders · **You need:** RUSE Studio 0.9.8.4 or later · **Takes:** 20 minutes for a first one
 
 A new **Operation** or **campaign chapter** you make in the Studio can play a mission of its own: its sides, its goals,
-what happens when (events) and its own camera moves. Everything is on the map screen's **Scenario** side.
+what happens when (events) and its own camera moves. Everything is in **Battle Forge**.
 
 ## 1. Make the map
 
-1. **Maps** tab: pick an Operation or a campaign chapter in the list and click **Duplicate map**.
-2. **Which one to copy:** the Operation or chapter. **Start from:** the map as it is, or **Blank Terrain** (flat land,
-   nothing on it: it starts with a mission of its own, because the copied mission needs the map's own things).
-3. Give it a name. The copy plays the mission it copies until you give it its own.
+1. **Battle Forge**, under **Missions**: click the Operation or the campaign chapter yours starts from, give it a name and click **Start it**.
+2. For flat land with nothing on it: **Maps** tab, pick the map, **Duplicate map**, **Start from:** **Blank Terrain** (it starts with a mission of its own, because the
+   copied mission needs the map's own things).
+3. The copy plays the mission it copies until you give it its own.
 
-## 2. Switch to Scenario
+## 2. Open it
 
-At the start of the map screen's bar, pick **Scenario** (beside **Map**). The map's own things (ground, buildings,
-roads) show faded and can't be grabbed by accident; switch back to **Map** to change them.
+It stands under **Missions** in Battle Forge's list: a click opens it. The card on top has its tools: **HQs**, **Spots**, **Rules**, **Goals**, **Events**,
+**Camera** and **Script** among them. The ground, the houses and the roads are changed in the **Maps** tab.
 
 ## 3. Give it a mission
 
-Click **Mission**, then **Give it a mission of its own**. It starts with the copied mission's **Sides** (a mission keeps
+Click **Rules**, then **Give it a mission of its own**. It starts with the copied mission's **Sides** (a mission keeps
 as many human sides as the one it copies).
 - **Time limit** (minutes, 0 for none) and what happens when it runs out (defeat, victory or nothing).
 - **How it's won:** every main goal done, or only by an event's victory.
@@ -28,16 +28,16 @@ as many human sides as the one it copies).
 
 ## 4. Places, units and groups
 
-- **Add a spot or zone:** named points and round or square zones the goals and events use.
-- **Add unit:** units placed at the start. Give them a **Group** name to order them in events or make destroying them a
+- **Spots:** named points and round or square zones the goals and events use.
+- **+** in a side's panel: units placed at the start. Give them a **Group** name to order them in events or make destroying them a
   goal.
-- **Add HQ start:** where a player's HQ starts (on a blank map you place every one; Test in game waits until you have).
+- **HQs:** where a player's HQ starts (on a blank map you place every one; Test in game waits until you have).
 
 ## 5. Goals
 
 **Goals > Add a goal.** Each goal is **main** (counts towards the win) or a **bonus**, with its text (English; the other
 nine languages behind *Other languages*, empty ones show the English) and how it's done:
-- a unit of the player's reaches a **zone**;
+- a unit of the player's reaches a **zone** (trucks and buildings don't count);
 - a **group** is destroyed;
 - a **time** has passed;
 - an **event** completes it.
@@ -52,7 +52,7 @@ give a side money, show or complete a goal, victory, defeat, wait, or hand a sid
 
 ## 7. Camera moves
 
-**Camera moves > Add a camera move**, then click points on the map (the height box sets how high), and a spot
+**Camera > Add a camera move**, then click points on the map (the height box sets how high), and a spot
 it keeps facing (**Look at...**). **Play it here** to check it in the view. Use it as the mission's opening, or in an event.
 
 ## 8. Test it

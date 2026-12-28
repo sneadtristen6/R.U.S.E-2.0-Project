@@ -51,7 +51,8 @@ gioco. **Il tuo modello…** lo cambia più tardi. Visto in gioco.
 ## Edifici solidi
 
 **Solido** (attivo di base) fa girare le unità intorno a un edificio piazzato invece di attraversarlo. Disattivalo per un
-edificio che deve solo essere guardato.
+edificio che deve solo essere guardato. Anche i capannoni, gli hangar, i bunker e i silos nell'elenco **Oggetti** sono edifici:
+fermano le unità allo stesso modo.
 
 ## Nascondersi dentro
 

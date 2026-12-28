@@ -87,7 +87,8 @@ nich: uděláte si je.
 - **Tvary:** tažením rohového bodu posunete hranici (sektory, které ji sdílejí, se posunou spolu). Dvojklikem na
   hranici přidáte bod; kliknutím pravým tlačítkem na bod ho odeberete. **Nový sektor:** táhněte obdélník na zemi.
   **Žádný sektor:** táhněte obdélník tam, kde žádný sektor být nemá. **Smazat sektor** dá všechnu jeho zem sektorům
-  kolem.
+  kolem. Blízko jiného sektoru se tažený bod nebo strana nového obdélníku přichytí k jeho rohu nebo hranici, takže
+  nezůstane mezera. Chcete-li mezeru nechat, držte Alt.
 - **Malovat:** vyberte sektor, pak tažením po zemi ho malujte; „Žádný sektor“ vyjme zem ze všech sektorů.
 - **Začít bez sektorů** nebo **Začít od sektorů mapy**; **Zpět** vrátí poslední změnu.
 - **Vytvořit sektory** rozřeže celou mapu na sektory zhruba tak široké, jak říká **Sektory zhruba po** (vlastní mapy hry

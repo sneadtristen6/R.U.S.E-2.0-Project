@@ -20,44 +20,48 @@ Both Windows apps are part of a free fan project. You’ll need R.U.S.E. on Stea
       <h3>Play</h3>
       <b>RUSE Launcher</b><br>
       Pick a mod set, tick the mods you want, press <b>Play</b>. Your Steam game stays as it is.<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe"><img src=".github/page/download-launcher.svg" height="32" alt="Download RUSE Launcher"></a><br>
-      <sub>Launcher 1.0.4.0 · Windows · needs R.U.S.E. on Steam</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.1.0.0/RUSE-Launcher-Setup-1.1.0.0.exe"><img src=".github/page/download-launcher.svg" height="32" alt="Download RUSE Launcher"></a><br>
+      <sub>Launcher 1.1.0.0 · Windows · needs R.U.S.E. on Steam</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>Make mods</h3>
       <b>RUSE Studio</b><br>
       Change any unit, make new ones, build maps from a blank sheet, then press <b>Test in game</b>.<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe"><img src=".github/page/download-studio.svg" height="32" alt="Download RUSE Studio"></a><br>
-      <sub>Studio 1.0.4.0 · start with <a href="https://rusemods.com/your-first-mod">Your first mod</a></sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.1.0.0/RUSE-Studio-Setup-1.1.0.0.exe"><img src=".github/page/download-studio.svg" height="32" alt="Download RUSE Studio"></a><br>
+      <sub>Studio 1.1.0.0 · start with <a href="https://rusemods.com/your-first-mod">Your first mod</a></sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>Get mods</h3>
       <b>The mod list</b><br>
-      76 community mods. Every one is a row in the Launcher's <b>All mods</b>: tick it and it comes in.<br><br>
+      77 community mods. Every one is a row in the Launcher's <b>All mods</b>: tick it and it comes in.<br><br>
       <a href="https://rusemods.com/mods"><img src=".github/page/mod-list.svg" height="32" alt="Open the mod list"></a><br>
       <sub><a href="https://github.com/sneadtristen6/Ruse-Mods">GitHub catalog</a> · <a href="https://github.com/sneadtristen6/Ruse-Mods#whats-new">What's new</a></sub>
     </td>
   </tr>
 </table>
 
+**New in 1.1: Battle Forge.** Campaign missions, operations and battles of your own, made with a few clicks in RUSE Studio: type "5 tiger", click where they stand and right click where they go. Say what happens when, add the game's own voice lines, and watch it in the **Preview** before you play. Every house, tree, road and river on the game's maps can be clicked and changed now, and Conquest's points can be moved.
+
+<p align="center"><img src="docs/images/example-d-day-3.jpg" alt="RUSE Studio's Battle Forge: the D-Day landing, with the Rangers on the beach and their arrow to the crossroads" width="800"></p>
+
 ## What we've built
 
 <table>
   <tr>
     <td width="25%" valign="top" align="center"><h2>1.0</h2>Both apps out on 13 December 2026, then <b>completely redesigned</b> on 18 December: Launcher 1.0.2.4, Studio 1.0.2.5</td>
-    <td width="25%" valign="top" align="center"><h2>76</h2>mods on the community list, each a row in the Launcher</td>
+    <td width="25%" valign="top" align="center"><h2>77</h2>mods on the community list, each a row in the Launcher</td>
     <td width="25%" valign="top" align="center"><h2>366</h2>units from the First World War to today: free 3D models, each maker credited</td>
     <td width="25%" valign="top" align="center"><h2>11</h2>languages: the game's ten, and Persian</td>
   </tr>
   <tr>
-    <td width="25%" valign="top" align="center"><h2>Conquest</h2>a new War mode (alpha): hold more of the three zones to drain the enemy's tickets</td>
+    <td width="25%" valign="top" align="center"><h2>Conquest</h2>a War mode (alpha) on all 30 battle maps, and on the Pinnacle pack's eleven: hold more points than the enemy to drain their tickets</td>
     <td width="25%" valign="top" align="center"><h2>RUSE Guard</h2>our anti-cheat: a game built with cheats or test tools plays only with players who have the same build</td>
     <td width="25%" valign="top" align="center"><h2>101</h2>new maps in the game at once, to find the limit; all of them showed and played. New maps start as blank land or open sea</td>
     <td width="25%" valign="top" align="center"><h2>⅓ less</h2>time to build the modded game data with RUSE Depot, our rebuilt mod manager: 8.1–8.4 seconds, down from 12.0–13.4, across six sample mod sets</td>
   </tr>
 </table>
 
-What's new in this patch: **[Launcher 1.0.4.0 and Studio 1.0.4.0](docs/community/release-1.0.4.0.md)**.
+What's new in this patch: **[Launcher 1.1.0.0 and Studio 1.1.0.0](docs/community/release-1.1.0.0.md)**.
 
 ## Before and after
 
@@ -68,6 +72,36 @@ What's new in this patch: **[Launcher 1.0.4.0 and Studio 1.0.4.0](docs/community
 ## Inside the apps
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/images/example-d-day-8.jpg" alt="RUSE Studio's Battle Forge: the Preview plays the battle on the map, with its message and the timeline under it" width="400"><br>
+      <sub><b>Battle Forge.</b> The Preview plays your battle on the map before you start the game.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/images/example-d-day-5.jpg" alt="RUSE Studio's Battle Forge: a card that says what happens when the crossroads are taken" width="400"><br>
+      <sub><b>What happens when.</b> An area is taken: a goal reached, a message, a new base.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/images/studio-1.1-conquest-points.jpg" alt="RUSE Studio: Conquest's points A, B and C on Blitz, ready to be moved" width="400"><br>
+      <sub><b>Conquest's points</b> on every map, to move or draw anew.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/images/studio-1.1-map.jpg" alt="RUSE Studio's map view: D-Day in 3D with its towns, the layers at the right edge" width="400"><br>
+      <sub><b>Every map in 3D.</b> Click anything on it to change it.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/images/studio-1.1-paint.jpg" alt="RUSE Studio's Paint: a colour wheel, the map's own colours, brushes and patterns" width="400"><br>
+      <sub><b>Map Paint.</b> Paint the ground's picture.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/images/studio-1.1-roads.jpg" alt="RUSE Studio's Roads: straight, curved and freeform roads, and bridges" width="400"><br>
+      <sub><b>Roads and bridges.</b> Straight, curved or freehand.</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="docs/images/redesign-launcher-before-after.png" alt="RUSE Launcher before and after: Launcher 1.0.2.3 with its mod sets and mod library on separate tabs, beside Launcher 1.0.2.4's one screen, the same mod set in both" width="400"><br>
@@ -151,25 +185,32 @@ What's new in this patch: **[Launcher 1.0.4.0 and Studio 1.0.4.0](docs/community
 
 ## Coming next
 
-- **Conquest Mode beyond alpha:** a better computer opponent, more maps and more players.
+- **Conquest Mode beyond alpha:** a better computer opponent, and Conquest on more maps than the game's own.
 - **Towns you draw:** lay out the streets, mark blocks as homes, shops or industry, and the Studio fills them with
   the game's own buildings.
-- **A real place as a map:** the map importer, which makes a real place into a map, is finally in the Studio, and
-  we're working out the final details. It isn't released yet.
+- **A real place as a map:** the map importer. A good part of its inside is in 1.1 already: it's what makes the game's
+  maps clickable. Rothenburg, Bastogne, Utah Beach and Arnhem open in the game, but turning satellite pictures into a
+  whole R.U.S.E. town is hard, and it isn't there yet. We'd rather wait until a real place looks and plays like a real
+  R.U.S.E. map than put out something half done.
 - **Generated mountains and our own high-resolution ground textures**, and Map Paint's field brush, which turns whole
   fields into wheat, ploughed earth or a green crop the way the game's own maps paint them.
 
-**[Field manual (wiki)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot;
-**[Discord](https://discord.gg/h54t5baNsC)** &middot;
-**[Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot;
-**[Report a bug](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/issues)**
+<p align="center"><img src="docs/images/real-places-december-2026.jpg" alt="Four real places in R.U.S.E. from the map importer, not finished: Rothenburg, Bastogne, Utah Beach and Arnhem" width="800"></p>
+
+## Installed from Nexus?
+
+The version of our apps on Nexus Mods doesn't update itself, because Nexus doesn't take apps that do. If you want automatic updates, download the version from here and
+install it over the one you have. Your mods and settings stay. It only installs updates that carry our signature, and you can turn it off in Settings.
+
+- [Get RUSE Launcher with automatic updates](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=launcher)
+- [Get RUSE Studio with automatic updates](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=studio)
 
 ## More
 
 <details>
 <summary><b>How to install and play (5 minutes)</b></summary>
 
-1. Get the [RUSE Launcher 1.0.4.0 installer](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe).
+1. Get the [RUSE Launcher 1.1.0.0 installer](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.1.0.0/RUSE-Launcher-Setup-1.1.0.0.exe).
 2. Run it. If Windows says "Windows protected your PC": **More info**, then **Run anyway**.
 3. Open **RUSE Launcher**: it finds R.U.S.E. through Steam by itself.
 4. Pick a play: **Vanilla** for the untouched game, **R.U.S.E. 2.0** for the game with Conquest Mode, or a mod set
@@ -178,7 +219,7 @@ What's new in this patch: **[Launcher 1.0.4.0 and Studio 1.0.4.0](docs/community
 
 Follow the [installation guide](https://rusemods.com/install-and-play) or [look up an error code](https://rusemods.com/error-codes).
 To make mods, get the
-[RUSE Studio 1.0.4.0 installer](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe) and start with
+[RUSE Studio 1.1.0.0 installer](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.1.0.0/RUSE-Studio-Setup-1.1.0.0.exe) and start with
 [Your first mod](https://rusemods.com/your-first-mod).
 
 </details>
@@ -192,7 +233,7 @@ To make mods, get the
 - **RUSE Studio, for modders.** Change any unit, make new ones with 3D models of their own, build maps from a blank
   sheet or reshape the game's own, then press **Test in game**.
 
-Both apps are at **version 1.0** (Launcher 1.0.4.0, Studio 1.0.4.0). It isn't our full grand release yet: much of 1.0 is work behind the scenes, and it is
+Both apps are at **version 1.0** (Launcher 1.1.0.0, Studio 1.1.0.0). It isn't our full grand release yet: much of 1.0 is work behind the scenes, and it is
 the base we build on from here.
 
 **RUSE Depot, the rebuilt mod manager.** Studio and Launcher use Depot to build their modded copies. In our sample
@@ -227,6 +268,15 @@ make and share mods with them; the apps themselves stay ours (see [License](#lic
 <details>
 <summary><b>What you can do with R.U.S.E. 2.0</b></summary>
 
+### Battles and missions: Battle Forge
+
+- **Any campaign mission, operation or battle map** as a version of your own, with a line of its own in the game's menus.
+- **Two armies in sight:** each side has its country, who plays it, its money and the strength of its army. A side can start without an HQ.
+- **What happens when:** messages, goals, money, reinforcements and a win, at a time or when an area is taken, somebody comes, or a group or an HQ is lost.
+- **A setup for each size and each game mode:** your 1v1 can play different from your 3v3, and 1939 different from Total War.
+- **Units for one battle:** a copy of a unit that only that battle has. **Scripts of your own** for whoever wants to go further.
+- **An example to take apart:** [D-Day landing](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/Example-D-Day), with a guide that shows how each part is made.
+
 ### Units
 
 - **Change any unit:** its price, armour, speed, weapons and every other number, with Undo, then **Test in game**.
@@ -258,9 +308,8 @@ make and share mods with them; the apps themselves stay ours (see [License](#lic
   and props. **Import model** makes a 3D model one of your map's own rocks, props, plants or trees.
 - **Map Paint:** paint the ground's picture with a colour, the map's own ground from another spot, the game's
   textures, pictures of your own or free textures online.
-- **Scenarios and missions:** move starting points, add the units a battle starts with, and missions of your own
-  with goals, events and camera moves, for Operations and campaign chapters. The Studio shows a map's and a mission's
-  scripts in plain text, through our own reader.
+- **Every part of the game's maps:** click a house, a tree, a road or a river and move, turn, swap, copy or delete it, pick all of one kind in an area, or hide whole layers. On the Pinnacle maps too.
+- **Conquest's points:** move them, give them any shape, or draw your own.
 
 ### The game's rules
 
@@ -359,10 +408,10 @@ GitHub tickets are public, so you can send the code to XUL6x3 in a private messa
 <details>
 <summary><b>Status and docs</b></summary>
 
-[![Launcher release](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe)
-[![Studio release](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe)
+[![Launcher release](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.1.0.0/RUSE-Launcher-Setup-1.1.0.0.exe)
+[![Studio release](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.1.0.0/RUSE-Studio-Setup-1.1.0.0.exe)
 
-**Launcher** for players (latest: 1.0.4.0) &middot; **Studio** for modders (latest: 1.0.4.0) &middot; Windows &middot; needs R.U.S.E. on Steam
+**Launcher** for players (latest: 1.1.0.0) &middot; **Studio** for modders (latest: 1.1.0.0) &middot; Windows &middot; needs R.U.S.E. on Steam
 
 **[Field manual (wiki)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot;
 **[Discussions](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot;
@@ -429,7 +478,7 @@ It's early, and there's much more to come. Thank you to everyone below, without 
 - **RUSE Guard was DomesticNukes' idea, and the name is his**, with his first design. sneadtristen6 and Claude built it into the apps and online; he and sneadtristen6 are its review team.
 - **A good chunk of the toughest testing:** he pushes what we build to its limits. RUSE Guard's first multiplayer matches, where the lock was proven, an imported model that found an importer bug, and the bridges on Diplomats and Vesuvio.
 - **The map maker's groundwork:** the ground units walk on, where every building, tree and prop stands, and the recipe the terrain brushes follow; the water brushes (lakes and drained rivers) from his own pull request; the game's real 3D models in the Studio's map view; and his notes on unit flags and bridge floors, now in the build's checks.
-- **The community mods:** 35 of the 76 mods on our list of supported mods are his, and part of Foreign Volunteers.
+- **The community mods:** 35 of the 77 mods on our list of supported mods are his, and part of Foreign Volunteers.
 
 ### The era units' model makers
 

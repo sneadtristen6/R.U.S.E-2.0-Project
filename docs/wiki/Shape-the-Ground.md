@@ -5,36 +5,38 @@
 
 ## Open the map
 
-1. **Maps** tab, pick the map on the left (the **«** button folds the list away for more room).
-2. Look around: drag to turn, right-drag to move, the wheel to zoom (keys: [[Map view keys|Map-View-Keys]]).
-3. In the bar along the bottom, click **Ground & water**. Its tools open above the bar, the **Ground** tab first.
+1. **Maps** tab, then a map in the list.
+2. Look around: the middle button turns, the right button moves, the wheel comes closer (keys: [[Map view keys|Map-View-Keys]]).
+3. The column at the right has the map in layers: **Layers**, **Map**, **Terrain**, **Paint**, **Trees**, **Roads**, **Buildings**, **Cover** and **Play**, with an
+   eye that hides one, and the **Bin**. A click opens a layer's tools beside it, the keys 0 to 8 do the same.
 
 ## The tools
 
-| Tool | Use it for | How |
-|---|---|---|
-| **Hill** | a round hill | one click |
-| **Raise** / **Lower** | building up or cutting down, bit by bit | drag |
-| **Crater** | a crater with a rim | one click |
-| **Plateau** | a hill with a flat top | one click |
-| **Flatten** | pulling bumps toward one height | drag |
-| **Level** | painting ground flat at the height where you start | drag |
-| **Smooth** | softening sharp edges | drag |
-| **Ramp** | an even slope, say up to a plateau | click where it starts, then where it ends |
+Click **Terrain**. Hold the left button: the land grows as long as you hold it. The right button does the opposite.
 
-**Size** and **Strength** are the sliders on the right (keys **[ ]** and **- =**).
+| Tool | Use it for |
+|---|---|
+| **Hill** | a round hill, or a round hollow |
+| **Plateau** | flat on top with soft shoulders, or a flat basin |
+| **Peak**, **Mountain** | a sharp point; spurs and gullies running down |
+| **Ridge** | a long crest: turn it the way it should run |
+| **Rolling hills** | soft hills side by side, as many as you sweep |
+| **River bed** | a winding bed, or a winding bank |
+| **Crater** | a round hole with a rim |
+| **Level** | all of it to the height where you press |
+| **Slope** | an even slope: click where it starts, then where it ends |
+| **Smooth** | bumps go, hills stay. The right button makes it rough |
+
+**Size**, **Strength** and **Stops at** (how far it goes at most) stand at the bottom (keys **[ ]** and **- =**).
 
 ## Water
 
-Click the **Water** tab (in **Ground & water**):
-
-- **Water** floods the ground below a level: the height where you start dragging, plus Strength. Drag it along a
-  valley for a river, or into a dip for a lake.
-- **Drain** puts the water back to the map's base level: rivers and lakes there dry up.
+**Water**, in **Terrain** too, fills a hollow: click in a river bed or a crater. On open land there is nothing to fill, so dig first. The right button takes water away.
+A river or a lake of the map's own is taken away by a click on it and **Delete**: [[Place buildings and trees|Place-Buildings-and-Trees]].
 
 ## Paint the ground with a texture (Studio 0.9.8.5)
 
-**Still buggy, use at your own discretion.** In the bar along the bottom, click **Map Paint**, then **Texture**. Pick
+**Still buggy, use at your own discretion.** Click **Paint** in the column at the right, then its brush. Pick
 where the texture comes from, click one, and drag on the ground:
 
 - **Game textures:** the ground textures of the game's own maps (grass, fields, sand, snow, rock, roads...), by

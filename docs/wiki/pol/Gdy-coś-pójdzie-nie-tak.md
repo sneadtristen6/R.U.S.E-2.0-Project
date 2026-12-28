@@ -163,6 +163,7 @@ Aktualizacje są podpisane: instaluje się tylko taka, która ma nasz podpis i j
 Gdy gra uruchomiona przyciskiem **Graj** albo **Testuj w grze** się zawiesi, aplikacja to mówi i podaje krótki **kod awarii**, z **Kopiuj kod**. Wyślij kod i zrzut ekranu do nas na Discordzie albo na GitHubie ([[zgłoś to|Zgłaszanie-błędu]]), razem z tym, co robiłeś tuż przed (która mapa, który rozkaz, co było na ekranie). Z włączonym **Bug Watch** znana nam awaria jest też wyjaśniona: jednostka, którą gra właśnie tworzyła, i dlaczego. Zgłoszenia awarii na edytowanych mapach sprawiły, że narzędzia map są solidne.
 
 - **Nowa mapa zawieszała grę przy wczytywaniu**, gdy folder gry miał pozostałe foldery rewizji (zgłoszenie GitHub 25). Studio 0.9.8.23 i Launcher 0.4.8.23 budują z najnowszego: zaktualizuj.
+- **Awarie naprawione w Launcher i Studio 1.1.0.0:** jednostka nuklearna zbudowana w bitwie z 1945, 1942 lub 1939 roku; mod Foreign Volunteers obok Field Manual; rozdział kampanii z Pinnacle Map Pack obok Endless Defence. Zaktualizuj obie aplikacje i naciśnij ponownie **Graj**.
 
 ## Coś innego
 

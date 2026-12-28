@@ -38,7 +38,7 @@ lidských stran, kolik jich má ta, kterou kopíruje).
 
 **Cíle > Přidat cíl.** Každý cíl je **hlavní** (počítá se do vítězství) nebo **bonusový**, se svým textem (anglicky;
 dalších devět jazyků je pod *Další jazyky*, prázdné ukazují angličtinu) a se způsobem, jak se splní:
-- jednotka hráče dorazí do **zóny**;
+- jednotka hráče dorazí do **zóny** (nákladní auta a budovy se nepočítají);
 - **skupina** je zničena;
 - uplyne **čas**;
 - splní ho **událost**.

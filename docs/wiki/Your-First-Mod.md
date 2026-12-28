@@ -19,7 +19,7 @@ The Studio opens on **What would you like to do?**: **Carry on with a mod**, **S
 2. Type a name, for example `cheap-sherman` (the name players see in the Launcher), and click **Create**. The Studio
    opens on your new mod.
 
-Already in the Studio? The header's **Mod** menu has **New mod...** too: type a name and click **Create**.
+Already in the Studio? The list under **Your mod**, at the top right, has **New mod…** too: type a name and click **Create**.
 
 From now on, everything you change is saved in this mod, never in the game.
 

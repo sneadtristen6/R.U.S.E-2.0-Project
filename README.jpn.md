@@ -18,15 +18,15 @@
       <h3>プレイ</h3>
       <b>RUSE Launcher</b><br>
       MODセットを選び、使いたい MOD にチェックを入れ、<b>プレイ</b>を押します。Steam のゲームはそのままです。<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe"><img src=".github/page/download-launcher.svg" height="32" alt="RUSE Launcher をダウンロード"></a><br>
-      <sub>Launcher 1.0.4.0 · Windows · Steam 版の R.U.S.E. が必要</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.1.0.0/RUSE-Launcher-Setup-1.1.0.0.exe"><img src=".github/page/download-launcher.svg" height="32" alt="RUSE Launcher をダウンロード"></a><br>
+      <sub>Launcher 1.1.0.0 · Windows · Steam 版の R.U.S.E. が必要</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>MOD を作る</h3>
       <b>RUSE Studio</b><br>
       どのユニットでも変更し、新しいユニットを作り、白紙からマップを作って、<b>ゲームでテスト</b>を押します。<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe"><img src=".github/page/download-studio.svg" height="32" alt="RUSE Studio をダウンロード"></a><br>
-      <sub>Studio 1.0.4.0 · まずは<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/はじめてのMOD">はじめてのMOD</a>から</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.1.0.0/RUSE-Studio-Setup-1.1.0.0.exe"><img src=".github/page/download-studio.svg" height="32" alt="RUSE Studio をダウンロード"></a><br>
+      <sub>Studio 1.1.0.0 · まずは<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/はじめてのMOD">はじめてのMOD</a>から</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>MOD を手に入れる</h3>
@@ -38,6 +38,10 @@
   </tr>
 </table>
 
+**1.1 の新機能：Battle Forge。** 自分のキャンペーンミッション、作戦、バトルを、RUSE Studio で数クリックで作れます。「5 tiger」と入力し、立たせる場所をクリックし、向かう場所を右クリックします。いつ何が起こるかを決め、ゲームの音声を加え、プレイする前に**プレビュー**で確かめられます。ゲームのマップの家、木、道路、川はすべてクリックして変更でき、Conquest のポイントも動かせます。
+
+<p align="center"><img src="docs/images/example-d-day-3.jpg" alt="RUSE Studio の Battle Forge：海岸のレンジャーと、交差点へ向かう矢印" width="800"></p>
+
 ## 私たちが作ったもの
 
 <table>
@@ -48,14 +52,14 @@
     <td width="25%" valign="top" align="center"><h2>11</h2>対応言語：ゲームの10言語とペルシア語</td>
   </tr>
   <tr>
-    <td width="25%" valign="top" align="center"><h2>Conquest</h2>新しい戦争モード（アルファ版）：3つのゾーンのうち敵より多くを押さえ、敵のチケットを減らします</td>
+    <td width="25%" valign="top" align="center"><h2>Conquest</h2>戦争モード（アルファ版）。30 のバトルマップすべてと、Pinnacle パックの 11 マップで遊べます。敵より多くの拠点を押さえ、敵のチケットを減らします</td>
     <td width="25%" valign="top" align="center"><h2>RUSE Guard</h2>私たちのアンチチート：チートやテストツールを入れて作ったゲームは、同じビルドのプレイヤーとだけ遊べます</td>
     <td width="25%" valign="top" align="center"><h2>101</h2>限界を探すため、一度にゲームへ入れた新しいマップの数。すべて表示され、遊べました。新しいマップは何もない陸地か外洋から始まります</td>
     <td width="25%" valign="top" align="center"><h2>⅓ 短縮</h2>作り直した MOD マネージャー RUSE Depot で MOD 入りのゲームデータを作る時間：見本の MODセット6つで 8.1～8.4 秒（以前は 12.0～13.4 秒）</td>
   </tr>
 </table>
 
-このアップデートの新しい点：**[Launcher 1.0.4.0 と Studio 1.0.4.0](docs/community/release-1.0.4.0.md)**。
+このアップデートの新しい点：**[Launcher 1.1.0.0 と Studio 1.1.0.0](docs/community/release-1.1.0.0.md)**。
 
 ## 以前と今
 
@@ -151,23 +155,32 @@
 
 - **アルファ版の先の Conquest モード：** より強いコンピューターの相手、より多くのマップ、より多くのプレイヤー。
 - **自分で描く町：** 道を引き、区画を住宅、店、工業に指定すると、Studio がゲームの建物で埋めます。
-- **実在の場所をマップに：** 実在の場所をマップにするマップインポーターが、ついに Studio に入りました。今は最後の細部を詰めています。まだ公開していません。
+- **実在の場所をマップに：** マップインポーター。その多くはすでに 1.1 に入っていて、ゲームのマップをクリックできるのはそのおかげです。ローテンブルク、バストーニュ、ユタ・ビーチ、アーネムはゲームで開けますが、まだ完成していません。
 - **自動で作られる山と、私たち独自の高解像度の地面テクスチャ。** そして、ゲームのマップと同じ描き方で、畑をまるごと小麦、耕した土、緑の作物に変える、マップペイントの畑ブラシ。
 
 **[マニュアル（wiki）](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot; **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[ディスカッション](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot; **[バグを報告](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/issues)**
+
+<p align="center"><img src="docs/images/real-places-december-2026.jpg" alt="Rothenburg, Bastogne, Utah Beach, Arnhem" width="800"></p>
+
+## Nexus からインストールしましたか？
+
+Nexus Mods 版は自動では更新されません。自動更新を使うには、ここの版を上からインストールしてください。Mod と設定はそのまま残り、自動更新は設定でオフにできます。
+
+- [RUSE Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=launcher)
+- [RUSE Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=studio)
 
 ## もっと詳しく
 
 <details>
 <summary><b>インストールして遊ぶ（5分）</b></summary>
 
-1. [RUSE Launcher 1.0.4.0 のインストーラー](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe)を入手します。
+1. [RUSE Launcher 1.1.0.0 のインストーラー](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.1.0.0/RUSE-Launcher-Setup-1.1.0.0.exe)を入手します。
 2. 実行します。Windows が「Windows によって PC が保護されました」と表示したら、**詳細情報**、次に**実行**を押します。
 3. **RUSE Launcher** を開きます。Steam から R.U.S.E. を自動で見つけます。
 4. 遊び方を選びます。**オリジナル**は手を加えていないゲーム、**R.U.S.E. 2.0** は Conquest モード入りのゲーム、または自分の MODセットです（**すべての MOD** で使いたい MOD にチェックを入れ、**MODセットに追加**を押します）。
 5. **プレイ**を押します。
 
-各手順と、うまくいかないときの対処：**[インストールとプレイ](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/インストールとプレイ)**。MOD を作るなら、[RUSE Studio 1.0.4.0 のインストーラー](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe)を入手し、[はじめてのMOD](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/はじめてのMOD)から始めてください。
+各手順と、うまくいかないときの対処：**[インストールとプレイ](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/インストールとプレイ)**。MOD を作るなら、[RUSE Studio 1.1.0.0 のインストーラー](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.1.0.0/RUSE-Studio-Setup-1.1.0.0.exe)を入手し、[はじめてのMOD](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/はじめてのMOD)から始めてください。
 
 </details>
 
@@ -179,7 +192,7 @@
 - **RUSE Launcher、プレイヤー向け。** 遊び方か MODセットを選んで**プレイ**を押すだけです。
 - **RUSE Studio、MOD 制作者向け。** どのユニットでも変更し、独自の 3D モデルで新しいユニットを作り、白紙からマップを作るかゲームのマップを作り変え、**ゲームでテスト**を押します。
 
-2つのアプリはどちらも**バージョン 1.0**（Launcher 1.0.4.0、Studio 1.0.4.0）です。まだ私たちの本格的な正式版ではありません。1.0 の多くは裏側の作業で、ここから先を積み上げる土台です。
+2つのアプリはどちらも**バージョン 1.0**（Launcher 1.1.0.0、Studio 1.1.0.0）です。まだ私たちの本格的な正式版ではありません。1.0 の多くは裏側の作業で、ここから先を積み上げる土台です。
 
 **RUSE Depot、作り直した MOD マネージャー。** Studio と Launcher は Depot を使って MOD 入りのコピーを作ります。見本の MODセットでは、ゲームデータを作る時間が以前よりおよそ3分の1短くなりました。最初のプレイは、Launcher がゲームの別のコピーを用意するあいだ、長くかかることがあります。MOD は `.rdepot` を使い、Launcher は古い `.rmod` ファイルも引き続き取り込み、元のファイルはそのまま残します。Depot にできない変更が MOD にあると、**プレイ**はその MOD と変更の名前を示し、**この MOD なしでプレイ**を提案します。
 
@@ -293,10 +306,10 @@ R.U.S.E. 2.0 は私の初めてのMOD プロジェクトで、空いた時間で
 <details>
 <summary><b>状況とドキュメント</b></summary>
 
-[![Launcher のリリース](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe)
-[![Studio のリリース](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe)
+[![Launcher のリリース](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.1.0.0/RUSE-Launcher-Setup-1.1.0.0.exe)
+[![Studio のリリース](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.1.0.0/RUSE-Studio-Setup-1.1.0.0.exe)
 
-**Launcher** はプレイヤー向け（最新：1.0.4.0） &middot; **Studio** は MOD 制作者向け（最新：1.0.4.0） &middot; Windows &middot; Steam 版の R.U.S.E. が必要
+**Launcher** はプレイヤー向け（最新：1.1.0.0） &middot; **Studio** は MOD 制作者向け（最新：1.1.0.0） &middot; Windows &middot; Steam 版の R.U.S.E. が必要
 
 **[マニュアル（wiki）](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot; **[ディスカッション](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot; **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[協力する](CONTRIBUTING.md)** &middot; **[行動規範](CODE_OF_CONDUCT.md)** &middot; [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md)：MOD にできることのすべてを、ファイルごとに。
 

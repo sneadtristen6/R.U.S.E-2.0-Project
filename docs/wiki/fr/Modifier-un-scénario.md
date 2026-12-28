@@ -89,7 +89,9 @@ Une carte vierge commence sans aucun : c'est vous qui les faites.
 - **Formes :** faites glisser un point d'angle pour déplacer une frontière (les secteurs qui la partagent bougent
   ensemble). Double-cliquez sur une frontière pour ajouter un point ; clic droit sur un point pour le retirer. **Nouveau
   secteur :** tracez un cadre sur le terrain. **Aucun secteur :** tracez un cadre là où aucun secteur ne doit être.
-  **Supprimer le secteur** donne tout son terrain aux secteurs qui l'entourent.
+  **Supprimer le secteur** donne tout son terrain aux secteurs qui l'entourent. Près d'un autre secteur, le point
+  déplacé ou le côté d'un nouveau rectangle se pose sur son coin ou sa frontière, sans laisser de vide entre eux.
+  Maintenez Alt pour garder un écart.
 - **Peindre :** choisissez un secteur, puis faites glisser sur le terrain pour le peindre ; « Aucun secteur » retire le
   terrain de tous les secteurs.
 - **Partir de zéro secteur** ou **Partir des secteurs de la carte** ; **Annuler** reprend le dernier changement.

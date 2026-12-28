@@ -91,7 +91,9 @@ engaño. Un mapa en blanco empieza sin ninguno: los haces tú.
 - **Formas:** arrastra el punto de una esquina para mover un borde (los sectores que lo comparten se mueven juntos).
   Haz doble clic en un borde para añadir un punto; haz clic derecho en un punto para quitarlo. **Sector nuevo:**
   arrastra un recuadro sobre el suelo. **Ningún sector:** arrastra un recuadro donde no deba haber ningún sector.
-  **Borrar sector** da todo su terreno a los sectores de alrededor.
+  **Borrar sector** da todo su terreno a los sectores de alrededor. Cerca de otro sector, el punto que arrastras o el
+  lado de un rectángulo nuevo se coloca sobre su esquina o frontera, sin dejar huecos. Mantén pulsada Alt para dejar un
+  hueco.
 - **Pintar:** elige un sector y luego arrastra sobre el suelo para pintarlo; «Ningún sector» saca ese terreno de todos
   los sectores.
 - **Empezar sin sectores** o **Empezar con los sectores del mapa**; **Deshacer** retira el último cambio.

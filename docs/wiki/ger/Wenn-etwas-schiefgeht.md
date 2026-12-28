@@ -175,6 +175,7 @@ Updates sind signiert: Eines wird nur installiert, wenn es unsere Signatur träg
 Wenn ein mit **Spielen** oder **Im Spiel testen** gestartetes Spiel abstürzt, sagt die App das und gibt einen kurzen **Absturzcode**, mit **Code kopieren**. Schicke den Code und einen Screenshot an uns auf Discord oder auf GitHub ([[melde es|Einen-Fehler-melden]]), mit dem, was du kurz vorher gemacht hast (welche Karte, welcher Befehl, was auf dem Bildschirm war). Mit **Bug Watch** an wird ein Absturz, den wir kennen, auch erklärt: die Einheit, die das Spiel gerade erzeugte, und warum. Absturzberichte auf bearbeiteten Karten haben die Karten-Werkzeuge stabil gemacht.
 
 - **Eine neue Karte ließ das Spiel beim Laden abstürzen**, wenn der Spielordner übrig gebliebene Revisionsordner enthielt (GitHub-Issue 25). Studio 0.9.8.23 und Launcher 0.4.8.23 bauen aus dem neuesten: Aktualisiere.
+- **In Launcher und Studio 1.1.0.0 behobene Abstürze:** eine Nuklear-Einheit, die in einer Schlacht von 1945, 1942 oder 1939 gebaut wird; der Mod Foreign Volunteers neben dem Field Manual; ein Kampagnenkapitel mit Pinnacle Map Pack neben Endless Defence. Aktualisiere beide Apps und drücke noch einmal **Spielen**.
 
 ## Etwas anderes
 

@@ -16,6 +16,8 @@ Nowe nacje dochodzą do 7 nacji z gry, najwyżej 9.
 
 To cała kopia, z każdą jednostką, budynkiem i kartą. Tylko jeden mod w zestawie może dodawać nacje, a usunąć można tylko ostatnio dodaną.
 
+Więcej o kartach podstępu i budynkach dla nich: [[Karty podstępu i budynki dla nich|Karty-podstępu-i-budynki]].
+
 ## Jej nazwa i flaga
 
 Każdy kraj, siedem z gry i te dodane, ma te same sześć części. Otwórz **Nacje** i kliknij obok niego **Zmień…**.

@@ -40,7 +40,7 @@ missione tiene tanti schieramenti umani quanti quella che copia).
 
 **Obiettivi > Aggiungi obiettivo.** Ogni obiettivo è **principale** (conta per la vittoria) o un **bonus**, con il suo testo
 (inglese; le altre nove lingue dietro *Altre lingue*, quelle vuote mostrano l'inglese) e come si completa:
-- un'unità del giocatore raggiunge una **zona**;
+- un'unità del giocatore raggiunge una **zona** (camion ed edifici non contano);
 - un **gruppo** viene distrutto;
 - è passato un certo **tempo**;
 - lo completa un **evento**.

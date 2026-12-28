@@ -80,7 +80,7 @@ Eine Einheit, die von einer mit eigenen Animationen kopiert wurde, spielt diesel
    - **Deine Kopie** und ihr Name: erscheint, wenn diese Einheit eine Kopie von dir spielt (unten); sie ist dann zu
      Beginn gewählt.
 4. Ändere sie:
-   - **Tempo**: 100 % ist das des Spiels, 200 % doppelt so schnell, 50 % halb so schnell. Gespeichert, wenn du loslässt.
+   - **Tempo**: 100 % ist das des Spiels, 200 % doppelt so schnell, 50 % halb so schnell. Töne und Effekte wandern mit (Studio 1.1.0.0). Gespeichert, wenn du loslässt.
    - **Stattdessen verwenden**: eine andere Animation desselben Körpers an ihrer Stelle (Schützen könnten so laufen, wie
      sie fliehen).
    - **Ein Knochen**, mit **Größe**, **Drehen um** und **Drehung**: ein Körperteil größer oder gedreht, die ganze

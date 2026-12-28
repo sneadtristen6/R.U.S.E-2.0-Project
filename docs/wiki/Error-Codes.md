@@ -29,13 +29,13 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 ### PLAY-04
 
 - **The app says:** “The mod set … has a mistake: ….”
-- **What it means:** Play with a mod set whose file has a mistake (why: its SET code, 21 to 25).
+- **What it means:** Play with a mod set that is empty (why: SET-22) or whose file has a mistake (why: its SET code, 21 to 25).
 - **What to do:** Read the message beside the code: it says what to change. If it doesn't, start the game from the Launcher once more; if it happens again, report it with the code (Help, Report a problem).
 
 ### PLAY-05
 
-- **The app says:** “… run scripts inside the game. Scripts can do anything the game can: press “I trust this mod” beside each, on the left under PLAY, only if you trust its author.”
-- **What it means:** Play with mods that run scripts in the game, not ticked as trusted (n: how many).
+- **The app says:** “… run scripts inside the game. Press “Run its scripts” beside each one you want to run, on the left under PLAY.”
+- **What it means:** Play with mods that run scripts in the game, whose scripts the player hasn't allowed yet (n: how many).
 - **What to do:** Read the message beside the code: it says what to change. If it doesn't, start the game from the Launcher once more; if it happens again, report it with the code (Help, Report a problem).
 
 ### PLAY-06
@@ -157,7 +157,7 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 ### SET-06
 
 - **The app says:** “Tick at least one mod for this mod set.”
-- **What it means:** No mod ticked for the set.
+- **What it means:** No mod ticked for a new set (up to 1.0.4.0 also for a set whose last mod was taken out).
 - **What to do:** Open the mod set in the Launcher and check the mods it names are still in your library: add a missing one again, or take it out of the set.
 
 ### SET-07
@@ -247,7 +247,7 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 ### SET-22
 
 - **The app says:** (none of its own: the app says the words of the error it happened with)
-- **What it means:** A set file lists no mods.
+- **What it means:** A mod set is empty, or its file has no list of mods.
 - **What to do:** Open the mod set in the Launcher and check the mods it names are still in your library: add a missing one again, or take it out of the set.
 
 ### SET-23
@@ -272,6 +272,18 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 
 - **The app says:** (none of its own: the app says the words of the error it happened with)
 - **What it means:** The check of a set's mods (clashes, best order, game files both change) stopped on an error.
+- **What to do:** Open the mod set in the Launcher and check the mods it names are still in your library: add a missing one again, or take it out of the set.
+
+### SET-27
+
+- **The app says:** “This mod set can't be saved: ….”
+- **What it means:** A save, Rename or Duplicate of a set whose file can't be read now, isn't valid, or has a refused name: the file is left as it is.
+- **What to do:** Open the mod set in the Launcher and check the mods it names are still in your library: add a missing one again, or take it out of the set.
+
+### SET-28
+
+- **The app says:** “Nothing was saved: this mod set no longer holds the mods shown here. It is shown again as it is now; make your change once more.”
+- **What it means:** A change to a set that no longer holds the mods the page showed (its file changed in the meantime): nothing is saved.
 - **What to do:** Open the mod set in the Launcher and check the mods it names are still in your library: add a missing one again, or take it out of the set.
 
 ## LIST: The supported mods list
@@ -338,7 +350,7 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 
 ### LIST-11
 
-- **The app says:** “… of … mods were installed. Not installed: ….”
+- **The app says:** “… of … mods were installed. The other … all stopped for the same reason: ….”
 - **What it means:** An install of ticked mods in which some didn't come through (n: how many; each one's own code is counted beside it).
 - **What to do:** The list couldn't be read from the internet: check your connection and open the Launcher again. Your mods already in the library keep working.
 
@@ -1176,7 +1188,7 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 
 ### BLD-121
 
-- **The app says:** “…: edge = "none" (no fall-off at all) is for the relief brush: a real place's picture over the whole map”
+- **The app says:** “…: edge = "none" (no fall-off at all) is for the relief brush: a picture over the whole map”
 - **What it means:** A check in a map's terrain brushes: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
@@ -1254,7 +1266,7 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 
 ### BLD-134
 
-- **The app says:** “…: mods can't contain scripts or programs (……), apart from the game's mission scripts as the Studio saves them (scripts/<map>/<part>/, .py and .xyz). The build writes the only other script changes a mod needs itself (decision 23).”
+- **The app says:** “…: mods can't contain scripts or programs (……), apart from the game's mission scripts (scripts/<map>/<part>/) and a battle's own script (maps/<map>/battle/) as the Studio saves them, .py and .xyz. The build writes the only other script changes a mod needs itself (decision 23).”
 - **What it means:** A check in building the mods into the game's files: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
@@ -1608,7 +1620,7 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 
 ### BLD-193
 
-- **The app says:** “these mods add map assets or building looks, whose models go into ZZ_Win.dat; it wasn't given”
+- **The app says:** “these mods add map assets, building looks or a house set, whose models go into ZZ_Win.dat; it wasn't given”
 - **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
 - **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
 
@@ -2814,8 +2826,8 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 
 ### BLD-394
 
-- **The app says:** “the module would use exec, which the game refuses”
-- **What it means:** A check in the list of units the game uses: it stops the build.
+- **The app says:** “exec isn't allowed: the game's Python refuses it, and the match would stop”
+- **What it means:** A check in a battle's own script: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-395
@@ -3295,7 +3307,7 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 ### BLD-478
 
 - **The app says:** (the name of what it found and the problem, in the build's own words)
-- **What it means:** A mod's Conquest maps (maps/<map>/conquest.toml) have a mistake.
+- **What it means:** A mod's Conquest maps (maps/<map>/conquest/<layout>.toml) have a mistake.
 - **What to do:** If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-479
@@ -3303,18 +3315,6 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 - **The app says:** “…: its mod.toml says its changes are in its depot folder, but that folder or its … is missing. Get the mod again, or ask its author for it.”
 - **What it means:** A check in building the mods into the game's files: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
-
-### BLD-480
-
-- **The app says:** “Conquest: … isn't in …, so War mode … can't load its map”
-- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
-- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
-
-### BLD-481
-
-- **The app says:** “Conquest: …: …”
-- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
-- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
 
 ### BLD-482
 
@@ -3354,21 +3354,9 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 
 ### BLD-488
 
-- **The app says:** “Conquest: …”
+- **The app says:** “Conquest: … (…): …”
 - **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
 - **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
-
-### BLD-489
-
-- **The app says:** “… doesn't name the zone map … as read, so Conquest's can't be named in its place”
-- **What it means:** A check in the Conquest mode: it stops the build.
-- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
-
-### BLD-490
-
-- **The app says:** “… can't be added to this build's pack”
-- **What it means:** A check in building the mods into the game's files: it stops the build.
-- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-491
 
@@ -3394,18 +3382,6 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 - **What it means:** A check in the Conquest mode: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
-### BLD-495
-
-- **The app says:** “…… isn't in the game, so Conquest has no layout of its own to start from”
-- **What it means:** A check in the Conquest mode: it stops the build.
-- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
-
-### BLD-496
-
-- **The app says:** “… isn't in the game, so Conquest's zone map can't be named”
-- **What it means:** A check in the Conquest mode: it stops the build.
-- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
-
 ### BLD-497
 
 - **The app says:** “… isn't in the game, so War mode …'s money can't be set”
@@ -3421,25 +3397,25 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 ### BLD-499
 
 - **The app says:** “match-value-not-whole”
-- **What it means:** A check in depot: it stops the build.
+- **What it means:** A check in an older mod's changes: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-500
 
 - **The app says:** “match-several”
-- **What it means:** A check in depot: it stops the build.
+- **What it means:** A check in an older mod's changes: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-501
 
 - **The app says:** “match-…-after-earlier-write”
-- **What it means:** A check in depot: it stops the build.
+- **What it means:** A check in an older mod's changes: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-502
 
 - **The app says:** “match-…”
-- **What it means:** A check in depot: it stops the build.
+- **What it means:** A check in an older mod's changes: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-503
@@ -3451,37 +3427,37 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 ### BLD-504
 
 - **The app says:** “The folder holds two copies of the game's … (… and …), so which one the mod means isn't known. Keep one and convert it again.”
-- **What it means:** A check in oldfolder: it stops the build.
+- **What it means:** A check in an older mod folder: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-505
 
 - **The app says:** “… can't be read as a game pack (…); it may be damaged or cut short. Get it again.”
-- **What it means:** A check in oldfolder: it stops the build.
+- **What it means:** A check in an older mod folder: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-506
 
 - **The app says:** “its … doesn't start with the mod's 8 lines (made from, id, name, version, author, description, game build, has)”
-- **What it means:** A check in oldfolder: it stops the build.
+- **What it means:** A check in an older mod folder: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-507
 
 - **The app says:** “the number …, too big for the game's Python's plain numbers”
-- **What it means:** A check in scriptreader: it stops the build.
+- **What it means:** A check in the game's scripts a mod changes: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-508
 
 - **The app says:** “… (…, at …: …)”
-- **What it means:** A check in scriptreader: it stops the build.
+- **What it means:** A check in the game's scripts a mod changes: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-509
 
 - **The app says:** “a `from ... import` whose names don't match its list”
-- **What it means:** A check in scriptreader: it stops the build.
+- **What it means:** A check in the game's scripts a mod changes: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-510
@@ -3523,31 +3499,31 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 ### BLD-516
 
 - **The app says:** “there's no nation …: the game has …, 0 to …”
-- **What it means:** A check in nations: it stops the build.
+- **What it means:** A check in a country's names, flag and colours: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-517
 
 - **The app says:** “…: effect … (…): the game and the mods have no unit …”
-- **What it means:** A check in effects: it stops the build.
+- **What it means:** A check in what a ruse card does: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-518
 
 - **The app says:** “…: no game card … (the cards are …)”
-- **What it means:** A check in ruses: it stops the build.
+- **What it means:** A check in a mod's ruse cards: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-519
 
 - **The app says:** “…: position is a whole number, 0 to 999 (the game's own cards: 5 to 100)”
-- **What it means:** A check in ruses: it stops the build.
+- **What it means:** A check in a mod's ruse cards: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-520
 
 - **The app says:** “…: look names a card the game's bar shows (…)”
-- **What it means:** A check in ruses: it stops the build.
+- **What it means:** A check in a mod's ruse cards: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-521
@@ -3673,19 +3649,373 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 ### BLD-541
 
 - **The app says:** “it is … x …, and a country's picture is … x …”
-- **What it means:** A check in countrypics: it stops the build.
+- **What it means:** A check in a country's flag and emblem: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-542
 
 - **The app says:** “not the plain picture of one level expected of a flag (…, … levels, …)”
-- **What it means:** A check in countrypics: it stops the build.
+- **What it means:** A check in a country's flag and emblem: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ### BLD-543
 
 - **The app says:** “ZZ_Win.dat has no …”
-- **What it means:** A check in countrypics: it stops the build.
+- **What it means:** A check in a country's flag and emblem: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-544
+
+- **The app says:** “the first Conquest script doesn't end with its own call”
+- **What it means:** A check in the Conquest mode: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-545
+
+- **The app says:** “ZZ_Win.dat has no …, so a Conquest replay couldn't be opened”
+- **What it means:** A check in the Conquest mode: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-546
+
+- **The app says:** “… has no loadgame.xyz, so a Conquest replay couldn't be opened”
+- **What it means:** A check in the Conquest mode: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-547
+
+- **The app says:** “…… is drawn with the model ……, which is in no pack of unit models of the game or of these mods: the unit has no shape and no bones, and the game stops when such a unit is made. Give it the model of a unit the game has”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-548
+
+- **The app says:** “…: the texture stand-in … in … is broken (…). The game reads it with no check of its own and stops there. Leave that mod out, or ask its maker for a mended one; nothing was written”
+- **What it means:** A check in building the mods into the game's files: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-549
+
+- **The app says:** “…: the game would stop on this unit. Every part of … hangs on a bone, and its model … has none of them: …. In Blender, add bones with these names where the parts belong, then bring the model back, or give the unit another model”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-550
+
+- **The app says:** “Conquest: …”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-551
+
+- **The app says:** “Conquest: … (…): …”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-552
+
+- **The app says:** “…: … holds at = [x, y] in metres, where the game has it, and what is another in Conquest: ……”
+- **What it means:** A check in a map's Conquest points: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-553
+
+- **The app says:** “…… isn't in the game”
+- **What it means:** A check in a map's Conquest points: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-554
+
+- **The app says:** “… isn't in the game”
+- **What it means:** A check in a map's Conquest points: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-555
+
+- **The app says:** “… isn't in the game, so Conquest's zone map can't be named”
+- **What it means:** A check in a map's Conquest points: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-556
+
+- **The app says:** “the zone map zonebluff\….kdt isn't in the game”
+- **What it means:** A check in a map's Conquest points: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-557
+
+- **The app says:** “no … of the game's stands at (…, …) m, where the … of the file should be”
+- **What it means:** A check in a map's Conquest points: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-560
+
+- **The app says:** (the name of what it found and the problem, in the build's own words)
+- **What it means:** A mod's battle plans (maps/<map>/battle.toml) have a mistake.
+- **What to do:** If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-561
+
+- **The app says:** (the name of what it found and the problem, in the build's own words)
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-562
+
+- **The app says:** “…: maps/…: scenery_base … was not read at load”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-563
+
+- **The app says:** “…: maps/…: road_network … was not read at load”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-564
+
+- **The app says:** “… has no loadgame.xyz, so a saved battle couldn't go on”
+- **What it means:** A check in a map's battles: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-565
+
+- **The app says:** “…: … needs to be a new building of this set, with a layout.toml or a building.toml, not both”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-566
+
+- **The app says:** “…: … names no look, so it can't get one”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-567
+
+- **The app says:** (the name of what it found and the problem, in the build's own words)
+- **What it means:** A check in the pieces a building is put together from: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-568
+
+- **The app says:** “…: core is above 0 and below radius, radius at most 200 (metres)”
+- **What it means:** A check in the pieces a building is put together from: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-569
+
+- **The app says:** “the look … has no … to measure from”
+- **What it means:** A check in the pieces a building is put together from: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-570
+
+- **The app says:** “the look … has no outline of … (3 or more are needed)”
+- **What it means:** A check in the pieces a building is put together from: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-571
+
+- **The app says:** “none of … has a piece …”
+- **What it means:** A check in the pieces a building is put together from: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-572
+
+- **The app says:** “the look has no clearing zone to draw an outline from”
+- **What it means:** A check in the pieces a building is put together from: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-573
+
+- **The app says:** “block … changed”
+- **What it means:** A check in the pieces a building is put together from: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-574
+
+- **The app says:** “… doesn't put down what the layout says”
+- **What it means:** A check in the pieces a building is put together from: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-575
+
+- **The app says:** “the base-building file would grow past what its references can reach”
+- **What it means:** A check in a new building's own look: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-576
+
+- **The app says:** “……this is a …: write it …[...] with … numbers…”
+- **What it means:** A bare list set on a vector property (Float3, RGBA...) that is not one.
+- **What to do:** If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-577
+
+- **The app says:** (the name of what it found and the problem, in the build's own words)
+- **What it means:** A mod's list of its own units that aren't in every match (versions.toml) has a mistake.
+- **What to do:** If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-578
+
+- **The app says:** “…: … isn't in the game”
+- **What it means:** A check in a battle's own place in the lobby, and its versions for the War modes: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-579
+
+- **The app says:** “…: the game's map list or menus aren't there, so no battle can be listed”
+- **What it means:** A check in a battle's own place in the lobby, and its versions for the War modes: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-580
+
+- **The app says:** “…: … isn't in the game”
+- **What it means:** A check in a battle's own place in the lobby, and its versions for the War modes: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-581
+
+- **The app says:** “…: the menus' texts (….dic) aren't in ZZ_Win.dat, so the battle would have no name”
+- **What it means:** A check in a battle's own place in the lobby, and its versions for the War modes: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-582
+
+- **The app says:** “…: … names this script, and it isn't in the mod. Save it in the Studio (Battle Forge, Script), or take it out of the battle”
+- **What it means:** A check in a battle's own script: the build lists it.
+- **What to do:** The build listed this. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, tell its maker, with this code.
+
+### BLD-583
+
+- **The app says:** (the name of what it found and the problem, in the build's own words)
+- **What it means:** A check in a battle's own script: the build lists it.
+- **What to do:** The build listed this. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, tell its maker, with this code.
+
+### BLD-584
+
+- **The app says:** “…: its .xyz isn't what its text makes (changed by another tool?): open the script in the Studio and save it again”
+- **What it means:** A check in a battle's own script: the build lists it.
+- **What to do:** The build listed this. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, tell its maker, with this code.
+
+### BLD-585
+
+- **The app says:** “…: only its text is here, and this copy of the apps can't make the game's form of it (…): save it in the Studio, which makes the .xyz beside it”
+- **What it means:** A check in a battle's own script: the build lists it.
+- **What to do:** The build listed this. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, tell its maker, with this code.
+
+### BLD-586
+
+- **The app says:** “…: its .xyz can't be read (…): save the script in the Studio again”
+- **What it means:** A check in a battle's own script: the build lists it.
+- **What to do:** The build listed this. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, tell its maker, with this code.
+
+### BLD-587
+
+- **The app says:** “…: maps/…/parts.toml: the map's parts can't be taken out (…)”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-588
+
+- **The app says:** “ZZ_Win.dat isn't in this game, so no battle can have a line of its own”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-589
+
+- **The app says:** (the name of what it found and the problem, in the build's own words)
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-590
+
+- **The app says:** “…: …: the roads can't be taken out of the far view (…)”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-591
+
+- **The app says:** “…: …: the bare ground can't be drawn (…)”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-592
+
+- **The app says:** “…: …: the roads can't be taken out of the road network (…)”
+- **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
+
+### BLD-593
+
+- **The app says:** “The units for single battles can't be kept out of the others: …”
+- **What it means:** A check in building the mods into the game's files: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-594
+
+- **The app says:** “… has no technologie_manager.xyz, so units for single battles couldn't be kept out of the others”
+- **What it means:** A check in a mod's own units that aren't in every match: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-595
+
+- **The app says:** “…: name: the game has no language … (…)”
+- **What it means:** A check in a battle's own place in the lobby, and its versions for the War modes: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-596
+
+- **The app says:** “…: its map file doesn't name one layout and one MapIA the way the game's do”
+- **What it means:** A check in a battle's own place in the lobby, and its versions for the War modes: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-597
+
+- **The app says:** “…: the game already has …; give the battle another id”
+- **What it means:** A check in a battle's own place in the lobby, and its versions for the War modes: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-598
+
+- **The app says:** “…: its map file doesn't name one layout the way the game's do”
+- **What it means:** A check in a battle's own place in the lobby, and its versions for the War modes: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-599
+
+- **The app says:** “…: text is what players call it, one line of up to 40 letters”
+- **What it means:** A check in a map's battles: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-600
+
+- **The app says:** “…: voice is the key of one of the game's spoken lines”
+- **What it means:** A check in a map's battles: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-601
+
+- **The app says:** “… isn't in the game folder”
+- **What it means:** A check in the houses, trees and roads a mod takes off a map: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-602
+
+- **The app says:** (the name of what it found and the problem, in the build's own words)
+- **What it means:** A check in what a new mission adds to the build: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-603
+
+- **The app says:** “…: only its text is here, and this copy of the apps can't make the game's form of it (…): save it in the Studio, which makes the .xyz beside it”
+- **What it means:** A check in what a new mission adds to the build: it stops the build.
+- **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-604
+
+- **The app says:** “it has no launch(), which is what the game calls: keep the last lines as they were”
+- **What it means:** A check in what a new mission adds to the build: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
 ## Codes no longer used
@@ -3695,33 +4025,39 @@ Older versions of the apps gave these. Update the apps: the newest version doesn
 | Code | What it was |
 |---|---|
 | UPD-03 | A newer release's installer address isn't on GitHub (since the signed updates the address is made from GitHub's own, so it can't happen). |
-| BLD-062 | A check in engine: it stops the build. |
-| BLD-063 | A check in engine: it stops the build. |
-| BLD-064 | A check in engine: it stops the build. |
-| BLD-065 | A check in engine: it stops the build. |
-| BLD-066 | A check in engine: it stops the build. |
-| BLD-067 | A check in engine: it stops the build. |
-| BLD-068 | A check in engine: it stops the build. |
-| BLD-069 | A check in engine: it stops the build. |
-| BLD-070 | A check in engine: it stops the build. |
-| BLD-071 | A check in engine: it stops the build. |
-| BLD-072 | A check in engine: it stops the build. |
-| BLD-073 | A check in engine: it stops the build. |
-| BLD-074 | A check in engine: it stops the build. |
-| BLD-075 | A check in engine: it stops the build. |
-| BLD-076 | A check in engine: it stops the build. |
-| BLD-077 | A check in engine: it stops the build. |
-| BLD-078 | A check in engine: it stops the build. |
-| BLD-079 | A check in engine: it stops the build. |
-| BLD-080 | A check in engine: it stops the build. |
-| BLD-081 | A check in engine: it stops the build. |
-| BLD-082 | A check in engine: it stops the build. |
-| BLD-083 | A check in engine: it stops the build. |
-| BLD-084 | A check in engine: it stops the build. |
-| BLD-085 | A check in engine: it stops the build. |
+| BLD-062 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-063 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-064 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-065 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-066 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-067 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-068 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-069 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-070 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-071 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-072 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-073 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-074 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-075 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-076 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-077 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-078 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-079 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-080 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-081 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-082 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-083 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-084 | A check in an older .rmod mod's changes: it stops the build. |
+| BLD-085 | A check in an older .rmod mod's changes: it stops the build. |
 | BLD-407 | A check in an older .rmod mod: it stops the build. |
 | BLD-408 | A check in an older .rmod mod: it stops the build. |
 | BLD-420 | A check in a mod's own map assets: it stops the build. |
 | BLD-461 | A check in fair play in multiplayer: it stops the build. |
+| BLD-480 | A check in building the mods into the game's files: it stops the build. |
+| BLD-481 | A check in building the mods into the game's files: it stops the build. |
+| BLD-489 | A check in the Conquest mode: it stops the build. |
+| BLD-490 | A check in building the mods into the game's files: it stops the build. |
+| BLD-495 | A check in the Conquest mode: it stops the build. |
+| BLD-496 | A check in the Conquest mode: it stops the build. |
 
 Still stuck? [[Report a bug|Report-a-Bug]] with the code, or [[ask a question|Ask-a-Question]].

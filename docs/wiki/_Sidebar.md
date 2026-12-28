@@ -9,8 +9,10 @@
 
 **Make mods**
 - [[Your first mod|Your-First-Mod]]
+- [[The example: D-Day|Example-D-Day]]
 - [[Edit units|Edit-Units]]
 - [[Buildings and build menus|Buildings-and-Build-Menus]]
+- [[Ruse cards and buildings|Ruse-Cards-and-Buildings]]
 - [[Import a model|Import-a-Model]]
 - [[Change a squad|Change-a-Squad]]
 - [[Open in Blender|Open-in-Blender]]

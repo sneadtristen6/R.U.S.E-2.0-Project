@@ -41,7 +41,7 @@ Mission behält so viele menschliche Seiten wie die, die sie kopiert).
 
 **Ziele > Ziel hinzufügen.** Jedes Ziel ist ein **Haupt**ziel (zählt für den Sieg) oder ein **Bonus**, mit seinem Text
 (Englisch; die anderen neun Sprachen hinter *Andere Sprachen*, leere zeigen das Englische) und wie es erfüllt wird:
-- eine Einheit des Spielers erreicht eine **Zone**;
+- eine Einheit des Spielers erreicht eine **Zone** (Lastwagen und Gebäude zählen nicht);
 - eine **Gruppe** wird vernichtet;
 - eine **Zeit** ist vergangen;
 - ein **Ereignis** erfüllt es.

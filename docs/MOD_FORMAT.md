@@ -34,9 +34,11 @@ ruse2-core/
   depots.toml              every supply depot's trucks, on every map or the ones named (see §8)
   menu_groups.toml         the group of a building's build list each unit bought from the start stands in (the
                            Studio writes it, the build reads it; see §7, groups in a build list)
+  versions.toml            the mod's own units that aren't in every match, only in its battles (see §8)
   flag-types.toml          the Studio's flag types: names for some of the game's flags turned on and off, and what
                            giving each changed on its units (the build doesn't read it; the flags are in src/)
   scripts/<map>/<part>/    the game's mission scripts it changes, as the Studio saves them (see §9)
+  maps/<MapId>/battle/     the own scripts of a map's battles, as the Studio saves them (see §9)
   README.md, LICENSE, CHANGELOG.md
   README*, CREDITS*, LICENSE*/LICENCE*, NOTICE*, COPYING*, AUTHORS*   the maker's own words, any text ending, go along
   docs/                    the maker's own guide and credits (text and pictures): packed as they are
@@ -399,6 +401,39 @@ r2.unit.us_marines.name,R2MARINE,US Marines,Marines US,US-Marines,Marines USA,Ma
   Studio's building page (Units tab) lists the copied look's pieces biggest first (for a factory or a headquarters the
   first is its main building) and makes all of this with *Import model…*; its *picture in the build menu* is a
   building's card, as a unit's (`files/cards/<name>.png` for a new one, `files/replace/` for the game's).
+- **A new building's look, made of the game's pieces:** `files/buildings/<the new building's name>/layout.toml` puts
+  pieces of the game's looks together into a look of the building's own (no model of the mod's needed; not beside a
+  `building.toml`). Metres and degrees from where the building stands; +x is the side the game turns to the road.
+
+  ```toml
+  look     = "US_Batiment_Administratif"   # its markers (effects, the selection box) come from this look
+  center   = [-11.4, -1.2]                 # where those markers go (left out: [0, 0])
+  clearing = true                          # take its clearing zone along, or trees grow among the pieces
+  # clearing = [[-30, -18], [18, -18], [18, 18], [-30, 18]]   # or an outline of your own: 3 or more corners
+  select   = 2.3                           # the selection box's size (left out: as the look has it)
+  sources  = ["US_Batiment_Administratif", "US_Tank_Factory"]   # the looks pieces are taken from
+
+  [[part]]                                 # a region of a look, moved as it is (here the yard's dirt)
+  look   = "US_Batiment_Administratif"
+  region = [-60.0, -40.0, 40.0, 40.0]
+  move   = [0.0, 0.4]
+  only   = ["Champs_terre_base"]           # left out: everything in the region
+
+  [[add]]                                  # one piece
+  type = "Maintenance_Hangar_simple_ferme"
+  at   = [-29.6, -8.8, 90.0]               # x, y, turn
+  size = 0.5                               # times the piece's own model (left out: as the source places it)
+  up   = 0.0                               # metres above the ground (left out: as the source places it)
+  ```
+
+  **Take only pieces the nation loads.** Each nation's buildings have their own models, loaded only when that nation
+  plays (`gen_5\pack\basebuilding\<nation>.spk`); crates, barrels, wire and the like are shared. A piece from another
+  nation's pack is left out of the match without a word, even when a building of this nation lists it (the UK's list
+  the US's radio mast). `building_models.py` leaves such pieces out too, and names them.
+
+  Seen in the game (2026-12-25, the US's two buildings of Intelligence War): the look is drawn, the gate on +x meets
+  the road, and with the clearing zone no trees grow inside. `private/tools/building_models.py` writes such a look as a
+  3D model for Blender, on your own PC from your own game.
 - **A squad's uniform:** the game's soldiers of a nation wear one picture (the US's: its GIs, Rangers and paratroopers,
   and the crews of its guns and open vehicles), so a repaint of it in `files/replace/` changes them all. The Studio
   repaints a squad only as a custom uniform (its own copy, above). Seen in the game (T48: one squad repainted in
@@ -692,6 +727,8 @@ r2.unit.us_marines.name,R2MARINE,US Marines,Marines US,US-Marines,Marines USA,Ma
     alone, so a unit of another country that shows the same picture (a copy, a new unit made from it) keeps the game's.
   - The mod's format number is 4 with a `nations.toml`, and 5 when it also has new units made from an added country's own, a
     picture, a name in another language or no colour (`"none"`) for one: Studio and Launcher before 1.0.4.0 refuse a 5.
+- **Ruses (`ruses.toml`, Studio 1.1.0.0):** a mod whose ruses have a building of its own (`[[building]]`), a card that needs one, how often a ruse
+  can be laid or one of the effects new in 1.1.0.0 has the format number 6: Studio and Launcher before 1.1.0.0 refuse it and say to update.
 - `files/add/mods/<mod id>/<name>.<source ext>` adds a new file, referenced from `.rndf` by its game path.
 - **Any game file, whole (2026-10-08, `rusemod.gamefiles`; not tried in the game yet):** the Studio's **All values and
   files** tab (its Files part) shows every file in the game's packs; *Change it with a file of mine…* puts a file of the modder's in place of the
@@ -769,16 +806,16 @@ fr = "Blitz jumeau"            # us fr ger ita spa pol ru cz jpn sc (en de it es
 - **An Operation or a campaign chapter:** `entry` names it (`"Challenge - 1v1 39 Blitz_2 (Anzio)"` for Anzio,
   `"M02_Tunisie_chapter1"` for Tunisia's first chapter). The copy is then a new Operation, last in OPERATIONS, or a
   new chapter, last in the campaign, with the shipped one's briefing, pictures, bonus times and population caps. Its
-  mission script, cutscenes and dialog are the shipped one's. **Seen in the game:** a new Operation (Anzio Twin). A
-  new chapter isn't tried yet; the game
-  opens a chapter only when the one before it in its list is finished, so a copy put last opens after the campaign's
-  last chapter.
+  mission script, cutscenes and dialog are the shipped one's until it has a mission of its own (`mission.toml`, below). It stands
+  alone in a menu pack of its own: the game opens a chapter when the one before it in its pack is won, so ours is open from the
+  start, and results are kept by pack and place, so they never mix with the game's. **Seen in the game:** a new Operation (Anzio
+  Twin), and a new chapter with a mission of its own (2026-10-10).
 - Refused, with the reason: `copy_of` a map the game hasn't got, or one BATTLES doesn't list (campaign and Operation
   maps); a name the game's map list already has, or one starting `flat_` (the game's test maps); a map with several
   BATTLES entries and no `entry`; two mods making maps of one name; `name` without `copy_of` (a shipped map's menu name
   isn't changed here).
 - **The Studio makes one:** **Duplicate map** (Maps tab, under the open map's name) asks for the name, writes this
-  file in the map changes (a new one is made when none is picked) and copies the changes made to the map so far.
+  file in the open mod (a new one is made when none is open) and copies the changes made to the map so far.
   The new map is listed right after the map it copies and opens like any map: the view reads the shipped map's files
   and shows the copy's own edits on top, which go to `maps/<NewName>/`. The folder name comes from the menu name
   ("Blitz at Dusk" → `BlitzAtDusk`, a number added when it's taken).
@@ -809,6 +846,95 @@ fr = "Blitz jumeau"            # us fr ger ita spa pol ru cz jpn sc (en de it es
   (`[[move]]`) or adds it (`[[start]]`); its opening camera moves with it. The build stops until every one is placed,
   naming them (team, HQ); fewer players need fewer. That stop is the owner's call, not something the game asks: a
   blank map with HQs left where the copied map had them has never been tried in the game. Refused on a shipped map.
+- **`built_on = "Flat_IA"`** (built: `rusemod.testmap`; the Studio's Real place import sets it, 2026-11-06): the map
+  is made NEW on the game's own test map ("Tech: Flat IA Jouable") instead of being a shipped map's copy: its
+  settings, scenario (two starting points, four depots, which `scenario.toml` moves and takes out), warm-up cameras,
+  zone map and movement grid are the test map's own, written under the map's name and grown to its `size` (needed,
+  with `blank`); `copy_of` then names the shipped map whose LOOK it takes: its decor set, its sun, haze, water and
+  colour treatment, its HQ room fitted to the map (a shipped room of the map's shape, its table's top spanning the
+  map, the room's camera distances scaled with it, with that map's room packs, and the look map's sky dome and room
+  light (its mesh pack mounted beside the room's), the map's own end-of-load file with the game's room switch (the
+  room above about 500 m of camera height, the sky dome below), and, in the build, the room camera's near plane in
+  the game's scene file scaled with the smallest fitted room of the build (a half room, half the plane; one member
+  of `ZZ_GladNotPatchableWin.dat`); `room = "out"` puts it out of sight, as a map bigger than any
+  shipped table gets by default; `"kept"` keeps the theme's as it stands), its camera heights, and
+  the map pack its own is grown from. The cloud layer is over the camera unless `clouds` names a height; the water's
+  colour is the test map's generic one (`water.toml` changes it). Listed in BATTLES beside the first shipped map that
+  seats as many players. Built and checked offline; not yet seen in the game.
+- **`light_from = "M02_Tunisie"`** (the Studio's Map importer sets it, 2026-12-26), only with `built_on`: the shipped map whose
+  sun, haze, water and colour treatment the new map takes, where that isn't `copy_of`. An imported place's scenery is all of one
+  decor set, so `copy_of` names a map that loads that set, and the light comes from its own region: a place in Egypt loads
+  D-Day's set under Tunisia's sun. Left out: `copy_of`'s own light, as before.
+- **`free_for_all = true`** (the Studio's Map importer sets it, 2026-12-18), only with `built_on` and `players`: the
+  map is listed and seated like the game's first BATTLES map of that many players that offers free-for-all, with
+  every layout that map offers (8 players: teams of four, teams of two, or each alone), instead of like the test
+  map's own two-player entry. Each seat of each layout needs a starting point (`scenario.toml` `[[start]]`).
+  Refused on a copy and on a shipped map. Not yet seen in the game.
+- **`scenery_base`, `road_network`, `house_set`, `buildings`**: files of the mod's own that a real place's prepared base brings
+  (the Studio's Map importer writes them; `rusemod.placebase`). `scenery_base`
+  (`files/terrain/<name>-ground.bin`): the scenery file the map's scenery starts from instead of the copied map's;
+  the mod's own objects and erased areas go on top. `road_network` (`files/terrain/<name>-roads-network.bin`): the
+  road network its units drive on. `house_set` (`files/terrain/<name>-houses/house-set.json`): its own houses'
+  types, models and pictures. The game's own mesh packs those models go into are never in the mod: each is a patch file
+  (`.rdelta`, as under `files/game/`) that only the player's own game makes whole. `buildings`
+  (`files/terrain/<name>-buildings.npz`): where the game's own buildings stand in that scenery, and the streets between
+  them, so units go round the houses and along the streets (`rusemod.towns`; a building you erase opens its ground). The
+  last three only go with a `scenery_base`.
+- **`parts = "files/terrain/<name>-parts.json"`** (built: `rusemod.mapparts`; the Studio's Map importer sets it, 2026-12-25): the
+  list of the imported map's parts, each building, road, field, car park, hedge, wood, vehicle, river, ditch and pond a thing of its own with a number, its
+  outline and what of the scenery and the far picture is its. Beside it lie its tables (`<name>-parts.npz`), the far picture of the
+  bare land (`<name>-parts-bare.png`) and one for each crop a field can have. It only goes with a `scenery_base`, and the list is
+  never edited: what a modder takes away, brings back or changes stands in `maps/<Pack>/parts.toml`:
+
+  ```toml
+  format = 1
+  off = ["vehicle"]              # whole kinds that aren't on the map: building, road, car_park, field, crops, hedge, wood, tree, vehicle, river, ditch, pond, wall
+
+  [[change]]                     # one part
+  part = 3753                    # its number in the list
+  kind = "field"
+  at = [818.11, 1709.7]          # its spot in metres: a part is found again by it when the place is imported anew
+  gone = true                    # taken away; false: kept though its kind is off
+  look = "ploughed"              # or another crop: green, ploughed, stubble; a brought in hedge: tall, low, row; a wall: one of the list's (wall, lowwall, railing, fence, wire, white)
+
+  [[change]]                     # a thing the import found and left out (the list's "found", each with the reason), put on the map
+  part = 3290
+  kind = "building"
+  at = [1985.0, 1984.0]
+  brought = true
+
+  [[add]]                        # a thing the modder drew: a building, a field, a wood, a road, a hedge or a wall
+  part = 1000001                 # its own number, from 1000001 up
+  kind = "field"
+  look = "stubble"               # a field's crop; `name` too, when it has one
+  rings = [[[418.0, 705.0], [444.0, 710.0], [440.0, 778.0], [416.0, 770.0]]]    # its outline in metres; more of them are holes. A road, a hedge, a wall: line = [[x, y], ...]
+  ```
+
+  The build takes such a part out of the close-up scenery, lays the meadow that was under it, puts the bare land into the far
+  picture, and opens its ground to units and takes its cover away. The ground's height stays as it is, but for water. Round a deleted road the roads
+  it met are laid again without it, crossings and all (`rusemod.maproads`, `rusemod.roadlay`), and the units' road net loses its
+  links, with what hung on it alone; a bridge the import placed goes with its road.
+
+  A river, a ditch or a pond (from one junction to the next; the sea is no part) takes its bed and its banks along: the ground lies level between what was
+  beside them, dry, with the meadow's grass on it, and units go there. The list's tables say which points of the ground's mesh (`<name>-mesh.npz`) are whose
+  and how high each lies without the water. A bridge over it stays. A row whose part is no
+  longer in the list does nothing, and the build says so.
+
+  What is brought in or drawn is laid from its outline alone (`rusemod.bringin`). A building is a copy of the one on this map whose outline is
+  the most like it in length and width, near ones first, its front to the nearest road; it is never stretched, and its ground is closed to units. A
+  field gets rows of its crop's own piece, along its sides and in columns, and the crop's stones, and keeps off buildings, roads, car parks, woods,
+  hedges, other fields and water. A road comes as the game's dirt track, and is a road for units and supply trucks too: joined to the roads it meets, cut where it
+  crosses one, open through a wood and beside water, as the import's own roads are. It has no bridge: where a river or a ditch crosses it, it ends on either side. A
+  stretch where units can't stand (between two houses, say) and one that touches no road are only drawn (`rusemod.roadnet.with_paths`). A wood, a hedge and a wall (`rusemod.bringgreen`): a wood is
+  filled with the game's own squares of forest, the forest's floor round its trees, soldiers hide in it and vehicles stay out; a hedge is the foot of the game's own
+  hedges along its line with trees like the map's own (`tall`), the foot alone (`low`) or the trees alone (`row`); a wall or fence is made of the game's own straight
+  pieces from corner to corner, and units go through it, as through the game's own. Low plants and stones give way to all but a wall, trees to a building and a track. One that finds no room is left out, and the build says so.
+
+  The place's own photo lies in the project's `photo` folder (`<name>.jpg`, and `<name>.json` with its square of the map and its credit): the Studio lays
+  it over the map to trace from. No build reads it, and no exported mod holds it.
+- **Every key a `map.toml` can hold**, and no other: `players`, `entry`, `copy_of`, `name`, `picture`,
+  `wide_picture`, `start_dots`, `ground`, `blank`, `size`, `clouds`, `room`, `scenery_base`, `road_network`,
+  `house_set`, `buildings`, `parts`, `built_on`, `free_for_all`, `light_from` (`rusemod.newmap.MAP_KEYS`; the build and the mod check read by it).
 - **`ground = "generated"`** (a blank start sets it): the new map's ground is drawn as its own from its terrain
   strokes, starting from the map flattened all over, instead of the shipped map's ground being pushed about: the
   close-up and far ground on one grid cut exactly at the water, the ground units stand on the same as the ground
@@ -824,7 +950,7 @@ map** (680 x 200, the map as a slab with a white dot where each player starts). 
 
 ```toml
 picture = "menu.png"           # the big picture: a PNG in the map's folder
-wide_picture = "menu-wide.png" # the 3D map: a PNG there too (left out: made from `picture`)
+wide_picture = "menu-wide.png" # the 3D map: a PNG there too (left out: the map keeps the one it had)
 start_dots = true              # the build draws the start dots on the 3D map (needs `wide_picture`)
 ```
 
@@ -875,6 +1001,240 @@ missions = [                       # each: its map's pack name, a /, its scenari
 - **The Studio:** the Maps tab's **Menus, files and texts of this mission…**, *In the menus*: the menu as the game
   builds it, under its own headings, with **Move up** and **Move down** (among the missions of its group from its own
   list) and **Game's order** to take the mod's order out.
+
+### Battles: `maps/<MapPack>/battle.toml` (built: `rusemod.battleplan`, `rusemod.battlelines`)
+
+A battle plan belongs to one layout of a BATTLES map (the Studio's **Battle Forge**). Its sides are seats, each one of the
+layout's starting points; what a side has at the start is the map's ordinary `[[spawn]]` in `scenario.toml` with `camp` = the
+side's `number`. What is marked optional can be left out.
+
+```toml
+[[battle]]
+file = "leveldesign_normal.scenario"
+
+[[battle.side]]
+number = 1                  # what the spawns name it by (1 to 16)
+team = 1                    # the lobby's team
+seat = 1                    # which of the team's starting points, in the order its players get them (1: the first)
+country = "japan"           # optional: the country it plays whatever the lobby says (a country's key; nations.toml's too)
+plays = "person"            # optional: person or computer. The lobby decides; the battle says so when it is otherwise
+money = 500                 # optional: dollars on top of what every side starts with
+orders = "hold"             # optional: what its units do when the computer plays it: attack (without the line), hold, computer
+army = { speed = 120, damage = 100, armour = 70, rate = 100, sight = 110 }   # optional: its whole army in percent (25 to 400,
+                            # 100 as the game has it): what it has and what it builds. armour 200: it takes half the damage
+headquarters = false        # optional: it starts without one, a landing for example. It needs a unit that is there from the start (the game takes a
+                            # side with no fighting unit and no building as beaten). The computer's side and Conquest have one all the same
+
+[[battle.group]]            # optional: units with an order of their own, whoever plays their side (up to 60)
+name = "west"               # the `group` of its units' [[spawn]] tables (all of one side)
+do = "go"                   # go, attack, patrol, bomb, drop, hold, side
+to = [[500000.0, 610000.0], [520000.0, 640000.0]]   # up to 8 places in turn, map units; hold and side have none
+wait = 20                   # optional: seconds it rests at each place (0 to 600)
+react = false               # optional: it drives on without fighting on the way
+start = "near"              # optional: now (without the line), time (with after = seconds), near (with within = metres)
+within = 400
+arrive = 120                # optional: it comes that many seconds after the start, where its units are placed
+parked = true               # optional: its planes start on their side's airfield, 8 on each; without room, in the air
+level = ["hard"]            # optional: it is only there when the computer plays at one of these levels: easy, normal, hard
+```
+
+**What happens during the battle** (`[[battle.event]]`, up to 60): when something is so, its `[[battle.event.do]]` (up to 10)
+are done in their order, once, or again with `every`.
+
+```toml
+[[battle.event]]
+when = "place"              # time, place, hold, lost, hq, captured
+after = 60                  # time: so many seconds after the start. The others: not before that (optional there)
+every = 60                  # optional: again and again, so many seconds later
+wait = 30                   # optional, not with time: what it does comes so many seconds after it happened (0 to 3600)
+at = [500000.0, 610000.0]   # place, hold: where (map units) ...
+within = 150                # ... and how many metres round it (10 to 5000)
+side = 1                    # place: whose units (without it, anybody's). hold: who has it to itself. hq: whose. captured: who took it
+seconds = 60                # hold: for so long without a break (3 to 3600)
+group = "west"              # lost: the group that is gone to the last man
+area = "cahir"              # captured: a sector that can be taken (below)
+level = ["hard"]            # optional: only at these levels of the computer
+
+[[battle.event.do]]
+do = "message"              # message, money, bring, send, goal, reached, win
+text = "They come!"         # message, goal: what it says, one line of up to 240 letters
+side = 2                    # message, money, goal: whom; without it, everybody
+unit = "Unit_Tiger"         # message, optional: this unit's picture and name beside it (a class name, below)
+voice = "01vCAM_n1"         # message, optional: one of the game's own spoken lines by its key; each player hears it in the game's language
+goal = "bridge"             # goal, reached: the goal's name. It stands in the Escape menu until it is reached
+amount = 500                # money: dollars
+group = "reserve"           # bring: a group that isn't there until now. send: a group that starts its order now
+team = 1                    # win: the lobby's team that has won; the match is over
+```
+
+- `place`: a unit of the side is there. `hold`: units of the side or its allies stand there and no enemy does, for that long
+  without a break. `hq`: the side's last headquarters fell. `lost`: a group that is still to come isn't lost.
+- A group that an event `bring`s isn't there before; one it `send`s stands and waits for it.
+- An event may only name a side, a group's name, a goal and a sector this battle has.
+
+**Sectors that can be taken**, as Conquest's points are (up to 20; the sectors themselves are the map's, `scenario.toml`):
+
+```toml
+[[battle.capture]]
+name = "cahir"              # events ask for it by this name
+text = "Cahir"              # what players read when it changes hands (up to 40 letters)
+at = [500000.0, 610000.0]   # a spot in the sector
+seconds = 30                # how long one unit needs to take it from nobody (3 to 600)
+side = 2                    # optional: who has it at the start; without it, nobody
+```
+
+The team with the most fighting units in it pushes it: another team's down to nobody's first, then up to its own, up to three
+times as fast with three units more. As many of two teams: nothing moves. Nobody there: it goes back to who has it. What a side has from the
+start was never taken, so `captured` only happens once somebody takes it.
+
+**A battle with a line of its own in the lobby**, right under its map. The map's own line stays as it is. It shares the map's pack
+(the ground, the scenery); only the small files a line names are made again.
+
+```toml
+[[battle]]
+file = "battle_tipperary.scenario"      # battle_<id>.scenario, a layout the game hasn't got ...
+base = "leveldesign_normal.scenario"    # ... made as a copy of this one of the map's
+name = { us = "Road to Tipperary", fr = "La route de Tipperary" }   # what the lobby calls it, up to 60 letters
+modes = ["1939", "totalwar"]            # optional: War modes with a version of their own (any plan may say it)
+script = "tipperary.py"                 # optional: its own script (§9)
+conquest = true                         # optional: whether Conquest is played on it. A battle with a line of its own stays out of it without this (below)
+picture = "battle_tipperary.png"        # optional: the big picture the lobby shows for it, a PNG beside this file (as a map's `picture`,
+                                        # above). Without it, the map's. The 3D map with the starting points is always the map's
+```
+
+Rows of `scenario.toml`, `items.toml` and `places.toml` name the battle's own layout (`battle_tipperary.scenario`), as they name one of
+the game's. A battle's name stands once in the lobby.
+
+**A War mode's own version** (`1945`, `1942`, `1939`, `totalwar`, `nuclear`, `conquest`) stands under the battle's name with the mode's
+word behind it: `battle_tipperary__1939.scenario`. Everything that names that layout is that version's, in every file, and its
+`[[battle]]` table has no `base`, `name`, `modes`, `script` or `picture` of its own. It is whole: nothing is worked out from the general battle by the
+build (the Studio carries a change of the general one into the versions that still have the thing as it was). In the game the host's
+War mode picks it; a mode without a version plays the general one.
+
+**A setup of its own for a size** (`1v1`, `2v2`, `3v3`, `4v4`, `2v2v2`, `ffa`: free for all) is written the same way: the word among the battle's `modes`, and a
+table and rows under the battle's name with it behind (`battle_tipperary__2v2.scenario`). It counts when exactly that many play: two teams alike, three teams of two,
+or everybody for themselves; with anybody missing, the battle as it is for every size counts. It has its own sides, units, groups, events, money and own units, and its
+`[[move]]` of a `StartingPoint` puts that side's headquarters elsewhere. The map itself (depots, sectors, names) is the battle's for every size, and so is its script. A War
+mode with a version of its own keeps that for every size.
+
+**Own units in a side's factories** (up to 40 for a side; which units those are: `versions.toml`, below):
+
+```toml
+[[battle.version]]
+side = 1
+unit = "Unit_Tiger_slow"    # the class name of a unit of the mod's own
+instead = "Unit_Tiger"      # optional: it takes the place of this one, for this side in this battle only. Without it, both can be built
+```
+
+A unit's class name is the game's own for it (its `ClassNameForDebug`), for nearly every unit its address without `Descriptor_`:
+`$/GFX/Everything/Descriptor_Unit_M4_Sherman` is `Unit_M4_Sherman`. A new unit's is made the same way.
+
+What the build and the game do with it:
+
+- A computer side's units with a weapon attack by themselves from the start: in groups, to the nearest enemy their side sees or
+  else the nearest enemy headquarters, and they fight what they see on the way. `hold`: they stay where they stand and shoot at
+  what comes. `computer`: the game's own computer has them; on Easy it starts no attack in the first five minutes.
+- A saved battle goes on when it is opened again: each group gets a new order two seconds later (the build puts the script behind
+  the game's own one for saved battles, `loadgame`, too). A replay plays the battle anew from its start.
+- **A group with an order** does what its line says, and nothing else commands it. `go`: there, and stay. `attack`: what its side
+  sees within 500 m of the last place, buildings only within 150 m of it. `patrol`: from place to place, back to where it stood, and round again. `bomb`: bombers
+  unload on the last place, up to four times. `drop`: paratroop planes let their squads down at the first place, and the squads go
+  on to the others. `hold`: it stays. `side`: what its side does, for a group that comes later or isn't there at every level. A
+  person's group gets its order once and is theirs from then on. `near`: when its side sees an enemy unit that close to one of its own.
+- **Planes** start in the air over their place, at the game's height for them, or on an airfield (`parked`). Fighters and scouts
+  circle where they are sent; a scout is never told to attack. Without an airfield of its side a plane gets no new bombs.
+- The game leaves a side's spawns out of a BATTLES match without a word (below), so the build takes a plan's spawns out of
+  the map's file and gives them to a game script of ours, which makes them right after the headquarters stand. A depot
+  (`DalleBatimentDepot`) of a side comes with the side's supply depot on it. A seat nobody sits in gets nothing.
+- A spawn whose `camp` no plan's side has stays refused, as before. A side has at most 200 units and buildings.
+- The countries a plan sets and the units it brings have their models loaded in every match, a set country's buildings too, whichever country
+  the lobby has.
+- Conquest plays a layout of its own on its maps. A battle's units, orders and events are in it. Without points of its own (`conquest/<its layout>.toml`) it
+  plays the map's, and its sectors that can be taken are points beside them: a point of the map's under one goes, and as many as would be more than
+  seven. What the plan builds stays, wherever it stands. A battle with a line of its own stays out of Conquest, unless its table has
+  `conquest = true` or it has a version for `conquest`: in that War mode it plays as in 1945, its story whole, and the game says so. `conquest = false` does that
+  for a plan on a map's own line. (The lobby's list of War modes is one for all maps.)
+- A mod with a plan has mod format 7. One whose plans use what Battle Forge brought (a line of its own, versions, events, sectors
+  that can be taken, own units, an army in percent, a level, a script) has mod format 9. An app that doesn't know the number says it needs a newer one.
+- A base needs room for all of it (the circle in its `BatimentPaths`' `Radius`, 73 m for an Armor Base): the Studio puts it to the
+  nearest place with room, and says when one is moved to where there is none. The build doesn't look.
+- Seen in the game (2026-12-25): the units and the base of both sides, a computer side's units attacking, a saved battle opened
+  again, a side's country against the lobby's, gun nests, groups that go, attack, patrol, rest at a place and come later, planes
+  made in the air and parked, bombs on a place, a paratroop drop. Not seen yet: `start = "near"`, `react = false`, a saved
+  battle with planes in it, and all that came with mod format 9.
+
+### Units that aren't in every match: `versions.toml` (built: `rusemod.versions`; not seen in the game yet)
+
+A new unit (§10.5) is in its factory in every match, unless the mod's `versions.toml`, beside its `mod.toml`, says otherwise. The Studio
+writes it (**Make my own version**):
+
+```toml
+[[unit]]
+class = "Unit_Tiger_slow"     # the new unit's class name
+of = "Unit_Tiger"             # the unit it is a version of
+where = "battle"              # battle: only in battles that name it for a side ([[battle.version]], above)
+                              # battles: in every battle of this mod, for every side of its country
+instead = true                # battles only: it takes the place of `of` there; without it, it stands beside it
+```
+
+- The unit keeps the original's place in the build lists and its research; only who sees it changes. A unit on this list is hidden for
+  every side as its build list is made, missions too, and a battle opens it again for the sides that have it.
+- A battle that names a unit of `battles` itself has it for those sides alone; the others have it as this line says.
+- One that stands on the map from the start, or comes with a group, is there whatever its line says.
+- A line whose unit the mod doesn't make any more stops the build, with the unit's name.
+- The original can be any unit of the game's or of an added nation's; the mod's changes to the copy are in `src/`, as every new unit's are.
+
+### Conquest on a map: `maps/<MapPack>/conquest/<layout>.toml` (built: `rusemod.conquest`, `rusemod.conquestmaps`)
+
+Every way of playing the game's BATTLES maps has its Conquest from the apps. A mod's file of the same name takes its place for that line of the
+lobby: `maps/Chess/conquest/leveldesign.toml` for the one whose layout is `leveldesign.scenario`. The Studio writes it (**Battle Forge**, War mode
+Conquest). Places are whole metres from the map's north west corner.
+
+```toml
+title = "Face-to-Face"        # the line's name in BATTLES
+trucks = 72                   # optional: what every supply depot holds there (0 to 500; without it, as the game has them)
+
+[rules]                       # optional: the match's numbers, below, for every way of playing it
+capture_seconds = 30
+[rules_2]                     # only with two teams; [rules_3], [rules_4]: three, four; [rules_ffa]: everyone for themselves
+bleed_per_minute = 12
+
+[[point]]                     # what is fought for: 2 to 7 in play at once
+letter = "A"
+x = 3220                      # its middle
+y = 2230
+radius = 260                  # a round one: how far it reaches
+flag = [3080, 2310]           # optional: where the flag building stands (without it, in the middle)
+turn = 1.571                  # optional: its front, radians from east to south
+teams = [2, 3]                # optional: only in these ways of playing it: 2, 3 or 4 teams, 0 for everyone for themselves
+
+[[point]]
+letter = "B"
+x = 1500
+y = 1500
+corners = [[1300, 1300], [1700, 1300], [1700, 1700], [1300, 1700]]   # any other shape instead of radius: 3 to 64 corners in order round it
+
+[[base]]                      # whose headquarters stands in it may build in it (up to 32)
+corners = [[1650, 850], [3100, 850], [3100, 1500], [1650, 1500]]
+
+[[depot]]                     # optional: one of the map's supply depots, another one here
+at = [2110, 3060]             # the depot that stands there (within 60 m)
+trucks = 40                   # optional: what it holds
+move = [2300, 3100]           # optional: it stands here instead
+turn = 1.571                  # optional, with move: its front there
+neutral = true                # optional: it belongs to nobody
+
+[[start]]                     # optional: a headquarters' place, the same way
+at = [2400, 900]
+move = [2450, 950]
+```
+
+- Two points or bases don't overlap, two flags stand at least 100 m apart, a border doesn't cross itself, and a point has at least 25 m round its
+  middle on every side.
+- The numbers of `[rules]` with the game's own values and what each does are in `rusemod.conquest`, `RULES`. A mod's file is whole: what
+  it leaves out is the rule's own value, not the one of the apps' file.
+- In the other War modes the map is as it was: Conquest has a layout of its own beside the game's.
+- A battle with a line of its own has its Conquest in `conquest/<its layout>.toml` (`battle_tipperary.toml`), and needs `conquest` among its `modes`.
 
 ### A new Operation's or chapter's own mission: `maps/<NewName>/mission.toml` (built: `rusemod.mission`)
 
@@ -997,11 +1357,11 @@ level  = 23500.0     # water: the water surface (world z); the ground under it f
 | `crater` | a bowl `height` deep with a rim a third as high | bowl out to 3/4 of the radius, rim around 4/5 |
 | `plateau` | ground to `level` | flat across the middle half, then an S-curve back to the old ground |
 | `flatten` | ground toward `level`, most at the centre | round hump weighting |
-| `smooth` | ground toward its local average (the mean over about a third of the radius) | round hump weighting |
+| `smooth` | ground toward its local average (the mean over about a third of the radius; on a map whose ground is drawn as its own, and on a real place's, the ground is sampled every 8 m for it, at most 400 squares a side) | round hump weighting |
 | `ramp` | an even slope from `level` at (`x`, `y`) to `level2` at (`x2`, `y2`); `radius` is half its width | flat across the middle half of the width, then an S-curve back to the old ground at the sides and beyond the ends |
 | `relief` | ground made whole from the mod's heightmap `files/terrain/<relief>.png` (a greyscale PNG; 16-bit keeps every step): laid over the square (`shape = "square"`, `length` for a rectangle, `dx`, `dy` to turn it: its columns run that way, its top row on the left of it, +y for a square along +x), a sample of 0 is the height `level`, 65535 is `level2` (world z); the ground goes toward it by `weight`. With `files/terrain/<relief>-ground.png` beside it (an RGB picture over the same square), that picture is laid on the ground's picture there, on every level of both tile sets, over a blank map's coat and under the mod's own paint. Seen in the game (2026-10-17) | the whole square at `weight`, no fall-off: the heightmap's own rim must meet the ground round it; its picture fades over the edge (a hard edge: full to 0.85 of the way out; `edge = "none"`, the relief brush's own: no fade at all, a real place's picture over the whole map) |
 | `water` | the water surface to `level`: wherever the ground is lower, it floods (a lake); the ground doesn't move | the whole circle; end it on higher ground so the shore follows the ground |
-| `drain` | the water surface back to the map's base level: lakes and rivers inside dry up | the whole circle |
+| `drain` | the water surface back to the map's base level: lakes and rivers inside dry up. On an imported place's map it takes the water drawn before it away and leaves the place's own | the whole circle |
 | `cover` | cover (units there are hidden, as in a wood; proven in the game): the build paints the circle on the map's cover grid, as a `cover.toml` circle after the mod's own; the ground doesn't move. `square = true` paints a square along the map's axes instead, `radius` from its middle to each side | the cells whose centres are inside |
 | `uncover` | the same, taking cover away (also `square = true`) | the cells whose centres are inside |
 | `block`, `block_infantry`, `block_vehicles` | ground units can't use (all of them, infantry or vehicles): a `movement.toml` block after the mod's own; the ground doesn't move | the circle |
@@ -1010,7 +1370,33 @@ level  = 23500.0     # water: the water surface (world z); the ground under it f
 | `stamp` | Map Paint's **Texture** with **This map** picked: lays the map's own picture from (`x` + `sx`, `y` + `sy`) at `weight`, as the map was before any paint, at every level; the map's close-up picture takes that spot's values too, so it blends up close as the spot does. `clear` as for `paint`. Seen in the game with `clear` (a light field copied into a riverbed reads as a road: copy from ground like its surroundings) | round hump weighting |
 | `texture` | Map Paint's **Texture** with a texture picked: lays `texture` repeating across the ground from the map's corner, `size` map units a repeat (left out: the texture's own size), at `weight`, on every level of both tile sets; a see-through texture lays as much as it shows. The map's close-up picture stays as it is. `clear` as for `paint`. `texture` is one of: `game:<theatre>/<folder>/<name>`, one of the game's own ground textures (read from the player's game when the mod is built; the Studio lists them); `map:<map pack>:<x>:<y>`, a 320 m square of that map's ground picture centred there; `file:<name>.png`, the mod's own picture in `files/ground/` (any PNG; its middle square is used). Every texture is made seamless first. With a game texture, `decals` (true when left out) also lays the game's own decals of that texture over the ground it paints at least half strength (only decals of the decor sets the map loads; laid 2.5 times their size, each texture on its own grid; as many as the map's scenery has room for, spread out evenly when there isn't room for all). Not tried in the game yet | round hump weighting |
 
+**Forms** (`form`, `rusemod.brushforms`): a `raise` or `lower` stroke can lay a form instead of the round hump, `hill`, `plateau`,
+`peak`, `mountain`, `ridge`, `hills`, `bed` (a winding river bed) or `crater`. It is laid as a square (`shape = "square"`,
+`radius` from its middle to each side, no `length`, a soft edge), turned by the square's `dx`, `dy`; `height` is how much
+it lays at its highest spot. A bed and a crater are dug with `lower`; with `raise` they stand upside down, and a hill laid
+with `lower` is a hollow. The forms are tables in the build itself, so every PC lays the same ground.
+
+**How far a stroke goes** (`top`, `drag`; `hill`, `raise`, `lower`, `crater`): `top` is the most the ground goes from where it
+was when the drag began, times the brush's shape at each spot, up for the ones that raise and down for `lower` (left out: no
+end). Strokes one after another with the same `drag` (a whole number above 0) are one drag and count from the ground before
+its first stroke, so a sweep back and forth makes a ridge of one height; a stroke without `drag` is a drag of its own. Ground
+that is past `top` already stays where it is. A mod with a stroke that has `form`, `top` or `drag` has mod format 8: an app that
+doesn't know them says it needs a newer one.
+
 ```toml
+[[stroke]]
+brush  = "raise"
+x      = 410000.0
+y      = 520000.0
+radius = 44000.0     # from the middle of the square to each side
+height = 3600.0      # how much this stroke lays at its highest spot…
+form   = "mountain"
+top    = 8800.0      # …and how far the whole drag goes at most (34 m)
+drag   = 3           # the strokes of one drag share a number
+shape  = "square"
+dx     = 0.766044    # how the form is turned: the way its left to right runs
+dy     = 0.642788
+
 [[stroke]]
 brush  = "paint"
 x      = 806088.0
@@ -1083,6 +1469,21 @@ clear   = false
 within  = "mont:412" # only where files/terrain/mont-areas.png holds 412
 ```
 
+**Real place** (the Studio's New map: start from scratch… > Real place, `rusemod.placeimport`): a new map on a Battles
+map (Blank Terrain, at the place's size) made from a real place whose data the importer has fetched and worked into
+grids on this PC (the folder `RUSE_REAL_PLACES` names, else `places` in the Studio's own folder). It writes the place
+the way above: its heights as one `relief` stroke over the whole map (`edge = "none"`, a sample every grid point), its
+sea, rivers, streams, ditches and ponds as `water` strokes at their own levels (each closing its ground to units), each
+piece of ground of one kind an area laid with a palette swatch, and the place's record beside the heightmap,
+`files/terrain/<relief>.toml` (where it is, what came in, its sources' credits and licences; the build doesn't read it).
+A map made from a prepared base keeps its record in `maps/<Map>/import.toml`. Out of the records the Studio makes
+`CREDITS-map-data.md` at the mod's top, one line for each source of each map, again at every import, rename and delete;
+it goes along with every export (`rusemod.mapcredits`).
+Ground only: towns become the land round them, and no roads, buildings or bridges come in. Each side's HQ is put on dry
+ground near an end of the land and sectors about 2 km across are made; the modder moves and reshapes both. Before the
+map is shared, Check this map and Export say when the two sides' HQs aren't joined by ground, and where the first
+bridge of the shortest way across would go (a warning: the map still builds and plays). Not tried in the game yet.
+
 **What hides paint up close** (`clear`, `rusemod.groundpaint.paint_clearing`): near the camera the game draws the map's
 ground stickers, low plants (crops, grass, bushes, flowers) and stones over the ground's picture, so paint under them
 shows only from afar (seen in the game). With `clear` the build takes them off wherever the stroke
@@ -1097,12 +1498,18 @@ Block and open strokes apply in their order, so where two meet the later one win
 isn't a brush of its own in the file: one drag writes the trees it scatters to `scenery.toml` (as Place, Area would)
 and `cover` strokes over the same circles here; its Undo takes back both.
 
+- **Lakes on an imported place's map** (`rusemod.tinedit.lakes_of`): water strokes of one level that meet are one lake, a lake
+  drawn over another one or over the place's own water has its own level inside its outline, and a lake ends 7 m in from the
+  map's edge. They run before the height brushes there.
 - **Water.** Water brushes run after the height brushes. They change the water surface of the two drawn meshes and
   the map's three water textures, never the ground units walk on. Units are kept out of water by the map's
   movement graphs (ground under water is never walkable on a shipped map), so the build blocks every new water (a
   water stroke's, or ground a height brush lowered under the water) in both graphs, as `movement.toml` blocks would
   (`rusemod.nav.water_blocks`: circles over it, sampled every 640 map units or more, reaching about half a step past
-  the shore at most). Drained ground (a bed the water left) has no ground in the movement, so the build opens it to
+  the shore at most). The water a real place brought with it (the Map importer's strokes, as many as `water_squares`
+  in the place's record beside its heightmap says) is blocked the same way, looked at every metre
+  (`rusemod.nav.place_water_blocks`); water a modder draws is taken out by local maps (`rusemod.nav.Graph.take_out`).
+  Drained ground (a bed the water left) has no ground in the movement, so the build opens it to
   units (its own opens over the dried bed, the widest stretches in big circles). A water stroke with
   `block = false` (the Studio's Water over the whole map: a square over all of it, its surface Strength above the
   ground's middle height) is a thin layer units go under, like a navy map's painted sea: the movement takes its
@@ -1167,6 +1574,13 @@ lift    = -225.0                        # its height against the ground the game
 - **Bridges** (a type whose editor category ends `/Ponts`) are coded as bridges: never solid, and the ground along
   their deck is opened to units. The game sets such a bridge on the ground under its two ends: both must be on dry
   bank, or it tips into the water. The build's own bridges for new roads (`roads.toml`) follow that rule.
+- **Small bridges** (2026-12-23, `rusemod.smallbridges`): two types the build makes itself where a map places them,
+  `TypeWarrior/R2_Pont_Pierre` (a stone arch, 10.4 m wide) and `TypeWarrior/R2_Pont_Bois` (wood, 4.4 m wide), each 14 to 30 m
+  long by its `stretch` (0.9 to 2 times 15.2 and 15.3 m). Their models are the game's own, two short pieces of its Africa
+  pack that no map of the game's uses, made into a bridge on the player's own PC at every build, so nothing of the game's goes
+  with a mod. They stand on the ground under both ends like the game's long bridges and get a floor made for them. The Map
+  importer lays one, as a placed object, wherever the place's map data has a real bridge of a road over water under 11 m;
+  where it has none the road runs over the water. Not tried in the game yet.
 
 - The build adds them to the map's scenery (`rusemod.scenery.add_objects`) the way DomesticNukes proved in the
   game. Nothing else moves.
@@ -1406,8 +1820,11 @@ points = [[1200000.0, 900000.0], [1220000.0, 900000.0]]   # where each dab went
   corners (`area = []`): the sector is taken out, all its ground to the sectors round it (none of it to no sector,
   unless no sector is all that touches it). `sector = -1` with corners: the ground inside them goes to no sector,
   whatever sectors had it, and nothing else changes; no sector is only ever where a mod puts it. `within` limits the
-  change to the ground inside those polygons (a corner dragged: the two triangles it made with its neighbouring
-  corners, before and after), so the rest of the sector stays cell for cell as it was.
+  change to the ground inside those polygons (a corner dragged: the ground between its borders before and after, and a
+  strip right beside both), so the rest of the sector stays cell for cell as it was. Where ground in no sector lies at
+  a corner that is dragged or taken out, the Studio writes a row for no sector with that `within` first, so what the
+  sectors leave there stays in none. Shapes shows the corners of a sector's last `area` as they are written, wherever
+  the ground still follows them; what was painted since is traced.
 - Each sector's outline is traced round its painted ground and it gets its own zone map share, as above. A number
   the scenario already has keeps its name and its label (moved inside the sector when the paint left it outside); a
   new number gets a new sector, made like the scenario's own.
@@ -1547,7 +1964,7 @@ trucks = 60          # every depot on D-Day: 60 trucks (a map named wins over [a
 - A town's or hill's name on the map is one of the game's texts, in its `ville_multi` table: the label's text names
   the key by its first 10 letters (the shipped scenarios, 2026-10-07: every town's and 31 of the 42 hills'; the other
   hills' texts, like "Hill 111", have a space and name no key). The Studio changes its words in every language with a
-  `game:<key>` row (§6) in the map project's `text/studio-words.<table>.csv`.
+  `game:<key>` row (§6) in the mod's `text/studio-words.<table>.csv`.
 - An item's turn is kept with its move (`rotation` in its `[[move]]`), for an item that has one (most named points,
   spawns and starting points, some zones; labels have none).
 
@@ -1574,7 +1991,7 @@ rotation = 0.5                         # a named point or zone: its turn, in rad
 - Each is written as most of the game's own of its kind are (checked byte for byte against shipped ones,
   2026-10-07), added at the end of the scenario's items like a spawn, so the map's own items keep their numbers.
 - A new town's or hill's name shows a game text of the mod's own: the Studio adds a row with a `game_key` of its own
-  (a key of up to 10 letters, `Spring_k3x`) to the map project's `text/studio-words.ville_multi.csv` (§6), its words
+  (a key of up to 10 letters, `Spring_k3x`) to the mod's `text/studio-words.ville_multi.csv` (§6), its words
   the same in every language until the words panel changes one; taking the label back takes the row with it.
 - Named points and zones matter only to a mission script that uses their names (§9: the Studio's script editor).
 
@@ -1646,7 +2063,9 @@ units = "all"        # or "infantry" or "vehicles"
 - The ground inside a block is closed to those units, and the ground around it is given back, so only the block
   itself is lost.
 - **Placed buildings are solid:** every building in the mod's `scenery.toml` becomes a block as wide as its model
-  reaches, times its size (`rusemod.nav.solid_blocks`); `solid = false` on an object leaves it walk-through. So does
+  reaches, times its size (`rusemod.nav.solid_blocks`); `solid = false` on an object leaves it walk-through. The halls,
+  hangars, barracks, huts, bunkers, silos and base buildings the game files under props (`rusemod.scenery.HOUSES`) are
+  solid too, closed over their own ground alone, so the street beside a long hall stays open; not tried in the game. So does
   every placed model of a mod's own whose asset.toml says `solid = true` (§ map assets).
 - Proven in the game (Blitz, 2026-09-30): units can't enter a blocked pit.
 
@@ -1663,7 +2082,14 @@ units = "vehicles"   # or "all" or "infantry": a wood vehicles couldn't drive in
 - Opening adds ground for those units where the map has none, joined to the ground they already use
   (`rusemod.nav.Graph.open_ground`), in pieces of 5 m or more (in a town or on a bridge, 1.25 m). Ground no unit
   could reach (an island the open doesn't join to the rest) stays closed: an order onto such ground would crash
-  the game. The map's own ground and roads stay as they were.
+  the game. The map's own ground and roads stay as they were. Where opened ground leads to ground whose circles it
+  only just misses, one circle more joins the two (`Graph.stitch`).
+- `spare = true` on a `[[block]]`: one that may be left out. The movement file of a map counts at most 65,535 entries;
+  when a map would have more, its spare blocks are all left out and the build says so. The Studio's Map importer marks
+  the ditches and streams of a real place so: it closes every water it draws to every ground unit, and the strip of
+  ground past the map's edge.
+- `last = true` on an `[[open]]`: one that comes after everything the build closes by itself (new water, placed
+  buildings), cut to keep clear of the buildings. The Map importer opens the roads beside and over a place's water so.
 - A file's blocks apply before its opens; the Studio's strokes after both, in their order. Where a block and an open
   meet, the later one wins. Bridges, new roads and the cover check keep clear of blocks only.
 - **Water:** an open over water is allowed, with a warning naming the spot: units stand on whatever ground is
@@ -1696,6 +2122,42 @@ a player's build takes it from there.
   on who had the file.
 - **Today it carries the movement step only.** The other long map steps (ground painting, riverbeds) are still made
   on each PC from the mod's strokes, then kept in the build cache.
+
+### The water's look: `maps/<map pack>/water.toml` (built: `rusemod.waterlook`; not seen in the game yet)
+
+The Studio's Map Paint > **Water colour** writes it. The game holds two water looks a map (by its own rule the sea
+takes look 1, rivers and lakes look 2) and draws each water square (27,306.67 map units, about 105 m) as look 1, look 2
+or a mix of the two; a mix changes softly over one square, so its edges are never sharp. A look is a colour (only its
+hue and strength count: how bright it is, is `brightness`), how bright the water's own colour is, and how far the eye
+sees into the water before its colour takes over (`clearness`, map units: low is murky, high is clear).
+
+```toml
+blend = [[12, 40, 1.0], [13, 40, 0.5]]   # water squares: [column, row from the map's corner, mix 0 = look 1 ... 1]
+
+[look1]               # the map's first look (the sea's): all three, or the table left out to keep the map's own
+colour = "#80c0ff"
+brightness = 0.9      # 0.01 to 1
+clearness = 15000.0   # 100 to 100,000 map units
+
+[look2]               # the second (rivers' and lakes')
+colour = "#ffc45e"
+brightness = 0.42
+clearness = 2000.0
+
+[reflection]          # the whole map's, any of them
+glint = 1.0           # the sun's sparkle on the water, 0 to 6 (1 on most maps)
+foam = 1.0            # how much foam shows, 0 to 3
+foam_time = 70.0      # seconds foam lasts, 1 to 120
+sea_waves = 0.18      # how rough the sea is, 0 (a mirror) to 0.6; rivers and lakes show the game's own ripples
+sea_wave_size = 100000.0   # map units one pattern of the sea's waves spans, 5,000 to 5,000,000
+```
+
+Squares left out keep the map's own mix. The build writes the looks into the map's water settings (a new map first
+gets a settings file of its own, so the map it copies keeps its water) and each square's mix into the map's water
+lookup picture, after the mod's water brushes and paint; the dry squares beside a mixed one take its mix, so the
+game's soft blend doesn't pull an edge toward the other look. When several mods give a map a water look, a later
+mod's look or setting wins, and their squares add up (a later one wins on the same square). The sky the water mirrors
+is the map's sky, which units and buildings mirror too, so it is not part of this file.
 
 ### New roads: `maps/<map pack>/roads.toml`
 
@@ -1766,11 +2228,11 @@ take_out = ["roads", "bridges", "crossings"]   # any of them ("crossings" goes w
 
 ## 9. Scripts
 
-- A mod in our own format brings no scripts or programs of its own: the build refuses them (below). New units get
-  their place in the game's unit list from the build itself.
+- A mod in our own format brings no programs of its own, and scripts in two places only: the game's mission scripts it changes, and a
+  battle's own script. The build refuses any other. New units get their place in the game's unit list from the build itself.
 - **The game's mission scripts** (the scripts of its maps in `IA_Common.dat`: the campaign's chapters, challenges,
-  Operations) are the one exception (the owner, 2026-10-07: "allow a tool to edit mission scripts"). A mod changes one by bringing its whole text, as the Studio's script editor
-  (the AI tab) saves it, with the script as the game runs it beside it:
+  Operations): "allow a tool to edit mission scripts" (the owner, 2026-10-07). A mod changes one by bringing its whole text, as the Studio's script editor
+  (Battle Forge, **Script**) saves it, with the script as the game runs it beside it:
 
   ```
   scripts/<map>/<part>/<file>.py     the text (a game script's map, part and file as the Studio's list names them:
@@ -1780,9 +2242,54 @@ take_out = ["roads", "bridges", "crossings"]   # any of them ("crossings" goes w
   The Studio only saves a text the game's own Python (2.5.1) reads, and makes the `.xyz` with it. A build with that
   Python at hand makes the `.xyz` again from the text and stops when the two differ (changed by another tool); a
   build without it (the Launcher) uses the `.xyz`, and stops when only the text is there. A script the game hasn't
-  got, or one changed by two mods, stops the build too. Each mod that changes scripts gets a warning: scripts run
-  inside the game, so a player should use it only if they trust its author. The game's own text again (saved
+  got, or one changed by two mods, stops the build too. Each mod that changes scripts gets a warning that says so. The game's own text again (saved
   unchanged) takes the mod's script out. Not tried in the game yet.
+- **A battle's own script** (built: `rusemod.battlescripts`; not seen in the game yet) does what the timeline can't. The game runs no
+  script of a map in BATTLES; ours runs there and calls it. It stands beside its battle, its text and the game's form of it, and
+  `script = "tipperary.py"` in the battle's `[[battle]]` table names it (§8):
+
+  ```
+  maps/<MapPack>/battle/tipperary.py     the text (small letters, digits and _, starting with a letter)
+  maps/<MapPack>/battle/tipperary.xyz    the same as the game runs it, made by the game's own Python 2.5.1
+  ```
+
+  It has one or both of two functions, each called with the battle:
+
+  ```python
+  def begin(battle):                      # once, as the match starts
+      battle.message("Hold the bridge.", side=1)
+
+
+  def second(battle):                     # every second
+      if battle.held(1, 1890, 2340, 150, 60) and battle.due("held"):
+          battle.did("held")
+          battle.money(500, side=1)
+          battle.bring("reserve")
+  ```
+
+  Places are metres from the map's north west corner, as the Studio shows them; `side` is the side's number in the plan, 0 for everybody.
+
+  | Call | What it does or answers |
+  |---|---|
+  | `seconds()`, `level()`, `sides()` | seconds since the start; the computer's level (`"easy"`, `"normal"`, `"hard"`); the sides somebody plays |
+  | `units(side)`, `near(x, y, metres, side=0)` | a side's units, its buildings not among them; the units that near to a place |
+  | `holds(side, x, y, metres)`, `held(side, x, y, metres, seconds)` | whether the side or its allies stand there and no enemy does; whether for so long without a break (ask every second) |
+  | `lost(group)`, `no_headquarters(side)`, `captured(area, side=0)` | whether a group is gone; whether a side's last headquarters fell; whether a sector was taken and is still theirs |
+  | `due(name, after=0, every=0)`, `did(name)`, `later(name, after)` | whether something you gave a name is still to be done; that it is done; true once, so many seconds after that |
+  | `message(text, side=0, unit='', voice='', seconds=12.0)` | a message, as an event's |
+  | `money(dollars, side=0)`, `win(team)` | pays; ends the match for a team |
+  | `bring(group)`, `send(group)` | a group that waits for it comes, or starts its order |
+  | `goal(name, text, side=0)`, `reached(name)` | a goal in the Escape menu, and that it is reached |
+  | `make(side, unit, x, y, turn=0.0)` | a new unit or building of a side, by its class name; the unit, or None |
+  | `move(units, *places)`, `attack(units, enemies)` | orders for units |
+  | `kept` | a table of your own that goes into a saved battle: numbers, texts and lists only |
+
+  - Every player's PC runs the script and has to come to the same: go by what stands here, never by the camera, the mouse, who sits
+    at the PC, random numbers or the PC's clock. The Studio and the build name the places in a text that usually don't.
+  - `exec` is refused: the game's Python can't take it, and the match would stop. An error in the script ends the script, not the match,
+    and a line on the screen says where.
+  - The `.xyz` is checked against the text as a mission script's is (above). A battle that names a script the mod hasn't got stops the build.
+- A mod with a script of either kind has the mark **Runs scripts** in the Launcher, which asks the player before it plays one.
 - An older `.rmod` mod (§13) may replace the game's own scripts; the build warns when it does.
 
 ## 10. Build semantics
@@ -2072,7 +2579,8 @@ SHA-256 over, in this order:
 - **Counted:** the game program always, then every file that decides how the game plays (§10.8). Files that only
   change how the game looks or sounds (textures, models, animations, sounds, videos, fonts and texts) are left out, so
   two players with different skins still match; the game's language file is left out too, so two players whose Steam
-  game languages differ still match. Since Launcher 1.0.2.5 the game's manuals and its crash sender are left out as well.
+  game languages differ still match. Since Launcher 1.0.2.5 the game's manuals and its crash sender are left out as well. Two looks
+  inside files that count are left out too: the loading screen's text colours, and the size the water's wave pictures ask for.
 - **Canonical content:** the game's data files are hashed as their content, uncompressed, so compression can't change
   the fingerprint. Every other file is hashed as written.
 - **No build number and no mod name goes in the fingerprint.** The copy's own files decide: two different mod sets, or the same mods

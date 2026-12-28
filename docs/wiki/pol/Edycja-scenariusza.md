@@ -87,7 +87,8 @@ Pusta mapa zaczyna bez nich: robisz je sam.
 - **Kształty:** przeciągnij punkt w rogu, by przesunąć granicę (sektory, które ją dzielą, przesuwają się razem). Kliknij
   dwukrotnie granicę, by dodać punkt; kliknij punkt prawym przyciskiem, by go usunąć. **Nowy sektor:** przeciągnij
   prostokąt na terenie. **Bez sektora:** przeciągnij prostokąt tam, gdzie nie powinno być sektora. **Usuń sektor** oddaje
-  cały jego teren sektorom dookoła.
+  cały jego teren sektorom dookoła. Blisko innego sektora przeciągany punkt lub bok nowego prostokąta trafia na jego
+  narożnik albo granicę, więc nie zostaje luka. Przytrzymaj Alt, aby zostawić lukę.
 - **Maluj:** wybierz sektor, potem przeciągaj po terenie, by go malować; „Bez sektora” wyjmuje teren z każdego sektora.
 - **Zacznij bez sektorów** lub **Zacznij od sektorów mapy**; **Cofnij** cofa ostatnią zmianę.
 - **Utwórz sektory** dzieli całą mapę na sektory mniej więcej tak szerokie, jak mówi **Sektory o boku około** (własne

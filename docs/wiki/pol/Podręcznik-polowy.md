@@ -49,6 +49,7 @@ szybką kopię testową, byś mógł sprawdzać swoją pracę na bieżąco.
 | Chcę... | Poradnik |
 |---|---|
 | Zrobić swój pierwszy mod (10 minut, zacznij tutaj) | [[Twój pierwszy mod|Twój-pierwszy-mod]] |
+| Zobaczyć gotową bitwę i jak powstała | [[Przykład: D-Day|Przykład-D-Day]] |
 | Zmienić jednostkę, zrobić nową, zamienić jej amunicję | [[Edycja jednostek|Edycja-jednostek]] |
 | Dać nowej jednostce lub budynkowi model 3D z Blendera lub dowolnego narzędzia 3D albo postawić go na mapie | [[Importowanie modelu|Importowanie-modelu]] |
 | Zmienić żołnierzy oddziału: cały oddział naraz w Blenderze albo jednego żołnierza z pliku modelu | [[Zmiana oddziału|Zmiana-oddziału]] |
@@ -58,6 +59,7 @@ szybką kopię testową, byś mógł sprawdzać swoją pracę na bieżąco.
 | Dodać jednostki od I wojny światowej po dziś (I wojna światowa, II wojna światowa+, zimna wojna, współczesność), w ich prawdziwym rozmiarze i dostępne po zbadaniu | [[Jednostki z innych epok|Jednostki-z-innych-epok]] |
 | Dać jednej z nacji gry nową nazwę i flagę (Chiny w miejsce Włoch) | [[Zamiana jednej nacji w inną|Zamiana-jednej-nacji-w-inną]] |
 | Zmienić, co buduje każdy budynek i w jakiej kolejności, badania, dodać własne budynki z własnym wyglądem | [[Budynki i menu budowy|Budynki-i-menu-budowy]] |
+| Tworzyć własne karty podstępu oraz budynki, które zmieniają podstępy albo je odblokowują | [[Karty podstępu i budynki dla nich|Karty-podstępu-i-budynki]] |
 | Zamienić dowolny dźwięk lub utwór, dodać utwory, zmienić animacje i nałożyć na nie motion capture (RUSE Decoy) | [[Muzyka i dźwięki|Muzyka-i-dźwięki]] |
 | Zmienić ekonomię, graczy komputerowych, dowolną wartość lub plik gry | [[Ekonomia, SI i nie tylko|Ekonomia-SI-i-nie-tylko]] |
 | Podnieść wzgórza, wykopać kratery, zrobić rampy, dodać jeziora | [[Kształtowanie terenu|Kształtowanie-terenu]] |

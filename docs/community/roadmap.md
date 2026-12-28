@@ -3,8 +3,8 @@ title: "Roadmap: what's done, what's next"
 category: Announcements
 order: 2
 ---
-Where things stand, and what's next. Tested-in-game features are marked ✅. Latest: **RUSE Studio 1.0.4.0** and
-**RUSE Launcher 1.0.4.0**, in [Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases).
+Where things stand, and what's next. Tested-in-game features are marked ✅. Latest: **RUSE Studio 1.1.0.0** and
+**RUSE Launcher 1.1.0.0**, in [Releases](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases).
 1.0 is the base we build on; it isn't our full grand release yet.
 
 ### Done
@@ -59,7 +59,7 @@ Where things stand, and what's next. Tested-in-game features are marked ✅. Lat
 
 ### Next
 
-- **Conquest Mode beyond alpha:** a better computer opponent, more maps and more players.
+- **Conquest Mode beyond alpha:** a better computer opponent, and Conquest on more maps than the game's own.
 - **Iwo Jima and Pacific Island Defense:** the flagship.
 - **The map importer, still in progress:** a real place as a map, the first for R.U.S.E. as far as we know. It builds
   part of Utah Beach into a map that opens in the game, but the beach, the water and the ground up close aren't right

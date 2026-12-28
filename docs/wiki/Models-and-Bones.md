@@ -28,6 +28,8 @@ turns its turret and wheels without animations, so most of this page is about so
 - A soldier plays **two animations at once**: one on the upper half of his body (aiming, firing) and one on the lower
   half (walking, running). A horse and its rider do too: see **Its two halves** below.
 - The game hasn't been seen animating a model with more than 64 bones.
+- A model on which the game would stop is refused: no part of it, or none of one part, finds its bone. The Studio names the bones that are missing: add
+  bones with these names in Blender (Studio 1.1.0.0).
 
 ## Two kinds of model
 

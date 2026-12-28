@@ -78,7 +78,7 @@ Una unidad copiada de otra con animaciones propias usa las mismas.
    - **Tu copia** y su nombre: aparece cuando esta unidad usa una copia tuya (más abajo); entonces es la opción de
      partida.
 4. Cámbiala:
-   - **Velocidad**: 100 % es la del juego, 200 % el doble de rápido, 50 % la mitad. Se guarda al soltar.
+   - **Velocidad**: 100 % es la del juego, 200 % el doble de rápido, 50 % la mitad. Sus sonidos y efectos se mueven con ella (Studio 1.1.0.0). Se guarda al soltar.
    - **Usar en su lugar**: otra animación del mismo cuerpo en su lugar (los fusileros podrían correr como cuando huyen).
    - **Un hueso**, con **Tamaño**, **Girar sobre** y **Giro**: una parte del cuerpo más grande, o girada, durante toda la
      animación.

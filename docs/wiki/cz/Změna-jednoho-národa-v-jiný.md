@@ -16,6 +16,8 @@ Nové národy se přidávají k 7 národům hry, nejvýš 9.
 
 Je to celá kopie, s každou jednotkou, budovou a kartou. Národy může přidávat jen jeden mod v sadě a odebrat jde jen ten naposledy přidaný.
 
+Více o kartách lstí a budovách pro ně: [[Karty lstí a budovy pro ně|Karty-lstí-a-budovy]].
+
 ## Jeho název a vlajka
 
 Každá země, sedm ze hry i ty přidané, má stejných šest částí. Otevřete **Národy** a klikněte vedle ní na **Změnit…**.

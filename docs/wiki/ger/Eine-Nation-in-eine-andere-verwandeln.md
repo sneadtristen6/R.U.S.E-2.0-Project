@@ -15,6 +15,8 @@ Neue Nationen kommen zu den 7 des Spiels hinzu, bis zu 9.
 
 Sie ist eine ganze Kopie, mit jeder Einheit, jedem Gebäude und jeder Karte. Nur ein Mod in einem Set kann Nationen hinzufügen, und nur die zuletzt hinzugefügte lässt sich wieder herausnehmen.
 
+Mehr zu Finten-Karten und Gebäuden für sie: [[Finten-Karten und Gebäude dafür|Finten-Karten-und-Gebäude]].
+
 ## Ihr Name und ihre Flagge
 
 Jedes Land, die sieben des Spiels und die hinzugefügten, hat dieselben sechs Teile. Öffnen Sie **Nationen** und klicken Sie daneben auf **Ändern…**.

@@ -50,7 +50,8 @@ później. Widziane w grze.
 ## Lite budynki
 
 **Lity** (domyślnie włączony) sprawia, że jednostki omijają postawiony budynek, zamiast przez niego przechodzić.
-Wyłącz go dla budynku, który ma być tylko do oglądania.
+Wyłącz go dla budynku, który ma być tylko do oglądania. Hale, hangary, bunkry i silosy z listy **Obiekty** to też
+budynki: zatrzymują jednostki tak samo.
 
 ## Ukrywanie się w nich
 

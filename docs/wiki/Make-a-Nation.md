@@ -16,6 +16,8 @@ It is a whole copy, with every unit, building and card. You can add up to 9 new 
 set can add nations, and only the last added one can be taken out. **Ruse cards**, on the same tab, says which ruses each
 nation gets, and makes cards of your own: up to 8 effects a card, up to 3 own cards a nation. Known bug: more than 2 effects on one card can go wrong in a match, so keep it to 2 for now.
 
+More on ruse cards, and buildings for them: [[Ruse cards and buildings for them|Ruse-Cards-and-Buildings]].
+
 ## Its name and flag
 
 Every country, the game's seven and the ones you add, has the same six parts. Open **Nations** and click **Change…** beside it.
@@ -32,7 +34,7 @@ A country you added says the lines of the one it was copied from: a line changed
 
 ## Its units
 
-Its units are changed on the **Units** tab, as always: **New unit…** puts a copy of any unit in its build menus, and
+Its units are changed on the **Units** tab, as always: **New unit** puts a copy of any unit in its build menus, and
 [[units from other eras|Units-From-Other-Eras]] can join them. What a unit says is on its page, under **Look and sound** (see
 [[Music and sounds|Music-and-Sounds]]).
 

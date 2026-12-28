@@ -51,14 +51,14 @@ name): your changes go into it, and an update of the original never wipes them.
 
 ## Show a mod's folder, or delete a mod
 
-In the Studio's mod menu, **Show this mod's folder** opens the folder of the mod you're editing, and **Delete a mod…** lists your mods and map changes: **Delete** sends one to the Recycle Bin (you can bring it back from there) and, if you tick it, its copy in the Launcher too. A folder you opened from somewhere else is only taken off the list. **Settings → Where your files are** shows where everything is kept ([[Mod folders and files|Mod-Folders-and-Files]]). In RUSE Launcher, **Remove** sends a library mod to the Recycle Bin too, and **Show in folder** opens its folder.
+On the Studio's **Home**, **Show this mod's folder** opens the folder of the mod you're editing, and **Delete a mod…** lists your mods: **Delete** sends one to the Recycle Bin (you can bring it back from there) and, if you tick it, its copy in the Launcher too. A folder you opened from somewhere else is only taken off the list. **Settings → Where your files are** shows where everything is kept ([[Mod folders and files|Mod-Folders-and-Files]]). In RUSE Launcher, **Remove** sends a library mod to the Recycle Bin too, and **Show in folder** opens its folder.
 
 ## What a mod can hold
 
 In some instances, game data may be changed, but that is with your copy of the game: a mod changes the data (numbers,
 texts, maps, models, textures) of the modded copy the apps build, and some mods change the game's own scripts there,
-like the mission scripts the Studio saves. Those scripts run inside the game and can do anything it can, so install them
-only from authors you trust ([SECURITY.md](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/blob/main/SECURITY.md)).
+like the mission scripts the Studio saves. Those scripts run inside the game and can do what it can, so the Launcher asks
+before it plays such a mod. The mods on our own pages are fine; the question is there for mods from elsewhere ([SECURITY.md](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/blob/main/SECURITY.md)).
 Programs (`.exe`, `.dll`, scripts that run on a PC) are refused by both apps.
 
 ## Good practice

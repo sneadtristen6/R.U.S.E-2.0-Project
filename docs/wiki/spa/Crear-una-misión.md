@@ -39,7 +39,7 @@ misión conserva tantos bandos humanos como la que copia).
 
 **Objetivos > Añadir objetivo.** Cada objetivo es **principal** (cuenta para la victoria) o de **bonificación**, con su
 texto (en inglés; los otros nueve idiomas, tras *Otros idiomas*; los vacíos muestran el inglés) y cómo se cumple:
-- una unidad del jugador llega a una **zona**;
+- una unidad del jugador llega a una **zona** (los camiones y los edificios no cuentan);
 - un **grupo** es destruido;
 - ha pasado un **tiempo**;
 - un **evento** lo cumple.

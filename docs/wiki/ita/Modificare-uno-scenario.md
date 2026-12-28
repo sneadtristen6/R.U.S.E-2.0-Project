@@ -88,7 +88,8 @@ vuota parte senza: li crei tu.
 - **Forme:** trascina un punto d'angolo per spostare un confine (i settori che lo condividono si spostano insieme). Fai
   doppio clic su un confine per aggiungere un punto; clic destro su un punto per toglierlo. **Nuovo settore:** trascina un
   riquadro sul terreno. **Nessun settore:** trascina un riquadro dove non deve esserci nessun settore. **Elimina settore**
-  dà tutto il suo terreno ai settori intorno.
+  dà tutto il suo terreno ai settori intorno. Vicino a un altro settore, il punto trascinato o il lato di un nuovo
+  rettangolo si posa sul suo angolo o confine, senza lasciare vuoti. Tieni premuto Alt per lasciare uno spazio.
 - **Dipingi:** scegli un settore, poi trascina sul terreno per dipingerlo; «Nessun settore» toglie il terreno da ogni
   settore.
 - **Parti senza settori** o **Parti dai settori della mappa**; **Annulla** ritira l'ultima modifica.

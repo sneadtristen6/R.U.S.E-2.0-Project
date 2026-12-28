@@ -16,6 +16,8 @@ Las naciones nuevas se suman a las 7 del juego, hasta 9 más.
 
 Es una copia entera, con cada unidad, edificio y carta. Solo un mod de un conjunto puede añadir naciones, y solo se puede quitar la última añadida.
 
+Más sobre las cartas de engaño y sus edificios: [[Cartas de engaño y edificios para ellas|Cartas-de-engaño-y-edificios]].
+
 ## Su nombre y su bandera
 
 Cada país, los siete del juego y los que añadas, tiene las mismas seis partes. Abre **Naciones** y haz clic en **Cambiar…** a su lado.

@@ -27,6 +27,8 @@ koly bez animací, takže tahle stránka je hlavně o vojácích, koních a stvo
 - Voják hraje **dvě animace najednou**: jednu na horní polovině těla (míření, střelba) a jednu na dolní (chůze, běh).
   Kůň s jezdcem taky: viz **Jeho dvě poloviny** níže.
 - Hra nebyla viděna animovat model s více než 64 kostmi.
+- Model, na kterém by se hra zastavila, je odmítnut: žádná jeho část nenajde svou kost. Studio vypíše chybějící kosti:
+  přidej v Blenderu kosti s těmito názvy (Studio 1.1.0.0).
 
 ## Dva druhy modelů
 

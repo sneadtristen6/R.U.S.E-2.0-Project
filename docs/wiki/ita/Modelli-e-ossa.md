@@ -30,6 +30,8 @@ creature.
 - Un soldato riproduce **due animazioni insieme**: una sulla metà superiore del corpo (mirare, sparare) e una su quella
   inferiore (camminare, correre). Anche un cavallo e il suo cavaliere: vedi **Le sue due metà** più sotto.
 - Il gioco non è stato visto animare un modello con più di 64 ossa.
+- Un modello su cui il gioco si fermerebbe viene rifiutato: nessuna sua parte trova il proprio osso. Lo Studio dice quali ossa mancano:
+  aggiungi in Blender ossa con quei nomi (Studio 1.1.0.0).
 
 ## Due tipi di modello
 

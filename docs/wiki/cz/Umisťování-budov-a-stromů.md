@@ -46,7 +46,8 @@ projedou a porazí ho, jako malé předměty samotné hry. **Tvůj model…** ho
 ## Pevné budovy
 
 **Pevné** (ve výchozím stavu zapnuté) zařídí, že jednotky umístěnou budovu objedou, místo aby projely skrz. Vypněte
-ho u budovy, která má být jen na pohled.
+ho u budovy, která má být jen na pohled. Haly, hangáry, bunkry a sila v seznamu **Předměty** jsou také budovy: zastaví jednotky
+stejně.
 
 ## Skrývání v nich
 

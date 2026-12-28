@@ -38,7 +38,7 @@ ludzkich stron, ile ma ta, którą kopiuje).
 
 **Cele > Dodaj cel.** Każdy cel jest **główny** (liczy się do zwycięstwa) albo **dodatkowy**, ma swój tekst (po
 angielsku; pozostałe dziewięć języków pod *Inne języki*, puste pokazują angielski) i sposób spełnienia:
-- jednostka gracza dociera do **strefy**;
+- jednostka gracza dociera do **strefy** (ciężarówki i budynki się nie liczą);
 - **grupa** zostaje zniszczona;
 - minął **czas**;
 - spełnia go **zdarzenie**.

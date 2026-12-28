@@ -80,7 +80,7 @@ Une unité copiée d'une autre qui a ses propres animations joue les mêmes.
    - **Votre copie** et son nom : montré quand cette unité joue une copie à vous (plus bas) ; c'est alors le choix de
      départ.
 4. Changez-la :
-   - **Vitesse** : 100 % est celle du jeu, 200 % deux fois plus vite, 50 % deux fois moins vite. Enregistré quand vous
+   - **Vitesse** : 100 % est celle du jeu, 200 % deux fois plus vite, 50 % deux fois moins vite. Ses sons et ses effets suivent (Studio 1.1.0.0). Enregistré quand vous
      relâchez.
    - **Utiliser à la place** : une autre animation du même corps à sa place (des fusiliers pourraient courir comme
      quand ils fuient).

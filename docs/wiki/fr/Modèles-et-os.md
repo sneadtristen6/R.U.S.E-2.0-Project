@@ -29,6 +29,8 @@ chevaux et de créatures.
 - Un soldat joue **deux animations à la fois** : une sur la moitié haute de son corps (viser, tirer) et une sur la
   moitié basse (marcher, courir). Un cheval et son cavalier aussi : voir **Ses deux moitiés** plus bas.
 - On n'a pas vu le jeu animer un modèle de plus de 64 os.
+- Un modèle sur lequel le jeu s'arrêterait est refusé : aucune de ses parties ne trouve son os. Le Studio nomme les os qui manquent : ajoutez
+  dans Blender des os portant ces noms (Studio 1.1.0.0).
 
 ## Deux sortes de modèles
 

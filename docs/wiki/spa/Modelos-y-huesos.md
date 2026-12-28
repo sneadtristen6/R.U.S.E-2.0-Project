@@ -30,6 +30,8 @@ soldados, caballos y criaturas.
 - Un soldado reproduce **dos animaciones a la vez**: una en la mitad superior de su cuerpo (apuntar, disparar) y otra en
   la inferior (andar, correr). Un caballo y su jinete también: mira **Sus dos mitades** más abajo.
 - No se ha visto al juego animar un modelo con más de 64 huesos.
+- Un modelo con el que el juego se detendría se rechaza: ninguna de sus partes encuentra su hueso. El Studio nombra los huesos que faltan:
+  añade en Blender huesos con esos nombres (Studio 1.1.0.0).
 
 ## Dos tipos de modelo
 

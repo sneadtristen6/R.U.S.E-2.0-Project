@@ -44,7 +44,7 @@ Cliquez sur **Mission**, puis sur **Lui donner sa propre mission**. Elle commenc
 **Objectifs > Ajouter un objectif.** Chaque objectif est **principal** (il compte pour la victoire) ou un **bonus**, avec
 son texte (en anglais ; les neuf autres langues derrière *Autres langues*, celles qui sont vides affichent l'anglais) et
 la façon de le remplir :
-- une unité du joueur atteint une **zone** ;
+- une unité du joueur atteint une **zone** (les camions et les bâtiments ne comptent pas) ;
 - un **groupe** est détruit ;
 - un **temps** s'est écoulé ;
 - un **événement** le remplit.

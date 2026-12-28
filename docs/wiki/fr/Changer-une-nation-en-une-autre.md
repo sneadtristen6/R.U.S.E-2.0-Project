@@ -16,6 +16,8 @@ Une nouvelle nation s'ajoute aux 7 du jeu, jusqu'à 9 en plus.
 
 C'est une copie entière, avec chaque unité, bâtiment et carte. Un seul mod d'un ensemble peut ajouter des nations, et seule la dernière ajoutée peut être retirée.
 
+Plus sur les cartes de ruse et leurs bâtiments : [[Cartes de ruse et bâtiments pour elles|Cartes-de-ruse-et-bâtiments]].
+
 ## Son nom et son drapeau
 
 Chaque pays, les sept du jeu et ceux que vous ajoutez, a les mêmes six parties. Ouvrez **Nations** et cliquez sur **Changer…** à côté de lui.

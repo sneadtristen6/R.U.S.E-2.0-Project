@@ -30,6 +30,8 @@ Pferde und Geschöpfe.
 - Ein Soldat spielt **zwei Animationen zugleich**: eine auf der oberen Hälfte seines Körpers (zielen, schießen) und eine
   auf der unteren (gehen, laufen). Ein Pferd und sein Reiter auch: siehe **Seine zwei Hälften** unten.
 - Das Spiel wurde noch nie gesehen, wie es ein Modell mit mehr als 64 Knochen animiert.
+- Ein Modell, an dem das Spiel stehen bliebe, wird abgelehnt: Kein Teil davon findet seinen Knochen. Das Studio nennt die fehlenden Knochen:
+  Füge in Blender Knochen mit diesen Namen hinzu (Studio 1.1.0.0).
 
 ## Zwei Arten von Modellen
 

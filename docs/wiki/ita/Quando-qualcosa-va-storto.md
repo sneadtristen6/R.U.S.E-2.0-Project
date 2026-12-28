@@ -167,6 +167,7 @@ Gli aggiornamenti sono firmati: uno si installa solo se porta la nostra firma ed
 Quando un gioco avviato con **Gioca** o **Prova in gioco** va in crash, l'app lo dice e dà un breve **codice del crash**, con **Copia il codice**. Manda il codice e uno screenshot sul nostro Discord o su GitHub ([[segnalalo|Segnalare-un-bug]]), con ciò che hai fatto subito prima (quale mappa, quale ordine, cosa c'era sullo schermo). Con **Bug Watch** attivo, un crash che conosciamo viene anche spiegato: l'unità che il gioco stava creando, e perché. Le segnalazioni di crash sulle mappe modificate sono ciò che ha reso solidi gli strumenti delle mappe.
 
 - **Una nuova mappa faceva andare in crash il gioco al caricamento** quando la cartella del gioco conteneva vecchie cartelle di revisione (issue GitHub 25). Studio 0.9.8.23 e Launcher 0.4.8.23 costruiscono dalla più recente: aggiorna.
+- **Crash corretti in Launcher e Studio 1.1.0.0:** un'unità nucleare costruita in una battaglia del 1945, 1942 o 1939; la mod Foreign Volunteers insieme a Field Manual; un capitolo della campagna con Pinnacle Map Pack insieme a Endless Defence. Aggiorna le due app, poi premi di nuovo **Gioca**.
 
 ## Qualcos'altro
 

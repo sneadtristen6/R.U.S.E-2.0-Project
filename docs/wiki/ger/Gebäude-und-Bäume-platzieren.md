@@ -51,7 +51,8 @@ kleinen Objekte des Spiels. **Dein Modell…** ändert es später. Im Spiel gese
 ## Massive Gebäude
 
 **Massiv** (standardmäßig an) lässt Einheiten um ein platziertes Gebäude herumfahren statt hindurch. Schalte es für ein Gebäude
-aus, das nur zum Anschauen da sein soll.
+aus, das nur zum Anschauen da sein soll. Die Hallen, Hangars, Bunker und Silos in der Liste **Objekte** sind auch Gebäude:
+Sie halten Einheiten genauso auf.
 
 ## Sich darin verbergen
 

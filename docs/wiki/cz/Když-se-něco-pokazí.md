@@ -160,6 +160,7 @@ Aktualizace jsou podepsané: nainstaluje se jen taková, která nese náš podpi
 Když hra spuštěná přes **Hrát** nebo **Vyzkoušet ve hře** spadne, aplikace to řekne a dá krátký **kód pádu** s tlačítkem **Kopírovat kód**. Pošlete kód a snímek obrazovky nám na Discordu nebo na GitHubu ([[nahlaste to|Nahlášení-chyby]]), s tím, co jste dělali těsně předtím (která mapa, který rozkaz, co bylo na obrazovce). Se zapnutým **Bug Watch** se pád, který známe, také vysvětlí: jednotka, kterou hra právě vytvářela, a proč. Hlášení pádů na upravených mapách jsou tím, co nástroje map zpevnilo.
 
 - **Nová mapa shazovala hru při načítání**, když složka hry obsahovala zbylé složky revizí (GitHub issue 25). Studio 0.9.8.23 a Launcher 0.4.8.23 sestavují z té nejnovější: aktualizujte.
+- **Pády opravené v Launcher a Studio 1.1.0.0:** jaderná jednotka postavená v bitvě z roku 1945, 1942 nebo 1939; mod Foreign Volunteers vedle Field Manual; kapitola kampaně s Pinnacle Map Pack vedle Endless Defence. Aktualizuj obě aplikace a znovu stiskni **Hrát**.
 
 ## Něco jiného
 

@@ -77,7 +77,7 @@ Jednostka skopiowana z jednostki z własnymi animacjami używa tych samych.
    - **Twoja kopia** i jej nazwa: widać ją, gdy ta jednostka używa twojej kopii (niżej); wtedy to ona jest wyborem na
      start.
 4. Zmień ją:
-   - **Tempo**: 100% to tempo gry, 200% dwa razy szybciej, 50% dwa razy wolniej. Zapisuje się, gdy puścisz.
+   - **Tempo**: 100% to tempo gry, 200% dwa razy szybciej, 50% dwa razy wolniej. Dźwięki i efekty przesuwają się razem z nią (Studio 1.1.0.0). Zapisuje się, gdy puścisz.
    - **Użyj zamiast**: inna animacja tego samego ciała na jej miejscu (strzelcy mogliby biegać tak, jak uciekają).
    - **Kość**, z **Rozmiar**, **Obrót wokół** i **Obrót**: część ciała większa albo obrócona przez całą animację.
    - **Motion capture**: ruch prawdziwego człowieka na jej miejscu (zobacz [[Muzyka i dźwięki|Muzyka-i-dźwięki]]).

@@ -50,6 +50,7 @@ avvia da sé una rapida copia di prova, per controllare il tuo lavoro mentre pro
 | Voglio... | Guida |
 |---|---|
 | Creare la mia prima mod (10 minuti, inizia da qui) | [[La tua prima mod|La-tua-prima-mod]] |
+| Vedere una battaglia finita e come è stata fatta | [[L'esempio: il D-Day|Esempio-D-Day]] |
 | Cambiare un'unità, crearne una nuova, cambiarne le munizioni | [[Modificare le unità|Modificare-le-unità]] |
 | Dare a una nuova unità o a un nuovo edificio un modello 3D da Blender o da qualsiasi programma 3D, o metterne uno su una mappa | [[Importare un modello|Importare-un-modello]] |
 | Cambiare i soldati di una squadra: tutta la squadra in una volta in Blender, o un soldato da un file di modello | [[Cambiare una squadra|Cambiare-una-squadra]] |
@@ -59,6 +60,7 @@ avvia da sé una rapida copia di prova, per controllare il tuo lavoro mentre pro
 | Aggiungere unità dalla Prima guerra mondiale a oggi (Grande Guerra, Seconda guerra mondiale+, Guerra fredda, moderne), alle loro dimensioni reali e dietro una ricerca | [[Unità di altre epoche|Unità-di-altre-epoche]] |
 | Dare a una delle nazioni del gioco un nuovo nome e una nuova bandiera (la Cina al posto dell'Italia) | [[Trasformare una nazione in un altro paese|Trasformare-una-nazione-in-un-altro-paese]] |
 | Cambiare cosa costruisce ogni edificio e in quale ordine, la ricerca, aggiungere edifici miei con un aspetto tutto loro | [[Edifici e menu di costruzione|Edifici-e-menu-di-costruzione]] |
+| Creare carte inganno mie, ed edifici che cambiano gli inganni o li sbloccano | [[Carte inganno ed edifici per loro|Carte-inganno-ed-edifici]] |
 | Sostituire qualsiasi suono o brano, aggiungere brani, cambiare le animazioni in motion capture (RUSE Decoy) | [[Musica e suoni|Musica-e-suoni]] |
 | Cambiare l'economia, i giocatori del computer, qualsiasi valore o file del gioco | [[Economia, IA e altro|Economia-IA-e-altro]] |
 | Alzare colline, scavare crateri, fare rampe, aggiungere laghi | [[Modellare il terreno|Modellare-il-terreno]] |

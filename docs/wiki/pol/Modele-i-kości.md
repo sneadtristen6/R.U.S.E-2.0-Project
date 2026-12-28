@@ -27,6 +27,8 @@ bez animacji, więc ta strona dotyczy głównie żołnierzy, koni i stworzeń.
 - Żołnierz odtwarza **dwie animacje naraz**: jedną na górnej połowie ciała (celowanie, strzelanie) i jedną na dolnej
   (chodzenie, bieganie). Koń z jeźdźcem też: zobacz **Dwie połowy** niżej.
 - Nie widziano, by gra animowała model z więcej niż 64 kośćmi.
+- Model, na którym gra by się zatrzymała, jest odrzucany: żadna jego część nie znajduje swojej kości. Studio podaje brakujące kości:
+  dodaj w Blenderze kości o tych nazwach (Studio 1.1.0.0).
 
 ## Dwa rodzaje modeli
 

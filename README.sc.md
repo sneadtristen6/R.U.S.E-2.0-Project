@@ -18,15 +18,15 @@
       <h3>开始游戏</h3>
       <b>RUSE Launcher</b><br>
       选择一个模组组合，勾选想要的模组，按<b>开始游戏</b>。你在 Steam 上的游戏保持原样。<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe"><img src=".github/page/download-launcher.svg" height="32" alt="下载 RUSE Launcher"></a><br>
-      <sub>Launcher 1.0.4.0 · Windows · 需要 Steam 上的 R.U.S.E.</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.1.0.0/RUSE-Launcher-Setup-1.1.0.0.exe"><img src=".github/page/download-launcher.svg" height="32" alt="下载 RUSE Launcher"></a><br>
+      <sub>Launcher 1.1.0.0 · Windows · 需要 Steam 上的 R.U.S.E.</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>制作模组</h3>
       <b>RUSE Studio</b><br>
       修改任何单位，制作新单位，从白纸开始建地图，然后按<b>在游戏中测试</b>。<br><br>
-      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe"><img src=".github/page/download-studio.svg" height="32" alt="下载 RUSE Studio"></a><br>
-      <sub>Studio 1.0.4.0 · 从<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/你的第一个模组">你的第一个模组</a>开始</sub>
+      <a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.1.0.0/RUSE-Studio-Setup-1.1.0.0.exe"><img src=".github/page/download-studio.svg" height="32" alt="下载 RUSE Studio"></a><br>
+      <sub>Studio 1.1.0.0 · 从<a href="https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/你的第一个模组">你的第一个模组</a>开始</sub>
     </td>
     <td width="33%" valign="top" align="center">
       <h3>获取模组</h3>
@@ -38,6 +38,10 @@
   </tr>
 </table>
 
+**1.1 新功能：Battle Forge。** 在 RUSE Studio 里点几下，就能做出自己的战役任务、行动和战斗：输入“5 tiger”，点击它们的位置，再右键点击要去的地方。设定什么时候发生什么，加上游戏自带的语音，并在游玩前用**预览**看一遍。现在，游戏地图上的每栋房子、每棵树、每条道路和河流都可以点击并修改，Conquest 的据点也可以移动。
+
+<p align="center"><img src="docs/images/example-d-day-3.jpg" alt="RUSE Studio 的 Battle Forge：海滩上的游骑兵和他们指向十字路口的箭头" width="800"></p>
+
 ## 我们做出了什么
 
 <table>
@@ -48,14 +52,14 @@
     <td width="25%" valign="top" align="center"><h2>11</h2>种语言：游戏自带的十种，加上波斯语</td>
   </tr>
   <tr>
-    <td width="25%" valign="top" align="center"><h2>Conquest</h2>新的战争模式（alpha）：三个区域中占得比敌人多，就能耗尽敌人的票数</td>
+    <td width="25%" valign="top" align="center"><h2>Conquest</h2>战争模式（alpha），可在全部 30 张战斗地图和 Pinnacle 地图包的 11 张地图上使用：占领比敌人更多的据点，就能耗尽敌人的票数</td>
     <td width="25%" valign="top" align="center"><h2>RUSE Guard</h2>我们的反作弊：用作弊或测试工具构建的游戏，只能和版本相同的玩家一起玩</td>
     <td width="25%" valign="top" align="center"><h2>101</h2>张新地图一次放进游戏，用来找出上限；全部都显示出来，也都能玩。新地图从空白陆地或开阔海面开始</td>
     <td width="25%" valign="top" align="center"><h2>少 ⅓</h2>用 RUSE Depot（我们重新打造的模组管理器）构建模组游戏数据的时间：六个样本模组组合上为 8.1–8.4 秒，以前是 12.0–13.4 秒</td>
   </tr>
 </table>
 
-这次更新的新内容：**[Launcher 1.0.4.0 和 Studio 1.0.4.0](docs/community/release-1.0.4.0.md)**。
+这次更新的新内容：**[Launcher 1.1.0.0 和 Studio 1.1.0.0](docs/community/release-1.1.0.0.md)**。
 
 ## 之前和之后
 
@@ -151,23 +155,32 @@
 
 - **alpha 之后的 Conquest 模式：** 更好的电脑对手、更多地图、更多玩家。
 - **由你绘制的城镇：** 铺好街道，把街区标为住宅、商店或工业，Studio 就会用游戏的建筑把它们填满。
-- **把真实地点做成地图：** 能把真实地点变成地图的地图导入器，终于进入 Studio 了，我们正在完善最后的细节。它还没有发布。
+- **把真实地点做成地图：** 地图导入器。它的很大一部分已经在 1.1 里：游戏地图能点击就是靠它。罗滕堡、巴斯托涅、犹他海滩和阿纳姆已经能在游戏里打开，但它还没有完成。
 - **生成的山脉和我们自己的高分辨率地面纹理**，以及地图绘制的田地画笔，它能像游戏地图的画法那样，把整块田地变成小麦、犁过的土地或绿色作物。
 
 **[手册（wiki）](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot; **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[讨论区](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot; **[报告错误](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/issues)**
+
+<p align="center"><img src="docs/images/real-places-december-2026.jpg" alt="Rothenburg, Bastogne, Utah Beach, Arnhem" width="800"></p>
+
+## 是从 Nexus 安装的吗？
+
+Nexus Mods 上的版本不会自动更新。想要自动更新，请把这里的版本直接安装到现有版本上。你的模组和设置都会保留，也可以在设置里关闭自动更新。
+
+- [RUSE Launcher](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=launcher)
+- [RUSE Studio](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases?q=studio)
 
 ## 更多
 
 <details>
 <summary><b>安装与游玩（5 分钟）</b></summary>
 
-1. 获取 [RUSE Launcher 1.0.4.0 安装程序](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe)。
+1. 获取 [RUSE Launcher 1.1.0.0 安装程序](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.1.0.0/RUSE-Launcher-Setup-1.1.0.0.exe)。
 2. 运行它。如果 Windows 显示“Windows 已保护你的电脑”：点**更多信息**，再点**仍要运行**。
 3. 打开 **RUSE Launcher**：它会通过 Steam 自动找到 R.U.S.E.。
 4. 选择玩法：**原版**是未改动的游戏，**R.U.S.E. 2.0** 是带 Conquest 模式的游戏，或你自己的模组组合（在**所有模组**中勾选想要的模组，然后点**添加到模组组合**）。
 5. 按**开始游戏**。
 
-每一步，以及出问题时怎么办：**[安装与游玩](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/安装与游玩)**。想制作模组，请获取 [RUSE Studio 1.0.4.0 安装程序](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe)，并从[你的第一个模组](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/你的第一个模组)开始。
+每一步，以及出问题时怎么办：**[安装与游玩](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/安装与游玩)**。想制作模组，请获取 [RUSE Studio 1.1.0.0 安装程序](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.1.0.0/RUSE-Studio-Setup-1.1.0.0.exe)，并从[你的第一个模组](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki/你的第一个模组)开始。
 
 </details>
 
@@ -179,7 +192,7 @@
 - **RUSE Launcher，给玩家。** 选择玩法或模组组合，按**开始游戏**。就这么简单。
 - **RUSE Studio，给模组作者。** 修改任何单位，用自己的 3D 模型做新单位，从白纸开始建地图或改造游戏自带的地图，然后按**在游戏中测试**。
 
-两个应用都是 **1.0 版**（Launcher 1.0.4.0、Studio 1.0.4.0）。这还不是我们完整的大版本：1.0 的很多内容是幕后的工作，也是我们今后继续建设的基础。
+两个应用都是 **1.0 版**（Launcher 1.1.0.0、Studio 1.1.0.0）。这还不是我们完整的大版本：1.0 的很多内容是幕后的工作，也是我们今后继续建设的基础。
 
 **RUSE Depot，重新打造的模组管理器。** Studio 和 Launcher 都用 Depot 构建模组副本。在我们的样本模组组合上，构建游戏数据所用的时间比以前少了大约三分之一。第一次按开始游戏可能要更久，因为 Launcher 要准备游戏的单独副本。模组使用 `.rdepot`，Launcher 仍能导入较早的 `.rmod` 文件，并保留原文件。如果某个模组含有 Depot 做不到的改动，**开始游戏**会指出是哪个模组、哪处改动，并提供**不使用此模组进行游戏**。
 
@@ -293,10 +306,10 @@ R.U.S.E. 2.0 是我的第一个模组项目，用业余时间制作。它是免�
 <details>
 <summary><b>状态和文档</b></summary>
 
-[![Launcher 版本](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.0.4.0/RUSE-Launcher-Setup-1.0.4.0.exe)
-[![Studio 版本](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.0.4.0/RUSE-Studio-Setup-1.0.4.0.exe)
+[![Launcher 版本](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=launcher-v*&label=launcher)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/launcher-v1.1.0.0/RUSE-Launcher-Setup-1.1.0.0.exe)
+[![Studio 版本](https://img.shields.io/github/v/release/sneadtristen6/R.U.S.E-2.0-Project?filter=studio-v*&label=studio)](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/releases/download/studio-v1.1.0.0/RUSE-Studio-Setup-1.1.0.0.exe)
 
-**Launcher** 给玩家（最新：1.0.4.0） &middot; **Studio** 给模组作者（最新：1.0.4.0） &middot; Windows &middot; 需要 Steam 上的 R.U.S.E.
+**Launcher** 给玩家（最新：1.1.0.0） &middot; **Studio** 给模组作者（最新：1.1.0.0） &middot; Windows &middot; 需要 Steam 上的 R.U.S.E.
 
 **[手册（wiki）](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/wiki)** &middot; **[讨论区](https://github.com/sneadtristen6/R.U.S.E-2.0-Project/discussions)** &middot; **[Discord](https://discord.gg/h54t5baNsC)** &middot; **[参与贡献](CONTRIBUTING.md)** &middot; **[行为准则](CODE_OF_CONDUCT.md)** &middot; [docs/MOD_FORMAT.md](docs/MOD_FORMAT.md)：模组能做的一切，逐个文件说明。
 

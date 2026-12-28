@@ -51,7 +51,8 @@ lo cambia más tarde. Visto en el juego.
 ## Edificios sólidos
 
 **Sólido** (activado por defecto) hace que las unidades rodeen un edificio colocado en vez de atravesarlo.
-Desactívalo para un edificio que solo esté para mirarlo.
+Desactívalo para un edificio que solo esté para mirarlo. Las naves, hangares, búnkeres y silos de la lista **Objetos**
+también son edificios: detienen a las unidades igual.
 
 ## Esconderse en ellos
 

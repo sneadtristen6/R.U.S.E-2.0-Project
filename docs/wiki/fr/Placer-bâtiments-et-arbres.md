@@ -52,7 +52,8 @@ objets du jeu. **Votre modèle…** le change plus tard. Vu en jeu.
 ## Bâtiments solides
 
 **Solide** (activé par défaut) fait contourner un bâtiment placé par les unités au lieu de le traverser. Désactivez-le
-pour un bâtiment qui ne doit être que regardé.
+pour un bâtiment qui ne doit être que regardé. Les halls, hangars, bunkers et silos de la liste **Objets** sont aussi des
+bâtiments : ils arrêtent les unités de la même façon.
 
 ## S'y cacher
 

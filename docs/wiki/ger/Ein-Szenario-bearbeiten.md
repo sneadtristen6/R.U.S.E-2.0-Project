@@ -90,7 +90,9 @@ werden. Eine leere Karte beginnt ohne: du legst sie an.
 - **Formen:** zieh einen Eckpunkt, um eine Grenze zu verschieben (die Sektoren, die sie teilen, bewegen sich mit).
   Doppelklicke auf eine Grenze, um einen Punkt hinzuzufügen; klicke mit der rechten Maustaste auf einen Punkt, um ihn zu
   entfernen. **Neuer Sektor:** zieh ein Rechteck auf dem Gelände auf. **Kein Sektor:** zieh ein Rechteck dort auf, wo
-  kein Sektor sein soll. **Sektor löschen** gibt sein ganzes Gelände den Sektoren um ihn herum.
+  kein Sektor sein soll. **Sektor löschen** gibt sein ganzes Gelände den Sektoren um ihn herum. Nahe an einem anderen
+  Sektor legt sich der gezogene Eckpunkt oder die Seite eines neuen Rechtecks auf dessen Ecke oder Grenze, sodass keine
+  Lücke bleibt. Halte Alt gedrückt, um eine Lücke zu lassen.
 - **Malen:** wähle einen Sektor und zieh dann über das Gelände, um ihn zu malen; „Kein Sektor“ nimmt Gelände aus jedem
   Sektor heraus.
 - **Ohne Sektoren beginnen** oder **Mit den Sektoren der Karte beginnen**; **Rückgängig** nimmt die letzte Änderung

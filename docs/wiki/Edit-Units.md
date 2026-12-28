@@ -19,6 +19,29 @@ The **Units** tab lists every unit and building. Narrow it down with:
 2. Type a new value. It's saved in your mod at once; the game's value shows next to it.
 3. **Undo** next to a value puts the game's value back.
 
+## Change many units at once
+
+On **All units**, pick more than one: **Ctrl and click** adds one, **Shift and click** takes all in between, the tick in a
+card's corner does the same as Ctrl, and you can draw a box over the cards with the mouse. **Pick all of Germany** (or
+**Pick all shown**) beside the search takes everything you see, so the chips and the search say which. **Esc** lets go of them.
+
+The bar at the bottom then has what all units have in common: **Health**, **Speed**, **Damage**, **Range**, **Sight**,
+**Price** and **Build time**, in percent of the game's own numbers. 100 is as the game has it, 150 is half as much again. A unit
+without that value (a building has no speed) is left alone. **Undo**, or Ctrl and Z, gives every unit back exactly what it had.
+What sits on one unit alone (its turret, its bones, which shells it fires) stays on its own page.
+
+## Make your own version of a unit
+
+**Make my own version…** on a unit's page (or in the bar, for all you picked) makes a copy that is yours, with everything your mod
+changed on it so far. It asks for its name and where it can be built:
+
+- **Only in one battle:** one side of a battle you made in **Battle Forge** gets it;
+- **In all my battles:** every battle of your mod;
+- **Everywhere:** every match with your mod.
+
+And whether it **takes the place** of the normal one there, or you **keep both**. On the copy's page the first line says whose copy it
+is and where it counts, with the same choices, still to change. Not tried in the game yet.
+
 ## Flags: what a unit is and what it can do
 
 Flags are on/off switches, numbered 0 to 104, that tell the game what a unit is (a plane, a truck, infantry, a
@@ -58,9 +81,9 @@ the game yet.
 ## Make a new unit
 
 A new unit starts as a copy of a game unit, with its own name, so you can change it without touching the original.
-The Units tab has two buttons at the top: **Change a unit** (the list, then the unit's values and Blender) and
-**New unit (import a model)**. With **New unit**, pick the unit to start from, give it a name, and click **Create**;
-then change it like any other. Or pick the unit and choose **New unit…** on its page.
+Click **New unit** at the top of the **Units** tab, pick the unit to start from, give it a name, a price and the building that
+builds it, and click **Create**; then change it like any other. For a copy in the same place as the original,
+**Make my own version…** on its page is quicker.
 
 - **Checked as you make it:** a price below 0 is refused (as a research price is), and so is a second unit with exactly the same name, in any alphabet; a limit says its number plainly ("too big: the game takes at most 2,147,483,647"). The building that builds a new unit is picked from a list of the nation's own buildings, and a copy of an upgrade says so when it stops being an upgrade.
 

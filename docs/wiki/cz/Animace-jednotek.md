@@ -74,7 +74,7 @@ Jednotka zkopírovaná z jednotky s vlastními animacemi hraje tytéž.
      říká kolik).
    - **Vaše kopie** a její název: ukáže se, když tato jednotka hraje tvoji kopii (níže); pak je vybraná na začátku ona.
 4. Změň ji:
-   - **Rychlost**: 100 % je rychlost hry, 200 % dvakrát rychleji, 50 % dvakrát pomaleji. Uloží se, když pustíš.
+   - **Rychlost**: 100 % je rychlost hry, 200 % dvakrát rychleji, 50 % dvakrát pomaleji. Zvuky a efekty se posunou s ní (Studio 1.1.0.0). Uloží se, když pustíš.
    - **Použít místo**: jiná animace stejného těla na jejím místě (střelci by mohli běhat tak, jak prchají).
    - **Kost**, s **Velikost**, **Otočit kolem** a **Otočení**: část těla větší nebo otočená po celou dobu animace.
    - **Motion capture**: pohyb skutečného člověka na jejím místě (viz [[Hudba a zvuky|Hudba-a-zvuky]]).

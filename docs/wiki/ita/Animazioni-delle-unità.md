@@ -78,7 +78,7 @@ Un'unità copiata da una con animazioni sue usa le stesse.
    - **La tua copia** e il suo nome: compare quando questa unità usa una tua copia (sotto); allora è la scelta di
      partenza.
 4. Cambiala:
-   - **Velocità**: 100% è quella del gioco, 200% due volte più veloce, 50% due volte più lenta. Salvata quando lasci.
+   - **Velocità**: 100% è quella del gioco, 200% due volte più veloce, 50% due volte più lenta. Suoni ed effetti si spostano con lei (Studio 1.1.0.0). Salvata quando lasci.
    - **Usa al suo posto**: un'altra animazione dello stesso corpo al suo posto (i fucilieri potrebbero correre come
      quando fuggono).
    - **Un osso**, con **Dimensione**, **Ruota attorno a** e **Rotazione**: una parte del corpo più grande, o ruotata,

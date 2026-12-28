@@ -2,6 +2,7 @@
 title: "R.U.S.E. 2.0 Apps: Launcher and Studio 1.0.4.0, new countries that work like the game's own"
 category: Announcements
 order: 40
+skip: Never sent to Discussions (not in posted.json); it is a page of the public repo beside its release of 2026-12-24, and release-1.1.0.0.md is the announcement waiting now.
 ---
 **RUSE Launcher 1.0.4.0** and **RUSE Studio 1.0.4.0** are out. A new country now works just like the game's seven, the
 Studio is in the order you work, and both apps take better care of your files.

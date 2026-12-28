@@ -5,11 +5,11 @@
 
 ## See the map's roads
 
-Tick **Roads** at the top of the map: the map's own roads show in gold, on the ground as you shape it.
+Tick **Roads** in the **Map** layer: the map's own roads show in gold, on the ground as you shape it.
 
 ## Draw a new road
 
-1. In the bar along the bottom, click **Roads & bridges** (its **Roads** tab opens). The map's roads show in
+1. In the column at the right, click **Roads**. The map's roads show in
    gold, your new ones in blue.
 2. Pick a tool:
 
@@ -44,7 +44,10 @@ An end you draw onto a road joins it wherever it lies along the road, not only n
 
 ## Take out the map's own roads and bridges
 
-In the **Roads** tools:
+**One road:** with nothing in hand, click it, then **Delete**. **The whole length** picks all of it first. The ground where it lay looks like what is round it, and
+supply trucks don't take it any more. A click on its red outline brings it back. Not tried in the game yet.
+
+**All of them**, in the **Roads** tools:
 
 - **Take out the map's roads:** the map's own roads go: the network supply trucks follow (they drive across country
   instead), and the roads drawn on the ground. Your new roads stay. Seen in the game: the roads go; supply trucks
@@ -60,7 +63,7 @@ Not tried in the game yet: taking out bridges and closing their crossings.
 
 ## Place a bridge of your own
 
-On the **Bridges** tab: pick a kind, set its length and turn, then click the ground where the bridge's middle goes.
+**Bridges**, in **Roads** too: pick a kind, set its length and turn, then click the ground where the bridge's middle goes.
 Both ends should rest on dry bank. **Undo** and **Redo** work here too.
 
 **See it:** **Test in game**, then in the game's main menu **BATTLES** and the map. Place a supply depot near your

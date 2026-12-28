@@ -79,8 +79,9 @@ Someone cheating in a match isn't a security problem in our apps: tell us on the
   address when the page opens, and nothing is posted until you post it yourself. The Studio's 3D views draw with
   three.js, which ships inside the Studio: nothing is fetched for them.
 - **This page** holds no code of the apps and none of the game's files.
-- **Mods that change the game's scripts:** scripts run inside the game and can do anything it can. They're marked, and
-  the Launcher names each one under **Play** and waits until you press "I trust this mod". Install them only from authors you trust.
+- **Mods that run scripts:** scripts run inside the game and can do what the game itself can. Those mods are marked, and
+  Play waits until you click that you want each one's scripts to run. The mods on our own pages are fine; the question is
+  there for mods that other people post elsewhere.
 
 ## Fair play: RUSE Guard (on since Launcher 0.4.8.10 and Studio 0.9.8.10)
 
@@ -102,8 +103,8 @@ rules:
    its report, with RUSE Guard's line saying a cheat copy was stopped, to the game's maker. The Launcher that started
    the game sends us only that line, as a short note under your username. In co-op and ranked matches it only gives up
    the match. Honest copies are never stopped.
-3. **You choose before scripts run.** Mods that change the game's scripts are marked, and the Launcher names each
-   one under **Play** and waits until you press "I trust this mod".
+3. **You choose before scripts run.** Mods that change the game's scripts are marked, and Play waits until you click
+   that you want each one's scripts to run.
 4. **Same code, same game.** Each copy the Launcher builds gets a join code (the Launcher's **Multiplayer
    check**), made from the copy as it is finally written: the game program and the files that decide how the game
    plays. You compare codes with the people you play with; we don't receive them today.

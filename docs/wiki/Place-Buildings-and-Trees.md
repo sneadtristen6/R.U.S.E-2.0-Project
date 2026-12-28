@@ -6,7 +6,7 @@
 
 ## Place
 
-1. In the bar, click **Buildings**, or **Props & trees** and then its **Props** or **Trees** tab.
+1. In the column at the right, click **Buildings** (houses and small things) or **Trees**.
 2. Pick a type from the pictures (type in the search box to narrow them). Each picture is drawn from the game's own
    model of it, and the number in its corner is how many the map already has. The list holds this map's own types:
    the game only takes a type a map already uses.
@@ -28,16 +28,26 @@
 Before you click, the type shows see-through under the pointer, turned and sized as it will stand. Placed objects
 show as their own models, each with a small gold dot at its foot that marks it from far away.
 
-## Select, move, turn, delete
+## Pick anything on the map: move, turn, delete, bring back
 
-**Select** (in the **Buildings** and **Props & trees** trays) picks what stands on the map, what your mod placed or the
-map's own: click one, **Shift+click** to add, or drag a box around several. Then drag a picked one to move them, use
-**Turn** and **Size**, or **Delete**. **Put back as the map has it** undoes your changes to the map's own; **Esc**
-picks none.
+With nothing in hand a click picks what is there, what your mod placed or the map's own: a house, a road, a river, a lake, a field, a wood, a hedge, a wall, a car, a
+tree, a barrel. The top of the map says what the pointer is on, and its outline shows. This goes for every map of the game, the Pinnacle maps and a duplicated map.
+
+- **Click the same spot again** for what lies under it. **Shift+click** adds one, a dragged box picks many.
+- **Drag** a picked one to move it, or use **Turn** and **Size**. Only houses, vehicles, trees and small things can be moved.
+- **Delete** takes it away. The ground it leaves looks like what lies round it: a river's bed is filled, a road's track is gone.
+- **Undo** brings it back, now or later: a red outline shows what is taken away, and a click on it offers **Bring back**.
+- **All of this kind**, **All like it** and **The whole length** pick more of the same. **Esc** picks none.
+
+**Layers** (the top of the column) lists everything on the map by kind, with three switches each: **On** (whether it is on the map at all), **Pick** (whether clicks
+and boxes take it) and **See** (whether you see it here). So for all hedges of one area: only **Hedges** under **Pick**, drag a box, **Delete**. The first time a map is
+opened, reading what is on it takes up to a minute.
+
+Not tried in the game yet.
 
 ## Models of your own
 
-**Import model…** (in **Props & trees**) makes a 3D model (.glb, .gltf or .3ds) one of your map mod's own rocks,
+**Import model…** (in **Buildings** and **Trees**) makes a 3D model (.glb, .gltf or .3ds) one of your mod's own rocks,
 props, bushes or trees. It's placed like the game's own, on every map of the mod, with smaller versions for the
 middle and far distances made for it. Give it a **Size**, and **Where it's from**: a model someone else made can go
 in a mod under CC0 or CC-BY only, with its author. Ticked **Solid: units go around it**; not ticked, units drive
@@ -46,7 +56,8 @@ through it and knock it over, as the game's own small props. **Your model…** c
 ## Solid buildings
 
 **Solid** (on by default) makes units go around a placed building instead of through it. Turn it off for a building
-that should only be looked at.
+that should only be looked at. The halls, hangars, bunkers and silos in the **Props** list are buildings too: they stop
+units the same way.
 
 ## Hiding in them
 
