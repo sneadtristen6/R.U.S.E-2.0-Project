@@ -897,6 +897,11 @@ fr = "Blitz jumeau"            # us fr ger ita spa pol ru cz jpn sc (en de it es
   gone = true                    # taken away; false: kept though its kind is off
   look = "ploughed"              # or another crop: green, ploughed, stubble; a brought in hedge: tall, low, row; a wall: one of the list's (wall, lowwall, railing, fence, wire, white)
 
+  [[area]]                       # a piece of the map everything is taken off (mod format 10)
+  part = 2000001                 # its own number, from 2000001 up
+  ring = [[2317.0, 2364.0], [3237.0, 2364.0], [3237.0, 3301.0], [2317.0, 3301.0]]       # its corners in metres, 3 to 400
+  only = ["hedge", "tree"]       # these kinds alone; left out: everything
+
   [[change]]                     # a thing the import found and left out (the list's "found", each with the reason), put on the map
   part = 3290
   kind = "building"
@@ -914,6 +919,13 @@ fr = "Blitz jumeau"            # us fr ger ita spa pol ru cz jpn sc (en de it es
   picture, and opens its ground to units and takes its cover away. The ground's height stays as it is, but for water. Round a deleted road the roads
   it met are laid again without it, crossings and all (`rusemod.maproads`, `rusemod.roadlay`), and the units' road net loses its
   links, with what hung on it alone; a bridge the import placed goes with its road.
+
+  An `[[area]]` takes every house and vehicle that stands in it, every field, wood, hedge, wall and road more than half of which lies in it, a river or a lake that lies in it
+  whole, and every single tree and small thing. On a map of the game (`rusemod.gameparts`) the land's own goes too: the bushes, grass, kerbs and ground stickers that belong to no
+  part, and the ground is laid anew from the map's commonest open ground (`rusemod.gameground`). What stays keeps the ground right beside it. A `[[change]]` with `gone = false`
+  keeps one part of it. Without an area the land's own goes where it lies between things that go: the grass along the border of two deleted fields.
+
+  On a map of the game a bridge goes with the last water it crosses when no road that stays runs over it; under a bridge that stays, the water stays within 30 m.
 
   A river, a ditch or a pond (from one junction to the next; the sea is no part) takes its bed and its banks along: the ground lies level between what was
   beside them, dry, with the meadow's grass on it, and units go there. The list's tables say which points of the ground's mesh (`<name>-mesh.npz`) are whose

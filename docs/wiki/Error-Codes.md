@@ -1926,7 +1926,7 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 
 ### BLD-244
 
-- **The app says:** “…: maps/…: … seats … players, and these HQs aren't placed yet: …. Place each in the Studio (Scenario, Each player's HQ), or set fewer players”
+- **The app says:** “…: maps/…: … seats … players, and these HQs aren't placed yet: …. Place each in the Studio (Battle Forge, HQs), or set fewer players”
 - **What it means:** A check in building the mods into the game's files: the build lists it as a mistake in a mod.
 - **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
 
@@ -2868,7 +2868,7 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 
 ### BLD-401
 
-- **The app says:** “…: a bone without a name (node …): name it in Blender”
+- **The app says:** “…: one of its bones has no name: name it in Blender”
 - **What it means:** A check in a model's own skeleton and animations: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
 
@@ -4017,6 +4017,12 @@ A code starting `L-` or `S-` came from RUSE Launcher or RUSE Studio: look up the
 - **The app says:** “it has no launch(), which is what the game calls: keep the last lines as they were”
 - **What it means:** A check in what a new mission adds to the build: it stops the build.
 - **What to do:** The build stopped. If it's your mod, open it in RUSE Studio and change what the sentence names. If it's someone else's, untick it and tell its maker, with this code.
+
+### BLD-605
+
+- **The app says:** (the name of what it found and the problem, in the build's own words)
+- **What it means:** A check in applying a mod's changes to the game's data: the build lists it as a mistake in a mod.
+- **What to do:** The build listed this as a mistake in a mod. In RUSE Studio the bar under the header names the file and offers a fix where there is one. Someone else's mod: tell its maker, with this code.
 
 ## Codes no longer used
 

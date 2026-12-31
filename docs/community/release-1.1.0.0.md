@@ -2,6 +2,7 @@
 title: "R.U.S.E. 2.0 Apps: Launcher and Studio 1.1.0.0, Battle Forge and Conquest on every map"
 category: Announcements
 order: 41
+skip: Never sent to Discussions (not in posted.json); it is a page of the public repo beside its release of 2026-12-28, and release-1.1.0.1.md is the announcement waiting now.
 ---
 **RUSE Launcher 1.1.0.0** and **RUSE Studio 1.1.0.0** are out. Make campaign missions, operations and battles of your own in
 **Battle Forge**, play Conquest on every map, and change anything you see on a map by clicking it. A building can help your ruses or
